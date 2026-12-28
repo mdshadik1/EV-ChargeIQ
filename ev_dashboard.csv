@@ -1,0 +1,1001 @@
+name,operator,network,state,district,city,lat,lng,max_power_kw,ac_points,dc_points,n_points,access,pricing,charging_category
+"Buddha filling station leh","HPCL eCharge",Numocity,"Jammu & Kashmir",Leh(Ladakh),Leh,34.1465353,77.5525362,30,0,2,2,10,₹14/kWh,Medium
+"Ms charging point",Ecoplug,Numocity,"Jammu & Kashmir",Anantnag,Anantnag,33.738878,75.174261,3.36,3,0,3,10,₹18/kWh,Slow
+"MIR FILLING STATION","HPCL eCharge",Numocity,"Jammu & Kashmir",Kulgam,Ramban,33.7137962,75.1073286,30,0,2,2,10,₹14/kWh,Medium
+"IOCL Modern Fuel","Tata Power",Numocity,"Jammu & Kashmir",Kulgam,Ananthnag,33.687149,75.116291,30,0,1,1,10,₹21/kWh,Medium
+"Alpine filling Station","HPCL eCharge",Numocity,"Jammu & Kashmir",Kulgam,Nepora,33.687057,75.115229,30,0,2,2,10,₹14/kWh,Medium
+"2001421-HASINA FILLING STATION","eDrive BPCL",Numocity,"Jammu & Kashmir",NULL,Anantnag,33.658895,75.126162,30,0,1,1,10,₹14/kWh,Medium
+"JK | Srinagar | HK Hyundai N5214",ChargeZone,"ChargeZone - B2C","Jammu & Kashmir",Srinagar,Srinagar,34.0412391,74.8751714,60,0,2,2,10,₹21/kWh,Fast
+"Vivanta Dal View Kralsangri Charging Station","Tata Power",Numocity,"Jammu & Kashmir",Srinagar,Srinagar,34.10089,74.882751,7.4,2,2,4,10,₹21/kWh,Medium
+"Farhan charging station",Ecoplug,NULL,"Jammu & Kashmir",Ganderbal,"Ganderbal Kangan",34.257225,74.912393,3.36,3,0,3,10,NULL,Slow
+"JK | Srinagar | Arise Hyundai",ChargeZone,"ChargeZone - B2C","Jammu & Kashmir",Srinagar,Srinagar,34.067492,74.773667,60,0,2,2,10,₹21.5/kWh,Fast
+"IOCL Valley View","Tata Power","ChargeZone - B2C","Jammu & Kashmir",NULL,Srinagar,34.109142,74.746904,30,0,1,1,10,₹21/kWh,Medium
+"Munshi EV Charging  Station",Ecoplug,NULL,"Jammu & Kashmir",Ganderbal,Ganderbal,34.279471,74.809557,3.3,3,0,3,10,₹18/kWh,Slow
+"Kalas auto filling  station","HPCL eCharge",Numocity,"Jammu & Kashmir",Rajouri,Rajouri,33.3963493,74.3174928,30,0,2,2,10,₹14/kWh,Medium
+"Nayyar Filling Station","HPCL eCharge",Numocity,"Himachal Pradesh",Chamba,Chamba,32.5612309,76.1172125,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Best Western Dalhousie","Jio-bp Pulse Charge",NULL,"Himachal Pradesh",Chamba,Dalhousie,32.5254382,75.9824007,22,1,0,1,10,₹22.99/kWh,Medium
+"Hotel Patnitop Heights","Adani Total Energies Limited",Numocity,"Jammu & Kashmir",Udhampur,"Srinagar Hq",33.0724937,75.3384965,30,0,1,1,10,₹25.99/kWh,Medium
+"Hotel Trinetar Resort, Padora Enclave","Tata Power",NULL,"Jammu & Kashmir",Udhampur,Udhampur,33.073572,75.336325,7.4,1,2,1,10,₹21/kWh,Medium
+"Hotel Jai Shree","Adani Total Energies Limited",Numocity,"Jammu & Kashmir",Udhampur,"Srinagar Hq",33.075935,75.3352022,60,0,2,2,10,₹25.99/kWh,Fast
+"Skyview by Empyrean (Sanget Valley)","Tata Power",NULL,"Jammu & Kashmir",Udhampur,Udhampur,33.064752,75.30604,7.4,1,2,3,10,₹21/kWh,Medium
+"MS HSD Highway HP Care","HPCL eCharge",Numocity,"Jammu & Kashmir",Udhampur,Tordi,32.9763699,75.1736201,30,0,2,2,10,₹14/kWh,Medium
+"Suri service centre","HPCL eCharge",Numocity,"Jammu & Kashmir",Udhampur,Udhampur,32.8859956,75.14550501,30,0,2,2,10,₹14/kWh,Medium
+"RATTAN SERVICE STATION","HPCL eCharge",Numocity,"Jammu & Kashmir",Udhampur,Jib,32.8986419,75.02042019,60,0,2,2,10,₹14/kWh,Fast
+"Hindustan fuels","HPCL eCharge",Numocity,"Jammu & Kashmir",Udhampur,Tikri,32.9267015,74.9880236,30,0,2,2,10,₹14/kWh,Medium
+"Sheesh Mahal","Adani Total Energies Limited",Numocity,"Jammu & Kashmir",Udhampur,Bathinda,32.9366434,74.9846829,60,1,2,2,10,₹25.99/kWh,Fast
+"2022605-BP-JHAJJAR KOTLI","eDrive BPCL",Numocity,"Jammu & Kashmir",Jammu,Udhampur,32.91155,74.966945,30,0,1,1,10,₹14/kWh,Medium
+"Statiq McDonalds Katra Station",Statiq,"ChargeZone - B2C","Jammu & Kashmir",Jammu,Udhampur,32.8876,74.956879,60,0,2,2,10,₹23/kWh,Fast
+"Punjabi Haveli, katra Road","Tata Power",NULL,"Jammu & Kashmir",Jammu,Jammu,32.8865882,74.9564546,25,0,2,2,10,₹21/kWh,Medium
+"Statiq Hotel The Vaishvik Station",Statiq,HMIL,"Jammu & Kashmir",Reasi,Katra,32.993755,74.934509,60,0,1,1,10,₹23/kWh,Fast
+"Shaheed Devinder FLG Station - HP","HPCL eCharge",Numocity,"Jammu & Kashmir",Samba,Jatwal,32.5427118,75.15167677,30,0,1,1,10,₹14/kWh,Medium
+"Shaheed Lakhwinder Filling Station","HPCL eCharge",NULL,"Jammu & Kashmir",Samba,Vijaypur,32.556199,75.051589,30,0,2,2,10,₹14/kWh,Medium
+"Surya filling station vijaypur hp petrol pump","HPCL eCharge",Numocity,"Jammu & Kashmir",Samba,Vijaypur,32.5609691,75.014908,30,0,2,2,10,₹14/kWh,Medium
+"2001438-KARAN MOTORS","eDrive BPCL",Numocity,"Jammu & Kashmir",Jammu,Jammu,32.832527,74.937229,30,0,1,1,10,₹14/kWh,Medium
+"Ramada Plaza  X HD - MG Charge",Ionage,NULL,"Jammu & Kashmir",Samba,Jammu,32.577153,74.984904,7.5,1,0,1,10,₹14.41/kWh,Medium
+"RK Brothers Jagti","HPCL eCharge",Numocity,"Jammu & Kashmir",Jammu,Nagrota,32.7915498,74.89653817,30,0,2,2,10,₹14/kWh,Medium
+"Sk filling station","HPCL eCharge",NULL,"Jammu & Kashmir",Rajouri,"Thanda Pani",33.068611,74.4843378,60,0,2,2,10,₹14/kWh,Fast
+"Bawa filling station","HPCL eCharge",Numocity,"Jammu & Kashmir",Jammu,Gandharwan,32.959949,74.71566621,30,0,2,2,10,₹14/kWh,Medium
+"New Tridev Hotel Shiv Khori","Adani Total Energies Limited",Numocity,"Jammu & Kashmir",Reasi,"Shiv Khori",33.1654402,74.6035084,30,0,1,1,10,₹25.99/kWh,Medium
+"Jiobp The White Hotel Katra","Jio-bp Pulse Charge",NULL,"Jammu & Kashmir",Reasi,Jammu,32.9871494,74.9201054,60,0,2,2,10,₹22.99/kWh,Fast
+"Statiq Welcomhotel Katra Station",Statiq,"ChargeZone - B2C","Jammu & Kashmir",Reasi,Katra,32.989637,74.922914,3.3,2,1,5,10,₹18.99-23/kWh,Slow
+"NARYAN FILLING POINT","HPCL eCharge",NULL,"Jammu & Kashmir",Rajouri,Rajouri,33.3243634,74.32648062,30,0,2,2,10,₹14/kWh,Medium
+"Hotel Asia VaishnoDevi","Adani Total Energies Limited",Numocity,"Jammu & Kashmir",Reasi,Jammu,32.988601,74.923661,60,0,2,2,10,₹25.99/kWh,Fast
+"Vivanta Katra Charging Station","Tata Power",NULL,"Jammu & Kashmir",Udhampur,Reasi,32.94772,74.920984,30,0,1,1,10,₹21/kWh,Medium
+"Statiq Fortune Katra BMW Station",Statiq,HMIL,"Jammu & Kashmir",Reasi,Katra,32.988121,74.929675,22,2,0,2,10,₹23/kWh,Medium
+"Ramada Hotel","Adani Total Energies Limited",Numocity,"Jammu & Kashmir",Reasi,Jammu,32.989681,74.929892,30,0,1,1,10,₹25.99/kWh,Medium
+"ganpati filling station","HPCL eCharge",Numocity,"Jammu & Kashmir",Jammu,Jammu,32.748328,74.84304,60,0,2,2,10,₹14/kWh,Fast
+"JK | Jammu | Jammu Airport",ChargeZone,"ChargeZone - B2C","Jammu & Kashmir",Jammu,Jammu,32.679917,74.842556,60,0,2,2,10,₹21.5/kWh,Fast
+"JK | Jammu | Pace Hyundai",ChargeZone,"ChargeZone - B2C","Jammu & Kashmir",Jammu,Jammu,32.6809133,74.85614417,60,0,2,2,10,₹21/kWh,Fast
+"Le ROI, Jammu","Tata Power",NULL,"Jammu & Kashmir",Jammu,Jammu,32.7064117,74.8792033,7.4,1,1,2,10,₹21/kWh,Medium
+"Wave Jammu Opp Bathindi Road Bypass Charging Station (Parking Fee Applicable)","Tata Power",Numocity,"Jammu & Kashmir",Jammu,Jammu,32.708975,74.893141,30,0,3,3,10,₹21/kWh,Medium
+"Hotel Trinetar Gardens, Anand Vihar","Tata Power",NULL,"Jammu & Kashmir",Samba,Jammu,32.6381015,74.9143385,7.4,1,2,3,10,₹21/kWh,Medium
+"Hotel Deyzor",goEgo,NULL,"Himachal Pradesh","Lahul & Spiti","Lahaul And Spiti",32.227287,78.06851,3.3,5,0,5,10,₹17-22/kWh,Slow
+"Donbushe HP center","HPCL eCharge",Numocity,"Himachal Pradesh",Kinnaur,"Yashang Dhar",31.520029,78.092148,30,0,2,2,10,₹14/kWh,Medium
+"Sarthak Regency, Manali (EVRE-HP0001)",EVRE,Numocity,"Himachal Pradesh",Kullu,Khaknal,32.180879,77.196078,7.4,3,0,1,10,₹0-15/kWh,Medium
+"Jiobp RTDC Kullu Bus Parking","Jio-bp Pulse Charge",NULL,"Himachal Pradesh",Kullu,Kullu,31.961333,77.111222,90,0,4,4,10,₹25.99/kWh,Fast
+"Jiobp Sterling Manali","Jio-bp Pulse Charge",NULL,"Himachal Pradesh",Kullu,Manali,32.2247808,77.195784,60,0,2,2,10,₹23.99/kWh,Fast
+"Sarthak Regency","Adani Total Energies Limited",Numocity,"Himachal Pradesh",Kullu,Manali,32.2226738,77.1899267,60,0,2,2,10,₹25.99/kWh,Fast
+"Hotel Manali Grand","Adani Total Energies Limited",Numocity,"Himachal Pradesh",Kullu,Manali,32.2343866,77.1959957,60,0,2,2,10,₹25.99/kWh,Fast
+"Maple Retreat","Relux Electric",Numocity,"Himachal Pradesh",Kullu,Manali,32.2279967,77.1886818,30,0,1,1,10,₹20/kWh,Medium
+"Gorsi highway fuels","HPCL eCharge",Numocity,"Himachal Pradesh",Kullu,Rahi,31.7014656,77.2634506,30,0,2,2,10,₹14/kWh,Medium
+"The Himalayan","Lion Charge","ChargeZone - B2C","Himachal Pradesh",Kullu,Manali,32.244728,77.182017,22,1,0,1,10,₹25/kWh,Medium
+"Kacie Charging Station- Kullu, Manali",goEgo,NULL,"Himachal Pradesh",Kullu,"Nagar , Kullu",32.254056,77.180473,22,1,0,1,10,₹20.9/kWh,Medium
+"Ambika hp centre","HPCL eCharge",Numocity,"Himachal Pradesh",Kullu,Bahang,32.2714494,77.1809068,30,1,1,2,10,₹14-16.5/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Janjheli","Jio-bp Pulse Charge",NULL,"Himachal Pradesh",Mandi,Mandi,31.637612,77.210322,3,3,0,3,10,₹22.99/kWh,Slow
+"Jiobp RTDC Pandoh Mandi","Jio-bp Pulse Charge",NULL,"Himachal Pradesh",Mandi,Mandi,31.687379,77.043395,180,0,4,4,10,₹25.99/kWh,Fast
+"Kataru | Club Mahindra Janjehli Resort","Zeon Charging",Numocity,"Himachal Pradesh",Mandi,"Mandi Division",31.507513,77.213797,22,2,0,2,10,₹19.9/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Rampur Bushahr","Jio-bp Pulse Charge",NULL,"Himachal Pradesh",Kullu,Shimla,31.393604,77.595997,11,1,0,1,10,₹22.99/kWh,Medium
+"Food Mania, Mandi","Relux Electric",Numocity,"Himachal Pradesh",Mandi,Mandal,31.6041183,76.92494,30,0,1,1,10,₹20/kWh,Medium
+"Pearl Cinema","Adani Total Energies Limited",Numocity,"Himachal Pradesh",Kangra,Kangra,32.0840794,76.5133016,30,0,1,1,10,₹25.99/kWh,Medium
+"HIMPREET FILLING STATION","HPCL eCharge",Numocity,"Himachal Pradesh",Kangra,Palampur,32.0964127,76.5310134,30,0,2,2,10,₹14/kWh,Medium
+"Jio-bp Mobility Station,Lambgaon (Prospect 2)","Jio-bp Pulse Charge",NULL,"Himachal Pradesh",Kangra,Kangra,31.8971686,76.5812223,7,1,0,1,10,₹22.99/kWh,Medium
+"Krishna HP Centre","HPCL eCharge",Numocity,"Himachal Pradesh",Kangra,Baijnath,32.0543577,76.6502685,30,0,2,2,10,₹14/kWh,Medium
+"Kangra hp center","HPCL eCharge",Numocity,"Himachal Pradesh",Kangra,Ghurkari,32.12408,76.2964,30,0,2,2,10,₹14/kWh,Medium
+"Dharamshala | Club Mahindra Resort","Zeon Charging",Numocity,"Himachal Pradesh",Kangra,"Kangra Division",32.194717,76.345784,22,2,0,2,10,₹19.9/kWh,Medium
+"Hotels Click the abode, Sakoh","Tata Power",NULL,"Himachal Pradesh",Kangra,Kangra,32.1832674,76.314774,25,0,1,1,10,₹21/kWh,Medium
+"Statiq Welcom Heritage Mcleodganj",Statiq,HMIL,"Himachal Pradesh",Kangra,Kangra,32.235759,76.324882,30,0,1,1,10,₹23/kWh,Medium
+"Jiobp Best Western Plus Revanta Hotel","Jio-bp Pulse Charge",Numocity,"Himachal Pradesh",Kangra,Dharamshala,32.2435707,76.3039193,60,0,2,2,10,₹22.99/kWh,Fast
+"Bombay Picnic Spot Hotel & Resort","Adani Total Energies Limited",Numocity,"Himachal Pradesh",Una,Amb,31.7288093,76.0951749,30,0,1,1,10,₹25.99/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Barsar","Jio-bp Pulse Charge",NULL,"Himachal Pradesh","Hamirpur_Himachal Pradesh",Barsar,31.558014,76.493237,3,3,0,3,10,₹22.99/kWh,Slow
+"Jiobp Jio-bp Mobility Station, Jahu","Jio-bp Pulse Charge",NULL,"Himachal Pradesh",Mandi,Jaboth,31.5942393,76.7378474,11,1,0,1,10,₹22.99/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Gargret","Jio-bp Pulse Charge",NULL,"Himachal Pradesh",Una,Gagret,31.683572,76.071709,180,0,2,2,10,₹25.99/kWh,Fast
+"Jio-bp Mobility Station, Daulatpur","Jio-bp Pulse Charge",NULL,"Himachal Pradesh",Una,Kangra,31.8071641,75.9765751,7,1,0,1,10,₹22.99/kWh,Medium
+"Hotel Himachal haveli","Adani Total Energies Limited",Numocity,"Himachal Pradesh",Una,Una,31.5361448,76.3073282,7.4,1,2,3,10,₹17.9-25.99/kWh,Medium
+"Statiq Suket Cafe Station",Statiq,"ChargeZone - B2C","Himachal Pradesh",Mandi,Sundarnagar,31.515301,76.876503,30,0,3,3,10,₹19.49-23/kWh,Medium
+"Jiobp Jiobp Mobility Station, Sundernagar","Jio-bp Pulse Charge",Numocity,"Himachal Pradesh",Mandi,Mandi,31.5048216,76.875104,7,1,0,1,10,₹23.99/kWh,Medium
+"2007688-RAJINDRA FILLING STATION","eDrive BPCL",Numocity,"Himachal Pradesh","Bilaspur_Himachal Pradesh",Kangra,31.438037,76.711693,30,0,1,1,10,₹14/kWh,Medium
+"AK PURI HP CENTRE E CHARGE(PETROL PUMP)","HPCL eCharge",Numocity,"Himachal Pradesh",NULL,Una,31.647009,76.023994,30,0,2,2,10,₹14/kWh,Medium
+"Statiq Hotel Krishna Hansraj Una Station",Statiq,Numocity,"Himachal Pradesh",Una,Una,31.4671,76.256859,20,1,1,1,10,₹23/kWh,Medium
+"Dayal Hotel","Adani Total Energies Limited",Numocity,"Himachal Pradesh",Una,Una,31.4618159,76.291737,60,0,2,2,10,₹25.99/kWh,Fast
+"Virat Hotel",Ionage,NULL,Punjab,Hoshiarpur,Hoshiarpur,31.499617,76.061248,7.36,2,0,2,10,Free,Medium
+"PB | Hoshiarpur | Fortune Park",ChargeZone,"ChargeZone - B2C",Punjab,Hoshiarpur,Hoshiarpur,31.5766248,75.94853748,60,0,2,2,10,₹22/kWh,Fast
+"Hotel Sea Rock",Ionage,NULL,"Himachal Pradesh",Una,Una,31.474376,76.41779,7.36,1,0,1,20,₹20/kWh,Medium
+"Rudra HP","HPCL eCharge",Numocity,Punjab,Hoshiarpur,Hoshiarpur,31.9012954,75.9167339,30,0,2,2,10,₹14/kWh,Medium
+"-Best fuel centre","HPCL eCharge",Numocity,Punjab,Gurdaspur,Paniar,32.0841094,75.4528386,30,0,2,2,10,₹14/kWh,Medium
+"Statiq Society Food Court Station",Statiq,Numocity,Punjab,Hoshiarpur,Mukerian,32.001038,75.613258,60,0,4,4,10,₹23/kWh,Fast
+"PB | Gurdaspur | Novelty Hyundai",ChargeZone,"ChargeZone - B2C",Punjab,Gurdaspur,Gurdaspur,32.0159244,75.37792304,60,0,2,2,10,₹22/kWh,Fast
+"Uppal highway hp fuel point","HPCL eCharge",Numocity,Punjab,Gurdaspur,Babri,32.007845,75.3715783,30,0,2,2,10,₹14/kWh,Medium
+"Jio-bp Mobility Station, Dhariwal (Land Option 2)","Jio-bp Pulse Charge",NULL,Punjab,Gurdaspur,Dhariwal,31.9502194,75.3368836,7,1,0,1,10,₹22.99/kWh,Medium
+"2001483-CHAUDHARY FUEL CARE","eDrive BPCL",Numocity,Punjab,Pathankot,"Budha Theh",32.141726,75.60795,30,0,1,1,10,₹14/kWh,Medium
+"Rocky hp","HPCL eCharge",Numocity,Punjab,Pathankot,Kaunterpur,32.1480264,75.6091499,30,0,2,2,10,₹14/kWh,Medium
+"Goldy HP","HPCL eCharge",Numocity,Punjab,Gurdaspur,Sochetgarh,31.9167145,75.2965877,30,0,2,2,10,₹14/kWh,Medium
+"Hotel King Virat Dasuya","Adani Total Energies Limited",Numocity,Punjab,Hoshiarpur,Hoshiarpur,31.821644,75.658722,60,0,2,2,10,₹25.99/kWh,Fast
+"Jiobp Jiobp Mobility Station, Dasuya","Jio-bp Pulse Charge",NULL,Punjab,Hoshiarpur,Hoshiarpur,31.793546,75.656776,11,1,0,1,10,₹22.99/kWh,Medium
+"Mohan Singh & Sons","HPCL eCharge",Numocity,"Himachal Pradesh",Kangra,Damtal,32.2271752,75.6602305,30,0,2,2,10,₹14/kWh,Medium
+"Amarjit filling station","HPCL eCharge",Numocity,Punjab,Pathankot,"Asa Bano",32.2756833,75.5911017,30,0,2,2,10,₹14/kWh,Medium
+"Rahas filling station","HPCL eCharge",Numocity,Punjab,Gurdaspur,Shampur,31.8498408,75.2045017,30,0,2,2,10,₹14/kWh,Medium
+"M A FILLING STATION","HPCL eCharge",Numocity,Punjab,Gurdaspur,Ahmadabad,31.8483119,75.2032053,30,0,2,2,10,₹14/kWh,Medium
+"Pathankot Downtown 44 Charging Station","Tata Power",NULL,Punjab,Pathankot,Pathankot,32.286142,75.596314,60,0,2,2,10,₹21/kWh,Fast
+"Karan Filling Station","HPCL eCharge",Numocity,Punjab,Pathankot,Pathankot,32.2730918,75.66658561,7.2,1,0,1,10,₹16.5/kWh,Medium
+"2014715-MUKESH PETROLEUM","eDrive BPCL",Numocity,Punjab,Pathankot,Pathankot,32.380132,75.783659,30,0,1,1,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station,  Pathankot","Jio-bp Pulse Charge",Numocity,Punjab,Pathankot,Pathankot,32.3029277,75.601491,60,0,2,2,10,₹23.99/kWh,Fast
+"Amritara Hunky Dory Resort Charging Station","Tata Power",NULL,Punjab,Pathankot,Pathankot,32.41646,75.833382,7.4,1,0,1,10,₹21/kWh,Medium
+"Hp celebration fill and fly","HPCL eCharge",Numocity,"Jammu & Kashmir",Kathua,Dabwal,32.426292,75.4383,30,0,2,2,10,₹14/kWh,Medium
+"Star Vaishno Dhaba",Ecoplug,NULL,Punjab,Hoshiarpur,Hoshiarpur,31.641662,75.639595,120,0,2,2,10,₹24/kWh,Fast
+"BRAND VILLAGE LLP","Tata Power",NULL,Punjab,Hoshiarpur,Hoshiarpur,31.50565,75.85423,60,0,2,2,10,₹21/kWh,Fast
+"PB | Hoshiarpur | Goyal Hyundai",ChargeZone,"ChargeZone - B2C",Punjab,Hoshiarpur,Hoshiarpur,31.5067013,75.85814994,60,0,2,2,10,₹22/kWh,Fast
+"PB | Batala | Novelty Hyundai",ChargeZone,"ChargeZone - B2C",Punjab,Gurdaspur,Batala,31.7950274,75.15002356,60,0,2,2,10,₹22/kWh,Fast
+"Khajala highway point","HPCL eCharge",Numocity,Punjab,Gurdaspur,Nathwal,31.782393,75.12746921,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Bajwa Enterprises - Drive Thru","Jio-bp Pulse Charge",Numocity,Punjab,Amritsar,Amritsar,31.741404,75.054594,60,0,2,2,10,₹22.99/kWh,Fast
+"Jiobp Westwood Village Amritsar","Jio-bp Pulse Charge",NULL,Punjab,Amritsar,Rayya,31.544121,75.206223,60,0,2,2,10,₹22.99/kWh,Fast
+"Barista cafe",Ecoplug,NULL,Punjab,Amritsar,Amritsar,31.732789,75.00053,3.52,3,2,5,10,₹18-24/kWh,Slow
+"Bhullar Filling Station","HPCL eCharge",Numocity,Punjab,Amritsar,Chhapianwali,31.5295333,75.2672261,30,0,2,2,10,₹14/kWh,Medium
+"Mangal Filling Station","HPCL eCharge",Numocity,Punjab,Amritsar,Beas,31.51421,75.2943267,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Midway Premium Outlets, Dhilwan","Jio-bp Pulse Charge","ChargeZone - B2C",Punjab,Kapurthala,Dhilwan,31.499746,75.324606,80,0,2,2,10,₹25.99/kWh,Fast
+"The Sicilian Square Charging Station","Tata Power",NULL,Punjab,Amritsar,Amritsar,31.572021,75.016805,60,0,2,2,10,₹21/kWh,Fast
+"Amritsar Hawai Adda (Charge_iN by Mahindra)","Charge IN by Mahindra","ChargeZone - B2C",Punjab,Amritsar,Amritsar,31.571692,75.015035,180,0,4,4,10,Paid,Fast
+"Adhoc dhaliwal filling station","HPCL eCharge",Numocity,Punjab,Kapurthala,Ghuluwal,31.49283,75.350231,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Jiobp Mobility Station, Jalandhar Beas","Jio-bp Pulse Charge",Numocity,Punjab,Kapurthala,Kapurthala,31.4775622,75.3835581,60,0,2,2,10,₹22.99/kWh,Fast
+"PB | Subhanpur | J7 Hotel & Restaurant",ChargeZone,"ChargeZone - B2C",Punjab,Kapurthala,Subhanpur,31.4659693,75.41414109,60,0,2,2,10,₹22/kWh,Fast
+"Jiobp Mobility Station, Amritsar","Jio-bp Pulse Charge",NULL,Punjab,Amritsar,Amritsar,31.5907905,74.9645188,320,0,2,2,10,₹25.99/kWh,Fast
+"ID (zr282u) KAAZ FILL N FLY","HPCL eCharge",Numocity,Punjab,Amritsar,Bandala,31.544957,74.9797948,30,0,2,2,10,₹14/kWh,Medium
+"MS filling station","HPCL eCharge",Numocity,Punjab,Amritsar,Amritsar,31.5390587,74.9753461,30,0,2,2,10,₹14/kWh,Medium
+"Garry Filling station","HPCL eCharge",Numocity,Punjab,Amritsar,"Harse Chhina",31.75696,74.78305,30,0,2,2,10,₹14/kWh,Medium
+"Statiq Welcomhotel Amritsar Station",Statiq,"ChargeZone - B2C",Punjab,Amritsar,Amritsar,31.720217,74.803833,22,1,1,2,10,₹23/kWh,Medium
+"Bhatti Filling Station","HPCL eCharge",Numocity,Punjab,Gurdaspur,Shezada,31.9958555,74.9528005,30,0,2,2,10,₹14/kWh,Medium
+"Statiq Amritsar Airport Station",Statiq,Numocity,Punjab,Amritsar,Amritsar,31.708801,74.809424,120,0,2,2,10,₹23/kWh,Fast
+"PB | Amritsar | Le Meridien",ChargeZone,"ChargeZone - B2C",Punjab,Amritsar,Amritsar,31.705103,74.823307,60,0,2,2,10,₹22/kWh,Fast
+"Swapan Fuel Point","HPCL eCharge",Numocity,Punjab,Amritsar,Attari,31.610675,74.625703,30,0,2,2,10,₹14/kWh,Medium
+"Akam Dhaba",Ecoplug,"ChargeZone - B2C",Punjab,Amritsar,Amritsar,31.692276,74.82714,3.36,3,2,5,10,₹18-24/kWh,Slow
+"Jiobp Ramada Encore by Wyndham Amritsar Airport","Jio-bp Pulse Charge",NULL,Punjab,Amritsar,Amritsar,31.6813529,74.8335319,90,0,2,2,10,₹25.99/kWh,Fast
+"Manbir Filling Station","HPCL eCharge",Numocity,Punjab,Amritsar,"Khur Manian",31.621495,74.739616,7.2,1,0,1,10,₹16.5/kWh,Medium
+"Jiobp R-Smart, Ajnala Road","Jio-bp Pulse Charge",Numocity,Punjab,Amritsar,Amritsar,31.677305,74.838182,60,0,2,2,10,₹22.99/kWh,Fast
+"Jiobp Metro Cash & Carry- Amritsar","Jio-bp Pulse Charge",Numocity,Punjab,Amritsar,Amritsar,31.67017,74.88286,60,0,2,2,10,₹22.99/kWh,Fast
+"M K Hotels and Resorts","Tata Power",NULL,Punjab,Amritsar,Amritsar,31.653466,74.863578,7.4,1,0,1,10,₹24/kWh,Medium
+"2002957-HARDAS FUEL POINT","eDrive BPCL",Numocity,Punjab,Amritsar,Amritsar,31.676838,74.896987,60,0,2,2,10,₹14/kWh,Fast
+"Taj Swarna, Outer Circular Road","Tata Power",Numocity,Punjab,Amritsar,Amritsar,31.659252,74.87844,30,1,1,1,10,₹21/kWh,Medium
+"Sandoz Restaurant and Hotel","Tata Power",NULL,Punjab,Amritsar,Amritsar,31.646241,74.878386,7.4,1,0,1,10,₹14/kWh,Medium
+"PB | Amritsar | Fairfield by Marriott",ChargeZone,"ChargeZone - B2C",Punjab,Amritsar,Amritsar,31.6362519,74.86679624,60,0,2,2,10,₹22/kWh,Fast
+"PB | Amritsar | Courtyard By Marriott-Mall Road",ChargeZone,"ChargeZone - B2C",Punjab,Amritsar,Amritsar,31.6400568,74.8882822,60,0,2,2,10,₹22/kWh,Fast
+"Statiq Nexus Amritsar Station",Statiq,HMIL,Punjab,Amritsar,Amritsar,31.6194,74.907204,60,0,2,2,10,₹23/kWh,Fast
+"Novelty Hyundai Charging Station","Tata Power","Ather Grid",Punjab,Amritsar,Amritsar,31.608889,74.927442,60,0,2,2,10,₹21/kWh,Fast
+"PB | Verka | Aryan Hyundai",ChargeZone,"ChargeZone - B2C",Punjab,Amritsar,Verka,31.6670005,74.91136259,60,0,2,2,10,₹22/kWh,Fast
+"Le ROI Koti Charging Station","Tata Power",NULL,Uttarakhand,"Tehri Garhwal","Tehri Garhwal",30.430346,78.42791,7.4,1,0,1,10,₹24/kWh,Medium
+"Hotel Le ROI Tehri","Tata Power",NULL,Uttarakhand,"Tehri Garhwal","Tehri Garhwal",30.400546,78.459741,7.4,1,1,2,10,₹21/kWh,Medium
+"Jiobp Club Mahindra Kanatal","Jio-bp Pulse Charge",Numocity,Uttarakhand,"Tehri Garhwal",Kanatal,30.4119782,78.3438653,7,2,0,2,10,₹22.99/kWh,Medium
+"UK | Mussoorie | JW Marriott Mussoorie Walnut Grove Resort & Spa",ChargeZone,"ChargeZone - B2C",Uttarakhand,"Tehri Garhwal",Mussoorie,30.481196,78.04731808,60,0,2,2,10,₹22/kWh,Fast
+"Jiobp Club Mahindra Mussoorie","Jio-bp Pulse Charge",Numocity,Uttarakhand,Dehradun,Mussoori,30.460391,78.073141,7,1,0,1,10,₹22.99/kWh,Medium
+"Jiobp The Fern Brentwood Resort, Mussoorie","Jio-bp Pulse Charge",Numocity,Uttarakhand,Dehradun,Mussoori,30.4549619,78.079923,7,1,0,1,10,₹23.99/kWh,Medium
+"GLIDA Fort Resort",Glida,NULL,Uttarakhand,Dehradun,Mussoorie,30.4494691,78.0858842,60,0,2,2,10,₹18.99/kWh,Fast
+"AHR NOTTING HILL","Tata Power",NULL,Uttarakhand,Dehradun,Dehradun,30.460303,78.061775,7.4,1,0,1,10,₹24/kWh,Medium
+"Taj Theog Resort & Spa, Theog","Tata Power",Numocity,"Himachal Pradesh",Shimla,Shimla,31.11681,77.366786,30,0,1,1,10,₹21/kWh,Medium
+"Taj Theog Resort & Spa, Theog (Private Charger)","Tata Power",NULL,"Himachal Pradesh",Shimla,Shimla,31.117999,77.367983,7.4,1,0,1,10,₹21/kWh,Medium
+"Kufri Fun Campus","Adani Total Energies Limited",Numocity,"Himachal Pradesh",Shimla,Shimla,31.0891754,77.2867246,60,0,2,2,10,₹25.99/kWh,Fast
+"The Oberoi Wildflower Hall Charging Station","Tata Power",Numocity,"Himachal Pradesh",Shimla,Shimla,31.113824,77.246942,60,0,2,2,10,₹21/kWh,Fast
+"Hotel Grand Sunset Chail (private Charger)","Tata Power",NULL,"Himachal Pradesh",Solan,Solan,30.964149,77.19425,7.4,1,0,1,10,₹20/kWh,Medium
+"Ekant Retreat Resort Charging Station","Tata Power",NULL,"Himachal Pradesh",Solan,Solan,30.960386,77.194854,7.4,1,0,1,10,₹24/kWh,Medium
+"Shimla | Mashobra | Club Mahindra Resort","Zeon Charging",Numocity,"Himachal Pradesh",Shimla,"Shimla Division",31.129687,77.228187,22,2,0,2,10,₹19.5-19.9/kWh,Medium
+"Pristine Peaks Naldehra | Club Mahindra Resort","Zeon Charging",Numocity,"Himachal Pradesh",Shimla,"Shimla Division",31.173887,77.203828,22,2,0,2,10,₹19.9/kWh,Medium
+"The Oberoi Cecil Charging Station","Tata Power",Numocity,"Himachal Pradesh",Shimla,Shimla,31.103425,77.154854,60,0,2,2,10,₹21/kWh,Fast
+"Statiq Snow Valley Resort Station",Statiq,"ChargeZone - B2C","Himachal Pradesh",Shimla,Shimla,31.093824,77.139011,45,0,2,2,10,₹23/kWh,Medium
+"Statiq Snow Valley Heights Station",Statiq,HMIL,"Himachal Pradesh",Shimla,Shimla,31.093202,77.13472,45,0,2,2,10,₹23/kWh,Medium
+"Hotel Falcon Crest","Tata Power",Numocity,"Himachal Pradesh",Solan,Solan,30.97968,77.111716,30,0,1,1,10,₹21/kWh,Medium
+"Deventure Hotel","Adani Total Energies Limited",Numocity,"Himachal Pradesh",Solan,Shimla,30.981518,77.107226,7.4,1,1,2,10,₹25.99/kWh,Medium
+"Kandaghat | Club Mahindra Resort","Zeon Charging",Numocity,"Himachal Pradesh",Solan,"Shimla Division",30.985312,77.102359,22,2,0,2,10,₹19.9/kWh,Medium
+"Aggarwal Filling station","HPCL eCharge",Numocity,"Himachal Pradesh",Solan,Bani,30.996805,77.0895583,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp TFS Wakhnaghat 1","Jio-bp Pulse Charge",Numocity,"Himachal Pradesh",Solan,Shimla,31.003819,77.087689,60,0,2,2,10,₹25.99/kWh,Fast
+"Haveli Solan | Centre Prime Mall - ChargeJet",Chargejet,"ChargeZone - B2C","Himachal Pradesh",Solan,Solan,30.9196037,77.0959353,160,0,2,2,10,₹26.5/kWh,Fast
+"Hotel Le Halcyon","Adani Total Energies Limited",Numocity,"Himachal Pradesh",Solan,Shimla,30.9027704,77.0520813,3.3,1,1,2,10,₹25.99/kWh,Slow
+"Statiq x TATA.ev Nayara Cafe Station",Statiq,Numocity,"Himachal Pradesh",Sirmaur,Sirmaur,30.520337,77.24444,60,0,2,2,10,₹23/kWh,Fast
+"Maa bala sundari hp centre","HPCL eCharge",Numocity,"Himachal Pradesh",Sirmaur,"Kala Amb",30.506207,77.207405,30,0,2,2,10,₹14/kWh,Medium
+"Statiq SG Jabli Station",Statiq,Numocity,"Himachal Pradesh",Solan,Kasauli,30.878571,76.994904,24,1,2,3,10,₹23/kWh,Medium
+"The Fern Surya Resort","Adani Total Energies Limited",Numocity,"Himachal Pradesh",Solan,Dharampur,30.89013,77.002131,7.4,1,2,3,10,₹25.99/kWh,Medium
+"Kacie Charging Station - Winnies, Kasauli",goEgo,NULL,"Himachal Pradesh",Solan,Kasauli,30.896764,76.994904,7.4,1,1,2,10,₹20.9/kWh,Medium
+"Shyamli Vatika Farms","Adani Total Energies Limited",Numocity,Haryana,Panchkula,Panchkula,30.5781846,77.0127923,30,0,1,1,10,₹25.99/kWh,Medium
+"Rosetum Kasauli, Jagjit Nagar Road","Tata Power",NULL,"Himachal Pradesh",Solan,Solan,30.9052686,76.9820153,7.4,1,0,1,10,₹24/kWh,Medium
+"SHIVA PETROL SERVICE","eDrive BPCL",Numocity,Haryana,Ambala,Ambala,30.494789,77.122582,30,0,2,2,10,₹14/kWh,Medium
+"Blossom Resort Kasauli","Adani Total Energies Limited",Numocity,"Himachal Pradesh",Solan,Shimla,30.9178747,76.9793908,30,0,1,1,10,₹25.99/kWh,Medium
+"Picaddily Holiday Resorts, Kasauli","Tata Power",NULL,"Himachal Pradesh",Solan,Solan,30.900985,76.971593,30,0,1,1,10,₹24/kWh,Medium
+"Suryavanshi Dhaba (Panchkula)",Ecoplug,NULL,Haryana,Panchkula,Panchkula,30.547289,76.976667,3.3,3,2,5,10,₹18-24/kWh,Slow
+"ADARSH FILLING STATION","eDrive BPCL",Numocity,Haryana,Ambala,Ambala,30.474882,77.132807,60,0,2,2,10,₹14/kWh,Fast
+"Radhey Radhey Vaishno Dhaba",Ecoplug,"ChargeZone - B2C",Haryana,Panchkula,Panchkula,30.53624,76.98158,3.36,3,2,5,10,₹18-24/kWh,Slow
+"HR | Panchkula | MS Goyal Filling Haryana",ChargeZone,BEL,Haryana,Panchkula,Panchkula,30.6066125,76.9472656,30,0,2,2,10,₹15/kWh,Medium
+"Shivjot Farms & Resorts","Adani Total Energies Limited",Numocity,Haryana,Panchkula,Panchkula,30.6549925,76.9410323,60,0,2,2,10,₹25.99/kWh,Fast
+"Hotel Plazza Restaurant",Ecoplug,"ChargeZone - B2C",Haryana,Panchkula,Ambala,30.49002,77.01076,3.3,3,2,5,10,₹18-24/kWh,Slow
+"Shiv om filling station","HPCL eCharge",Numocity,Haryana,Panchkula,Ambala,30.4894483,77.01142,30,1,1,2,10,₹14/kWh,Medium
+"-Hari Chand Sant Dass","HPCL eCharge",Numocity,Punjab,Rupnagar,Rupnagar,30.9620982,76.53320521,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Rupnagar","Jio-bp Pulse Charge",Numocity,Punjab,Rupnagar,Rupnagar,30.9965545,76.5559735,60,0,2,2,10,₹22.99/kWh,Fast
+"Fateh Filling Station","HPCL eCharge",Numocity,Punjab,"Shahid Bhagat Singh Nagar",Fatehpur,31.0046953,76.42878301,30,0,2,2,10,₹14/kWh,Medium
+"PB | Ropar | Bhakra Hyundai",ChargeZone,"ChargeZone - B2C",Punjab,Rupnagar,Ropar,30.9054153,76.54691554,60,0,2,2,10,₹22/kWh,Fast
+"Statiq x TATA.ev Bhure Da Dhaba Station",Statiq,"ChargeZone - B2C",Punjab,Rupnagar,Rupnagar,31.065975,76.600095,120,0,2,2,10,₹23/kWh,Fast
+"-TOOR'S HP CENTRE","HPCL eCharge",Numocity,Punjab,Rupnagar,Kimatpur,31.0780633,76.5994383,30,0,2,2,10,₹14/kWh,Medium
+"Sher E Punjab Dhaba",Ecoplug,"ChargeZone - B2C",Punjab,Rupnagar,Rupnagar,31.08808,76.60749,3.52,3,2,5,10,₹18-24/kWh,Slow
+Kikarlodge,Ionage,NULL,Punjab,Rupnagar,Rupnagar,31.12299,76.449765,7.36,1,0,1,10,₹20/kWh,Medium
+"Marine Food Chain",Ecoplug,"ChargeZone - B2C",Punjab,Rupnagar,Rupnagar,31.11038,76.5965,59.84,0,2,2,10,₹24/kWh,Fast
+"Mansarovar filling station","HPCL eCharge",Numocity,Punjab,Rupnagar,"Bari Jhakhian",31.1187867,76.5895532,30,0,2,2,10,₹14/kWh,Medium
+"Krishna filling station","HPCL eCharge",Numocity,"Himachal Pradesh",Solan,Sanerh,31.0565007,76.6848442,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Bhatian","Jio-bp Pulse Charge",NULL,"Himachal Pradesh",Solan,Bhatian,31.049725,76.692122,11,1,0,1,10,₹22.99/kWh,Medium
+"Ghai HP petroleum","HPCL eCharge",Numocity,Punjab,"Shahid Bhagat Singh Nagar",Balachaur,31.0428057,76.3050654,30,0,2,2,10,₹14/kWh,Medium
+"HP Autocare Centre Dadi Kaniyan","HPCL eCharge",Numocity,"Himachal Pradesh",Solan,Solan,31.0196633,76.7169017,30,0,2,2,10,₹14/kWh,Medium
+"2007732-MAHAJAN SERVICE STATION","eDrive BPCL",Numocity,"Himachal Pradesh","Bilaspur_Himachal Pradesh",Kangra,31.26686,76.812512,30,0,1,1,10,₹14/kWh,Medium
+"M S Dholera Resort","Adani Total Energies Limited",Numocity,"Himachal Pradesh","Bilaspur_Himachal Pradesh",Bilaspur,31.331652,76.7589779,3.3,1,1,2,10,₹25.99/kWh,Slow
+"Hotel Sagar View - Bilaspur","Adani Total Energies Limited",Numocity,"Himachal Pradesh","Bilaspur_Himachal Pradesh",Bilaspur,31.3592496,76.7607118,3.3,1,2,3,10,₹25.99/kWh,Slow
+"Madhu trading","HPCL eCharge",Numocity,Punjab,Rupnagar,Chamrauli,31.2084249,76.6312819,30,0,2,2,10,₹14/kWh,Medium
+"Hotel B4U",Ecoplug,NULL,"Himachal Pradesh","Bilaspur_Himachal Pradesh",Bilaspur,31.37322,76.667902,80,0,2,2,10,₹24/kWh,Fast
+"Thapar University Thapar University",Ionage,NULL,Punjab,Rupnagar,Patiala,31.223614,76.556051,7.36,4,0,4,20,₹20/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Baddi-Nalagarh","Jio-bp Pulse Charge",NULL,"Himachal Pradesh",Solan,Bhatian,30.996995,76.738925,3,3,0,3,10,₹22.99/kWh,Slow
+"Hotel Palace Plaza","Adani Total Energies Limited",Numocity,Punjab,Rupnagar,Majara,31.2425367,76.4855503,7.4,1,1,1,10,₹17.9/kWh,Medium
+"Plant Una Charging Station","Tata Power",NULL,"Himachal Pradesh",Una,Una,31.352307,76.265657,7.4,1,2,3,10,Free,Medium
+"Jiobp Jio-bp Mobility Station, Santokhgarh","Jio-bp Pulse Charge",NULL,"Himachal Pradesh",Una,Una,31.3538966,76.29067,7,1,0,1,10,₹22.99/kWh,Medium
+"Nangal HP center","HPCL eCharge",Numocity,Punjab,Rupnagar,Daroli,31.3116487,76.4172461,30,0,2,2,10,₹14/kWh,Medium
+"MS/HSD TEJPAL & AKSHIT FILLING STATION","HPCL eCharge",Numocity,Punjab,"Shahid Bhagat Singh Nagar","Thathiala Dhaha",31.0800031,76.24446729,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Gwalthai","Jio-bp Pulse Charge",NULL,"Himachal Pradesh","Bilaspur_Himachal Pradesh",Bilaspur,31.40574,76.407253,3,3,0,3,10,₹22.99/kWh,Slow
+"Royal Auto Service","HPCL eCharge",Numocity,Punjab,Hoshiarpur,Benewal,31.4060719,76.0183751,30,0,2,2,10,₹14/kWh,Medium
+"Relux Charging Station Sector 37 - C","Relux Electric",Numocity,Chandigarh,Chandigarh,"Sector 37",30.7382,76.74938,60,1,2,2,10,₹11.17/kWh,Fast
+"CH | Chandigarh | MS CTCO Petrol & CNG Station",ChargeZone,BEL,Chandigarh,Chandigarh,Chandigarh,30.7679125,76.7496406,30,0,2,2,10,₹15/kWh,Medium
+"HPCL Amar",Glida,NULL,Chandigarh,Chandigarh,Chandigarh,30.7411596,76.7245314,60,0,4,4,10,₹18.99/kWh,Fast
+"CH | Chandigarh | JW Marriott Chandigarh",ChargeZone,"ChargeZone - B2C",Chandigarh,Chandigarh,Chandigarh,30.7268489,76.76683246,60,0,2,2,10,₹22/kWh,Fast
+"Relux Charging Station - sector 34A","Relux Electric",Numocity,Chandigarh,Chandigarh,"Sector 34",30.723293,76.766475,120,1,2,2,10,₹11.17/kWh,Fast
+"Jiobp Piccadily Square Mall, Chandigarh","Jio-bp Pulse Charge","ChargeZone - B2C",Chandigarh,Chandigarh,Chandigarh,30.723613,76.7677253,60,1,2,2,10,₹23.99/kWh,Fast
+"Relux Charging Station -  Sector 34B","Relux Electric",Numocity,Chandigarh,Chandigarh,"Sector 34",30.724017,76.7689712,120,1,2,2,10,₹11.17/kWh,Fast
+"Jiobp TDI Mall Chandigarh","Jio-bp Pulse Charge",NULL,Chandigarh,Chandigarh,Chandigarh,30.7428429,76.7851307,90,0,2,2,10,₹25.99/kWh,Fast
+"PB | Mohali | M/S ESS VEE Filling Station",ChargeZone,BEL,Chandigarh,Chandigarh,Mohali,30.720487,76.729234,30,3,2,5,10,₹15/kWh,Medium
+"State bank of India Sector 17A (Private charger)","Tata Power",NULL,Chandigarh,Chandigarh,Chandigarh,30.740275,76.788856,7.4,1,0,1,10,Free,Medium
+"2021860-PINE DRIVE PETRO MART","eDrive BPCL",NULL,Punjab,"Sahibzada Ajit Singh Nagar",Balachaur,30.72935,76.71528,60,0,2,2,10,₹14/kWh,Fast
+"Hotel The Yellow Nayagaon","Tata Power",NULL,Chandigarh,Chandigarh,Mohali,30.771228,76.796964,25,0,1,1,10,₹21/kWh,Medium
+"GLIDA HPCL Vishal",Glida,NULL,Chandigarh,Chandigarh,Chandigarh,30.705626,76.787688,60,0,2,2,10,₹18.99/kWh,Fast
+"TATA Motors (RSA Motors)","Tata Power",Numocity,Chandigarh,Chandigarh,Chandigarh,30.699071,76.785535,30,0,2,2,10,₹21/kWh,Medium
+"Hotel Turquoise","Adani Total Energies Limited",Numocity,Chandigarh,Chandigarh,Chandigarh,30.7020107,76.7909869,30,0,1,1,10,₹25.99/kWh,Medium
+"HR | Pinjore | MS Haryana Forest Ltd",ChargeZone,BEL,Haryana,Panchkula,Pinjore,30.9111125,76.8132656,30,0,2,2,10,₹15/kWh,Medium
+"Hotel R. Maidens","Adani Total Energies Limited",Numocity,"Himachal Pradesh",Solan,Solan,30.9007356,76.9667213,30,0,1,1,10,₹25.99/kWh,Medium
+"BBN FILLING STATION","HPCL eCharge",Numocity,"Himachal Pradesh",Solan,Baddi,30.9485733,76.7761933,30,0,2,2,10,₹14/kWh,Medium
+"Inox Mall NH-22 - ChargeJet",Chargejet,"ChargeZone - B2C",Haryana,Panchkula,Panchkula,30.755743,76.9069595,160,0,2,2,10,₹24/kWh,Fast
+"HR | Panchkula | MS Truck Supplier Haryana",ChargeZone,BEL,Haryana,Panchkula,Panchkula,30.7547942,76.90508522,30,0,2,2,10,₹15/kWh,Medium
+"Jiobp Omaxe India Trade Tower, New Chandigarh","Jio-bp Pulse Charge",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Patiala,30.8232185,76.7347191,60,0,2,2,10,₹22.99/kWh,Fast
+"2007706-CHAWLA SERVICE CENTRE","eDrive BPCL",Numocity,Haryana,Panchkula,Panchkula,30.744923,76.903397,30,0,1,1,10,₹14/kWh,Medium
+"The Oberoi Sukhvilas Charging Station","Tata Power",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.864801,76.71443,60,0,2,2,10,₹21/kWh,Fast
+"IOCL Filling Station, IT Habitat","Tata Power",Numocity,Chandigarh,Chandigarh,Chandigarh,30.731143,76.836682,25,0,2,2,10,₹21/kWh,Medium
+"Jiobp Omaxe Clocktown, New Chandigarh","Jio-bp Pulse Charge",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.813024,76.700853,7,1,2,3,10,₹23.99/kWh,Medium
+"Alpha Chandigarh Hospital","Adani Total Energies Limited",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Chandigarh,30.7714186,76.5810985,60,0,2,2,10,₹25.99/kWh,Fast
+"TDI Business Centre Mohali","Tata Power",NULL,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.7366917,76.6803752,25,0,2,2,10,₹21/kWh,Medium
+"TDI Connaught Plaza, Mohali","Tata Power",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.724144,76.682068,60,0,2,2,10,₹21/kWh,Fast
+"Parkwood Glade, Chandigarh (EVRE-PB0004)Private Residential Charging",EVRE,NULL,Punjab,"Sahibzada Ajit Singh Nagar","Sahibzada Ajit Singh Nagar",30.718005,76.655902,3.3,4,0,2,10,₹16/kWh,Slow
+"Jiobp TDI Mohali-1","Jio-bp Pulse Charge",NULL,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.7232522,76.6856088,60,0,4,4,10,₹23.99/kWh,Fast
+"Surya Funcity Ltd","Adani Total Energies Limited",Numocity,Haryana,Panchkula,Chandigarh,30.6416729,76.8904026,7.4,1,2,3,10,₹25.99/kWh,Medium
+"2002924-HIRDA RAM MANSA RAM","eDrive BPCL",NULL,Punjab,"Sahibzada Ajit Singh Nagar",Patiala,30.614457,76.851232,60,0,2,2,10,₹14/kWh,Fast
+"Hotel Swan 2","Adani Total Energies Limited",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Daffarpur,30.650544,76.855755,3.3,1,1,2,10,₹25.99/kWh,Slow
+"Trishla Plus Homes","Adani Total Energies Limited",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.656708,76.8657395,3.3,4,0,4,10,₹17.9/kWh,Slow
+"Mid Town Business Park","Adani Total Energies Limited",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.661502,76.863223,30,0,1,1,10,₹25.99/kWh,Medium
+"Escon Arena Apartment (Private Charger)","Tata Power",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.628533,76.828524,7.4,1,0,1,10,₹17/kWh,Medium
+"Hotel Swan","Adani Total Energies Limited",Numocity,Punjab,"Sahibzada Ajit Singh Nagar","Zirakpur, Sas Nagar,",30.659132,76.844535,10,3,1,4,10,₹25.99/kWh,Medium
+"The Kleo Hotel - Cross Bye","Adani Total Energies Limited",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.624813,76.8248187,60,0,2,2,10,₹25.99/kWh,Fast
+"Decathlon Zirakpur","Tata Power",NULL,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.619328,76.824753,30,0,1,1,10,₹21/kWh,Medium
+"The Eminence",goEgo,NULL,Punjab,"Sahibzada Ajit Singh Nagar",Zirakpur,30.6312462,76.8222835,NULL,5,0,5,10,₹12-17/kWh,Unknown
+"Mehar Hospital","Adani Total Energies Limited",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.6307167,76.8215333,60,0,2,2,10,₹25.99/kWh,Fast
+"Hotel Mandarin ( A&K Enterprises)","Adani Total Energies Limited",Numocity,Haryana,NULL,Chandigarh,30.6651827,76.8469582,60,0,2,2,10,₹25.99/kWh,Fast
+"Jiobp Metro Cash & Carry - Chandigarh","Jio-bp Pulse Charge",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Zirakpur,30.640451,76.821962,60,0,2,2,10,₹23.99/kWh,Fast
+"Metro Plaza City Market","Adani Total Energies Limited",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Zirakpur,30.6438751,76.8197475,10,3,1,4,10,₹25.99/kWh,Medium
+"HR |  Panchkula | Berkeley Hyundai",ChargeZone,"ChargeZone - B2C",Haryana,NULL,Panchkula,30.6683598,76.84072779,60,0,2,2,10,₹21.5/kWh,Fast
+"Jiobp Voco Hotel Panchkula","Jio-bp Pulse Charge",NULL,Haryana,Panchkula,"Panchkula Urban Estate",30.688672,76.871509,90,0,2,2,10,₹25.99/kWh,Fast
+"Jiobp Welcome Hotel by ITC Hotels, Bella Vista, Panchkula","Jio-bp Pulse Charge",Numocity,Haryana,Panchkula,"Panchkula Urban Estate",30.70028,76.861181,60,0,2,2,10,₹25.99/kWh,Fast
+"Jiobp Disha Arcade Complex","Jio-bp Pulse Charge",NULL,Haryana,Panchkula,"Panchkula Urban Estate",30.7219135,76.8524115,60,0,2,2,10,₹22.99/kWh,Fast
+"Statiq x TATA.ev Elante Mall Chandigarh Station",Statiq,HMIL,Chandigarh,Chandigarh,Chandigarh,30.70577,76.801399,60,0,4,4,10,₹23/kWh,Fast
+"Jiobp Nexus Elante Chandigarh","Jio-bp Pulse Charge",Numocity,Chandigarh,Chandigarh,Chandigarh,30.7070126,76.800313,7,1,2,3,10,₹23.99/kWh,Medium
+"CH | Chandigarh | Charisma Hyundai",ChargeZone,"ChargeZone - B2C",Chandigarh,Chandigarh,Chandigarh,30.7133491,76.80879803,60,0,2,2,10,₹22/kWh,Fast
+"GLIDA HPCL Manimazra",Glida,NULL,Chandigarh,Chandigarh,Chandigarh,30.7098651,76.828621,60,0,2,2,10,₹18.99/kWh,Fast
+"Paras Downtown - ChargeJet",Chargejet,"ChargeZone - B2C",Punjab,"Sahibzada Ajit Singh Nagar",Zirakpur,30.6601875,76.8221875,120,0,2,2,10,₹23/kWh,Fast
+"Highland Park Highrise","Adani Total Energies Limited",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.6478215,76.7948474,7.4,4,0,4,10,₹17.9/kWh,Medium
+"Aura Gazania","Adani Total Energies Limited",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.643661,76.8016412,7.4,2,0,2,10,₹17.9/kWh,Medium
+"DLF Chandigarh IT Park Sec 13 Charging Station (Parking Free Only for 2 Hour)","Tata Power",NULL,Haryana,NULL,Panchkula,30.727897,76.846619,7.4,1,2,3,10,₹24/kWh,Medium
+"GLIDA DLF Chandigarh",Glida,NULL,Haryana,NULL,Chandigarh,30.728913,76.845857,60,0,2,2,10,₹18.99/kWh,Fast
+"Metro Developers - Metro Trade Center","Adani Total Energies Limited",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Zirakpur,30.6363397,76.806916,7.4,1,1,2,10,₹24-25.99/kWh,Medium
+"Jiobp JD Tower, Zirakpur","Jio-bp Pulse Charge",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Zirakpur,30.638661,76.802809,60,0,2,2,10,₹22.99/kWh,Fast
+"TML Mohali Automobiles Sec 82","Tata Power",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.65441,76.739057,25,0,1,1,10,₹21/kWh,Medium
+"IOCL Filling Station, Sec-65 Mohali","Tata Power",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.679723,76.7466572,15,0,3,3,10,₹21-24/kWh,Medium
+"GLIDA MG Mohali Sector 82",Glida,NULL,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.6615234,76.733668,50,0,2,2,10,₹18.99/kWh,Fast
+"PB | Mohali | Nanuan's Travel",ChargeZone,Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.6502899,76.7326777,60,0,2,2,10,₹15/kWh,Fast
+"Jugraj Punjabi Dhaba",Ecoplug,NULL,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.56746,76.833172,3.52,3,2,5,10,NULL,Slow
+"PB | Dera Bassi | Golden Hut",ChargeZone,"ChargeZone - B2C",Punjab,"Sahibzada Ajit Singh Nagar",Darabashi,30.544553,76.821283,90,0,2,2,10,₹22/kWh,Fast
+"Pappi Dhaba","Adani Total Energies Limited",Numocity,Punjab,Patiala,Zirakpur,30.603727,76.771012,3.3,1,2,3,10,₹25.99/kWh,Slow
+"Chandigarh Royal City, Chandigarh (EVRE-HR0014)Private _ Residential Charging",EVRE,Numocity,Punjab,Patiala,Banur,30.575593,76.741894,3.3,6,2,3,10,₹0-13.3/kWh,Slow
+"Jiobp TDI Connaught Place, Mohali","Jio-bp Pulse Charge",NULL,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.6784906,76.6684821,60,0,4,4,10,₹22.99/kWh,Fast
+"Sangeeta Market","Adani Total Energies Limited",Numocity,Punjab,"Fatehgarh Sahib","Fatehgarh Sahib",30.649324,76.536736,60,0,2,2,10,₹25.99/kWh,Fast
+"Statiq Virsa Dhaba Station",Statiq,Numocity,Punjab,"Fatehgarh Sahib",Sirhind,30.647171,76.529096,60,0,2,2,10,₹23/kWh,Fast
+"Punjabi Rasoi","Adani Total Energies Limited",Numocity,Punjab,"Fatehgarh Sahib","Fatehgarh Sahib",30.645511,76.5270241,3.3,1,2,3,10,₹17.9-25.99/kWh,Slow
+"The Aggarsen Cooperative HB Society Ltd","Adani Total Energies Limited",Numocity,Punjab,"Sahibzada Ajit Singh Nagar","Sas Nagar",30.692917,76.693894,7.4,4,0,4,10,₹25.99/kWh,Medium
+"Multitech Towers, Mohali (Private Charger)","Tata Power",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.702912,76.680339,7.4,2,0,2,10,₹13.5/kWh,Medium
+"Jiobp Best Western Plus, Mohali","Jio-bp Pulse Charge",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Mohali,30.6996942,76.6929745,60,0,2,2,10,₹22.99/kWh,Fast
+"District One, Mohali ( EVRE-PB0001)",EVRE,NULL,Punjab,"Sahibzada Ajit Singh Nagar","Sahibzada Ajit Singh Nagar",30.680672,76.723037,7.4,6,0,3,10,₹0-13.3/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Rajpura -Exit","Jio-bp Pulse Charge",NULL,Punjab,Patiala,Rajpura,30.513982,76.64942,11,1,0,1,10,₹22.99/kWh,Medium
+"Bajwa Dhaba","Adani Total Energies Limited",Numocity,Punjab,Patiala,"Patiala, Pb",30.530912,76.516801,3.3,1,2,3,10,₹17.9-25.99/kWh,Slow
+"Mehta energy station","HPCL eCharge",Numocity,Punjab,Patiala,Patiala,30.532214,76.514135,30,0,2,2,10,₹14/kWh,Medium
+"C Gems and Jewels - HP","HPCL eCharge",Numocity,Punjab,"Fatehgarh Sahib","Fatehgarh Sahib",30.550331,76.486641,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Indo American Diner (Highway Food Express)","Jio-bp Pulse Charge","ChargeZone - B2C",Punjab,"Fatehgarh Sahib",Adampur,30.549415,76.48486,60,0,2,2,10,₹23.99/kWh,Fast
+"Multani Dhabha","Adani Total Energies Limited",Numocity,Punjab,"Fatehgarh Sahib",Patiala,30.5613877,76.464767,60,0,2,2,10,₹25.99/kWh,Fast
+"ID (ci8qfn) RAJ PETRO LUBES","HPCL eCharge",Numocity,Punjab,Ludhiana,Khanna,30.71633,76.2440783,30,0,2,2,10,₹14/kWh,Medium
+"Bhagat Filling Station 36",Yocharge,NULL,Punjab,Ludhiana,Khanna,30.724384,76.211809,30,0,1,1,10,₹14/kWh,Medium
+"Khalsa Oil Store","HPCL eCharge",Numocity,Punjab,Ludhiana,Khanna,30.71102,76.20654,30,0,1,1,10,₹14/kWh,Medium
+"Statiq Celebration Bazar Charging Station",Statiq,HMIL,Punjab,Ludhiana,Ludhiana,30.686827,76.252388,120,0,2,2,10,₹23/kWh,Fast
+"Jiobp Jio-bp Mobility Station, Mandi Govindgarh","Jio-bp Pulse Charge",Numocity,Punjab,"Fatehgarh Sahib",Gobindgarh,30.6500541,76.2756865,7,1,0,1,10,₹22.99/kWh,Medium
+"Cheema Haveli Sirhind","Adani Total Energies Limited",Numocity,Punjab,"Fatehgarh Sahib","Fatehgarh Sahib",30.639921,76.343067,7.4,4,1,4,10,₹17.9-25.99/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Doraha","Jio-bp Pulse Charge",Numocity,Punjab,Ludhiana,Payal,30.760831,76.087786,60,0,2,2,10,₹22.99/kWh,Fast
+"Statiq x TATA.ev Mittran Da Dhaba Station",Statiq,"ChargeZone - B2C",Punjab,"Fatehgarh Sahib","Fatehgarh Sahib",30.788271,76.408812,120,0,2,2,10,₹23/kWh,Fast
+"Raj Royal Dhaba",Ecoplug,"ChargeZone - B2C",Punjab,"Fatehgarh Sahib",Fatehgarh,30.78757,76.41528,3.36,3,2,5,10,₹18-24/kWh,Slow
+"Avinash Singh paramjit kaur","HPCL eCharge",Numocity,Punjab,Ludhiana,Ludhiana,30.7722358,76.0697259,30,0,2,2,10,₹14/kWh,Medium
+"2021945-SHRI GURU RAM DAS FILLING STATION","eDrive BPCL",Numocity,Punjab,"Fatehgarh Sahib",Ludhiana,30.58614,76.23398,60,0,2,2,10,₹14/kWh,Fast
+"2002916-BUAL FILLING STATION","eDrive BPCL",Numocity,Punjab,Ludhiana,Ludhiana,30.85093,76.08891,60,0,2,2,10,₹14/kWh,Fast
+"2002911-GURBUX SINGH KHEM SINGH","eDrive BPCL",Numocity,Punjab,Ludhiana,"Budha Theh",30.784596,76.049542,30,0,3,3,10,₹14/kWh,Medium
+"Statiq KFC Doraha Station",Statiq,Numocity,Punjab,Ludhiana,Doraha,30.786762,76.046883,60,0,2,2,10,₹23/kWh,Fast
+"2002946-SAHEED DARSHAN FILLING STATION","eDrive BPCL",Numocity,Punjab,Ludhiana,Ludhiana,30.90177,76.13684,60,0,2,2,10,₹14/kWh,Fast
+"2003068-SHREE BALASUNDARI FUELS","eDrive BPCL",Numocity,Punjab,Ludhiana,Ludhiana,30.85872,75.99618,60,0,2,2,10,₹14/kWh,Fast
+"2023760-AMRIT FUELS","eDrive BPCL",Numocity,Punjab,Ludhiana,Ludhiana,30.81804,76.00001,60,0,2,2,10,₹14/kWh,Fast
+"PB | Sahnewal | Red Mango - The Grand Pearl",ChargeZone,"ChargeZone - B2C",Punjab,Ludhiana,Sahnewal,30.8214336,75.99521777,120,0,2,2,10,₹22/kWh,Fast
+"GK County",Ecoplug,"ChargeZone - B2C",Punjab,Ludhiana,Ludhiana,30.868727,75.973793,3.36,3,2,5,10,NULL,Slow
+"HOTEL MARK INN BROTHER DHABA","Adani Total Energies Limited",Numocity,Punjab,Ludhiana,Ludhiana,30.8348824,75.9766039,60,0,2,2,10,₹25.99/kWh,Fast
+"Hp lotay energic centre","HPCL eCharge",Numocity,Punjab,Ludhiana,"Mangli Nichhi",30.8780642,75.95860635,30,0,2,2,10,₹14/kWh,Medium
+"2002917-FREINDS FILLING STATION","eDrive BPCL",Numocity,Punjab,Ludhiana,Ludhiana,30.84334,75.9627,60,0,2,2,10,₹14/kWh,Fast
+"MG Gitansh Motors GT Road Jugiana Charging Station","Tata Power",Numocity,Punjab,Ludhiana,Ludhiana,30.857873,75.936632,50,0,2,2,10,₹24/kWh,Fast
+"Jiobp Jio-bp Mobility Station,Jalandhar(Nakodar 2)","Jio-bp Pulse Charge",NULL,Punjab,Jalandhar,Jalandhar,31.1830642,75.5014141,3,3,0,3,10,₹22.99/kWh,Slow
+"2002922-SIDDHU FILLING STATION","eDrive BPCL",Numocity,Punjab,Ludhiana,Firozpur,30.81742,75.54454,60,0,2,2,10,₹14/kWh,Fast
+"SAS HP Gohira","HPCL eCharge",Numocity,Punjab,Jalandhar,Jalandhar,31.1866776,75.50044927,30,0,1,1,10,₹14/kWh,Medium
+"Jatindera service center","HPCL eCharge",Numocity,Punjab,Ludhiana,Mann,30.8197354,75.5635581,30,0,2,2,10,₹14/kWh,Medium
+"HP Petrol Pump Rangla","HPCL eCharge",Numocity,Punjab,Moga,"Ferozwal Mangal Singh Wala",30.9862392,75.27675837,30,0,1,1,10,₹14/kWh,Medium
+"PB | Jagraon | Moga Dhaba",ChargeZone,"ChargeZone - B2C",Punjab,Ludhiana,Jagraon,30.8112585,75.43640072,30,0,2,2,10,₹22/kWh,Medium
+"majha malwa","HPCL eCharge",Numocity,Punjab,Moga,Bahadurwala,30.9685479,75.25315449,30,0,2,2,10,₹14/kWh,Medium
+"Gahaur Filling Station - 2002877","eDrive BPCL",Numocity,Punjab,Ludhiana,Ludhiana,30.86133,75.71941,30,0,1,1,10,₹14/kWh,Medium
+"BAWA PETRO","HPCL eCharge",Numocity,Punjab,Jalandhar,Phillaur,31.0145942,75.7825687,30,0,2,2,10,₹14/kWh,Medium
+"Kudrat hp","HPCL eCharge",Numocity,Punjab,Jalandhar,Phillaur,31.007861,75.7856703,60,0,2,2,10,₹14/kWh,Fast
+"Sunview Enclave, Ayali Kalan","Tata Power",Numocity,Punjab,Ludhiana,Ludhiana,30.900605,75.762152,60,0,2,2,10,₹21/kWh,Fast
+"2013665-RAMA FUELS AND SERVICES","eDrive BPCL",Numocity,Punjab,Jalandhar,Phillaur,31.040489,75.783659,30,0,1,1,10,₹14/kWh,Medium
+"-Preet Basant HP","HPCL eCharge",Numocity,Punjab,Jalandhar,Phillaur,31.05862,75.7818367,30,0,2,2,10,₹14/kWh,Medium
+"HAMARA PUMP JALALABAD EAST","HPCL eCharge",Numocity,Punjab,Moga,"Jalalabad East",30.9028329,75.22823751,30,0,2,2,10,₹14/kWh,Medium
+"Nirvana Club Ludhiana Charging Station","Tata Power",NULL,Punjab,Ludhiana,Ludhiana,30.918589,75.779266,7.4,1,0,1,10,₹21/kWh,Medium
+"PPR Village","Adani Total Energies Limited",Numocity,Punjab,Kapurthala,Phagwara,31.2486078,75.7659593,60,0,2,2,10,₹25.99/kWh,Fast
+"THE CUBO Charging Station","Tata Power",NULL,Punjab,Kapurthala,Kapurthala,31.247768,75.76756,60,0,2,2,10,₹21/kWh,Fast
+"Jiobp Eastwoods Village, Jalandhar","Jio-bp Pulse Charge",Numocity,Punjab,Kapurthala,Phagwara,31.2738048,75.6846183,60,0,2,2,10,₹25.99/kWh,Fast
+"IOCL- Kapoor Petroleum, Phagwara Charging Station","Tata Power",Numocity,Punjab,Kapurthala,Kapurthala,31.188274,75.773634,30,0,1,1,10,₹21/kWh,Medium
+"Jiobp Best Western Plus Phagwara","Jio-bp Pulse Charge",Numocity,Punjab,"Shahid Bhagat Singh Nagar",Phagwara,31.2141638,75.8140969,60,0,2,2,10,₹22.99/kWh,Fast
+"Statiq x TATA.ev Haveli Jalandhar Station",Statiq,HMIL,Punjab,Jalandhar,Jalandhar,31.27837,75.676223,120,0,2,2,10,₹23/kWh,Fast
+"Akal filling station","HPCL eCharge",Numocity,Punjab,Kapurthala,Jamalpur,31.17015,75.774505,30,0,2,2,10,₹14/kWh,Medium
+"PB | Jalandhar | Goyal Hyundai",ChargeZone,"ChargeZone - B2C",Punjab,Jalandhar,Jalandhar,31.2872553,75.6624147,60,0,2,2,10,₹22/kWh,Fast
+"Majestic Grand Hotel","Adani Total Energies Limited",Numocity,Punjab,Jalandhar,Paragpur,31.290791,75.659535,30,0,1,1,10,₹25.99/kWh,Medium
+"IOCL Ludhiana Jalandhar Road Paragpur Charging Station","Tata Power",Numocity,Punjab,Jalandhar,Jalandhar,31.2916321,75.6566296,30,0,1,1,10,₹21/kWh,Medium
+"Saffron Tower","Adani Total Energies Limited",Numocity,Punjab,Jalandhar,Jalandhar,31.2936637,75.6548069,7.4,1,1,2,10,₹17.9-25.99/kWh,Medium
+"Kosmo Tata Motors",Xobolt,"ChargeZone - B2C",Punjab,Jalandhar,Jalandhar,31.2981191,75.647727,30,0,1,1,10,₹22.45/kWh,Medium
+"Jaswal Petroleum","HPCL eCharge",Numocity,Punjab,"Shahid Bhagat Singh Nagar","Jasso Majara",31.204422,75.858551,30,0,2,2,10,₹14/kWh,Medium
+"HARKARTAR HP FILLING STATION","HPCL eCharge",Numocity,Punjab,"Shahid Bhagat Singh Nagar","Banga Rural",31.2037359,75.8739219,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Best Western Plus Jalandhar","Jio-bp Pulse Charge",Numocity,Punjab,Jalandhar,Jalandhar,31.3105907,75.6042861,60,0,2,2,10,₹23.99/kWh,Fast
+"Jiobp Metro Cash & Carry- Jalandhar","Jio-bp Pulse Charge",Numocity,Punjab,Jalandhar,Jalandhar,31.356313,75.591948,60,0,2,2,10,₹22.99/kWh,Fast
+"HP FUEL FORCE","HPCL eCharge",Numocity,Punjab,Jalandhar,Sarmastpur,31.412441,75.6140596,30,0,2,2,10,₹14/kWh,Medium
+"Statiq Golden Tulip Jalandhar Station",Statiq,"ChargeZone - B2C",Punjab,Jalandhar,Jalandhar,31.356951,75.583646,60,0,2,2,10,₹23/kWh,Fast
+"Sunpreet Petro Palaza","HPCL eCharge",Numocity,Punjab,Jalandhar,Jalandhar,31.3608844,75.5637423,30,0,2,2,10,₹14/kWh,Medium
+"IOCL Amar Highway GT Road Jalandhar Charging Station","Tata Power",Numocity,Punjab,Jalandhar,Jalandhar,31.361677,75.562079,25,0,2,2,10,₹21/kWh,Medium
+"IOCL Karari Fuels NH 44","Tata Power",Numocity,Punjab,Jalandhar,Jalandhar,31.431348,75.620357,25,0,2,2,10,₹21/kWh,Medium
+"Royal Ev",Ecoplug,NULL,Punjab,Jalandhar,Jalandhar,31.33336,75.56912,3.3,3,0,3,10,₹18/kWh,Slow
+"Jiobp Ramada by Wyndham Jalandhar City Centre","Jio-bp Pulse Charge",NULL,Punjab,Jalandhar,Jalandhar,31.3227735,75.5812584,90,0,2,2,10,₹25.99/kWh,Fast
+"Hotel President","Adani Total Energies Limited",Numocity,Punjab,Jalandhar,Jalandhar,31.3165328,75.5910155,7.4,1,1,2,10,₹17.9-25.99/kWh,Medium
+"Moon filling station","HPCL eCharge",Numocity,Punjab,Jalandhar,Jalandhar,31.3373478,75.5382067,30,0,2,2,10,₹14/kWh,Medium
+"PPR Mall","Adani Total Energies Limited",Numocity,Punjab,Jalandhar,Jalandhar,31.2982138,75.5835513,60,0,2,2,10,₹25.99/kWh,Fast
+"Parkash filling station","HPCL eCharge",Numocity,Punjab,Jalandhar,"Kartarpur Rural",31.450444,75.4735818,30,0,1,1,10,₹14/kWh,Medium
+"Gem Petro Mart","HPCL eCharge",Numocity,Punjab,Jalandhar,Jalandhar,31.2993648,75.56074299,60,0,2,2,10,₹14/kWh,Fast
+"Jalandhar Height, 1","Adani Total Energies Limited",Numocity,Punjab,Jalandhar,Jalandhar,31.268875,75.58404,10,3,2,5,10,₹25.99/kWh,Medium
+"Luxotic Commercial","Adani Total Energies Limited",Numocity,Punjab,Jalandhar,Jalandhar,31.2682528,75.587103,30,0,1,1,10,₹25.99/kWh,Medium
+"Kartar filling station","HPCL eCharge",NULL,Punjab,"Tarn Taran",Marhana,31.207298,74.954401,30,0,1,1,10,₹14/kWh,Medium
+"guru nank dev filling station","HPCL eCharge",Numocity,Punjab,"Tarn Taran","Tarn Taran",31.3151855,74.95319591,30,0,2,2,10,₹14/kWh,Medium
+"Gill Kahlon Hotel and Restaurant","Adani Total Energies Limited",Numocity,Punjab,NULL,Firozpur,31.1438658,74.9540302,7.4,1,2,3,10,₹17.9-25.99/kWh,Medium
+"C One Restaurent Bar & Banquet Hall","Adani Total Energies Limited",Numocity,Punjab,Ludhiana,Ludhiana,30.7364294,75.8502755,60,0,2,2,10,₹25.99/kWh,Fast
+"Ganpat rai sanjeev kumar","HPCL eCharge",Numocity,Punjab,Ludhiana,Lehra,30.7019524,75.8477547,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Omaxe Royal Street ludhiana","Jio-bp Pulse Charge",Numocity,Punjab,Ludhiana,Ludhiana,30.849887,75.796568,60,0,2,2,10,₹23.99/kWh,Fast
+"Statiq Greenwood Dhaba Station",Statiq,HMIL,Punjab,NULL,Ludhiana,30.685618,75.852521,120,0,2,2,10,₹23/kWh,Fast
+"Barista and Subway Cafe (M/s Futura Falkon)",Ecoplug,"ChargeZone - B2C",Punjab,NULL,Ludhiana,30.684875,75.852393,3.36,3,2,5,10,₹24/kWh,Slow
+"2002981-KAPILA FUELS","eDrive BPCL",Numocity,Punjab,Sangrur,Ludhiana,30.67135,75.85446,60,0,2,2,10,₹14/kWh,Fast
+"Delta City","Adani Total Energies Limited",Numocity,Punjab,Ludhiana,Ludhiana,30.8275547,75.8683178,60,0,2,2,10,₹25.99/kWh,Fast
+"2002955-ALAMGIR AUTO FUELS","eDrive BPCL",NULL,Punjab,Ludhiana,Ludhiana,30.840439,75.856027,60,0,2,2,10,₹14/kWh,Fast
+"2013986-TERI OAT FUEL STATION","eDrive BPCL",Numocity,Punjab,Ludhiana,Ludhiana,30.844399,75.855736,60,0,2,2,10,₹14/kWh,Fast
+"Westend Mall Charging Station (Parking Fee Applicable)","Tata Power",NULL,Punjab,Ludhiana,Ludhiana,30.885935,75.788055,30,0,1,1,10,₹21/kWh,Medium
+"Statiq Grand Walk Station",Statiq,"ChargeZone - B2C",Punjab,Ludhiana,Ludhiana,30.886987,75.790557,22,1,2,3,10,₹23/kWh,Medium
+"GK Vally",Ecoplug,"ChargeZone - B2C",Punjab,Ludhiana,Ludhiana,30.83064,75.89617,3.36,3,2,5,10,₹18-24/kWh,Slow
+"Statiq Paragon Waterfront Station",Statiq,Numocity,Punjab,Ludhiana,Ludhiana,30.901789,75.779945,22,1,2,3,10,₹23/kWh,Medium
+"Jiobp Hotel Riyasat","Jio-bp Pulse Charge",NULL,Punjab,Ludhiana,Ludhiana,30.8853912,75.8878784,60,0,2,2,10,₹22.99/kWh,Fast
+"Chevron Klassik Hotels Pvt Ltd","Adani Total Energies Limited",Numocity,Punjab,Ludhiana,Ludhiana,30.8800803,75.898451,60,0,2,2,10,₹25.99/kWh,Fast
+"PB | Ludhiana | Grover hyundai",ChargeZone,"ChargeZone - B2C",Punjab,Ludhiana,Ludhiana,30.8731711,75.90941747,60,0,2,2,10,₹21/kWh,Fast
+"Exotic Commercials Pvt Ltd","Adani Total Energies Limited",Numocity,Punjab,Ludhiana,Ludhiyana,30.9101544,75.8829293,7.4,1,1,1,10,₹25.99/kWh,Medium
+"2002993-SHRI BALAJI POWER POINT","eDrive BPCL",Numocity,Punjab,Ludhiana,Ludhiana,30.865089,75.926824,60,0,2,2,10,₹14/kWh,Fast
+"Jiobp Omaxe Plaza Ludhiana","Jio-bp Pulse Charge",Numocity,Punjab,Ludhiana,Ludhiana,30.9034939,75.8333961,60,0,2,2,10,₹23.99/kWh,Fast
+"Jiobp Park Plaza Ludhiana","Jio-bp Pulse Charge",Numocity,Punjab,Ludhiana,Ludhiana,30.9014126,75.831378,60,0,2,2,10,₹23.99/kWh,Fast
+"City fuel centre","HPCL eCharge",Numocity,Punjab,Ludhiana,Ludhiana,30.9211903,75.8747111,30,0,2,2,10,₹14/kWh,Medium
+"Pathak Power Point","HPCL eCharge",Numocity,Punjab,Ludhiana,Ludhiana,30.892686,75.927554,30,0,2,2,10,₹14/kWh,Medium
+"Pavillion Mall, Old Session Court Road (Free Parking for 2 Hours)","Tata Power",Numocity,Punjab,Ludhiana,Ludhiana,30.9159582,75.8407181,30,0,2,2,10,₹21/kWh,Medium
+"IOCL Dwar Fuels Ludhiana Charging Station","Tata Power",Numocity,Punjab,Ludhiana,Ludhiana,30.926975,75.873265,30,0,1,1,10,₹21/kWh,Medium
+"HP ASIA HIGHWAY SERVICES","HPCL eCharge",Numocity,Punjab,Ludhiana,Ludhiana,30.941296,75.834601,30,0,2,2,10,₹14/kWh,Medium
+"Malhotra Regency","Adani Total Energies Limited",Numocity,Punjab,Ludhiana,Ludhiana,30.9559481,75.8214862,7.4,1,2,3,10,₹25.99/kWh,Medium
+"2003057-RISHI SERVICE STATION","eDrive BPCL",Numocity,Punjab,Ludhiana,Ludhiana,30.91758,75.80124,60,0,2,2,10,₹14/kWh,Fast
+"2003024-AVIRAL PETRO MART","eDrive BPCL",Numocity,Punjab,Ludhiana,Ludhiana,30.90501,75.820785,60,0,2,2,10,₹14/kWh,Fast
+"Shivalik HP","HPCL eCharge",Numocity,Punjab,Ludhiana,Ludhiana,30.90314,75.781467,30,0,1,1,10,₹14/kWh,Medium
+"Jiobp Sukhmani Square","Jio-bp Pulse Charge",Numocity,Punjab,Ludhiana,Ludhiana,30.9048798,75.7742336,60,0,2,2,10,₹23.99/kWh,Fast
+"Saroj Filling Station","HPCL eCharge",Numocity,Punjab,Sangrur,Malerkotla,30.53204,75.88689,30,0,1,1,10,₹14/kWh,Medium
+"Chetan Filling Station","HPCL eCharge",Numocity,Punjab,Moga,Moga,30.795253,75.165683,30,0,2,2,10,₹14/kWh,Medium
+"Ekam filling station","HPCL eCharge",Numocity,Punjab,Moga,Moga,30.8400516,75.2075646,30,0,2,2,10,₹14/kWh,Medium
+"Shri nankana sahib filling station","HPCL eCharge",Numocity,Punjab,Moga,Moga,30.7607435,75.1189465,30,0,2,2,10,₹14/kWh,Medium
+"Hamara Pump Kangar","HPCL eCharge",Numocity,Punjab,Bathinda,Kangar,30.485924,75.227825,30,0,2,2,10,₹14/kWh,Medium
+"Zira Petroleum","HPCL eCharge",NULL,Punjab,Firozpur,Zira,30.965883,75.00517,30,0,2,2,10,₹14/kWh,Medium
+"Arora HPCL","HPCL eCharge",Numocity,Punjab,Firozpur,Sekhwan,30.903662,74.9441764,30,1,1,2,10,₹14/kWh,Medium
+"2009336-BHARAT RATAN OIL CO.","eDrive BPCL",Numocity,Punjab,Bathinda,Rampura,30.417335,75.227551,60,0,2,2,10,₹14/kWh,Fast
+"SANDHU PETROLEUM","HPCL eCharge",Numocity,Punjab,Firozpur,Firozpur,30.888084,74.6134886,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Firozpur Exit","Jio-bp Pulse Charge",NULL,Punjab,Firozpur,"Firozpur Cantt.",30.8870832,74.7122669,7,1,0,1,10,₹22.99/kWh,Medium
+"Satkartar HP Centre","HPCL eCharge",Numocity,Punjab,Faridkot,"Arayanwala Kalan",30.7450985,74.7215627,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp TFS, Faridkot","Jio-bp Pulse Charge",Numocity,Punjab,Faridkot,Faridkot,30.701639,74.813194,60,0,2,2,10,₹23.99/kWh,Fast
+"Malhotra Fuel Point","HPCL eCharge",Numocity,Punjab,"Tarn Taran",Singhpura,31.3664603,74.7064535,30,0,2,2,10,₹14/kWh,Medium
+"Aulakh filling station","HPCL eCharge",Numocity,Punjab,Faridkot,"Faridkot Rural",30.66022,74.7931,30,0,2,2,10,₹14/kWh,Medium
+"NEW DASHMESH FS","HPCL eCharge",Numocity,Punjab,Faridkot,Dhaipai,30.5731417,74.8554546,30,0,2,2,10,₹14/kWh,Medium
+"Bajrang filling station berinag","HPCL eCharge",Numocity,Uttarakhand,Pithoragarh,"Dhap No.2",29.7818636,80.0405742,30,0,2,2,10,₹14/kWh,Medium
+"Binsar Valley | Club Mahindra Resort","Zeon Charging",Numocity,Uttarakhand,Almora,"Kumaon Division",29.698937,79.702859,22,2,0,2,10,₹19.9/kWh,Medium
+"Statiq ITC Jim Corbett Station",Statiq,"ChargeZone - B2C",Uttarakhand,Almora,Ramnagar,29.53441,79.200546,22,1,2,3,10,₹23/kWh,Medium
+"Lemon Tree Premier Jim Corbett DC30KW","EV Dock",NULL,Uttarakhand,Nainital,Nainital,29.5467405,79.10597476,30,2,1,1,10,₹22/kWh,Medium
+"DEBU- The Fern Corbett",Yano,NULL,Uttarakhand,Nainital,Nainital,29.454889,79.260278,7.4,2,0,2,10,₹18/kWh,Medium
+"Patkote | Club Mahindra Resort","Zeon Charging",Numocity,Uttarakhand,Nainital,"Kumaon Division",29.441488,79.254859,22,2,0,2,10,₹19.5/kWh,Medium
+"Taj Corbett Resort & Spa","Tata Power",Numocity,Uttarakhand,Nainital,Nainital,29.478433,79.147862,7.4,1,1,2,10,₹21/kWh,Medium
+"Swiss Hotel, Nainital Charging Station","Tata Power",Numocity,Uttarakhand,Nainital,Nainital,29.395066,79.445261,30,1,1,1,10,₹22/kWh,Medium
+"Namah Nainital","Adani Total Energies Limited",Numocity,Uttarakhand,Nainital,Nainital,29.394512,79.4478584,7.4,2,0,2,10,₹17.9/kWh,Medium
+"The Hridayesh Spa Wilderness Resorts Charging Station","Tata Power",Numocity,Uttarakhand,Nainital,Nainital,29.4715814,79.1495602,7.4,1,0,1,10,₹22/kWh,Medium
+"Jiobp Sterling Nainital","Jio-bp Pulse Charge",NULL,Uttarakhand,Nainital,Bhowali,29.3867861,79.4936417,60,0,2,2,10,₹23.99/kWh,Fast
+"Jiobp Ayar Jungle Resort-Nainital","Jio-bp Pulse Charge",NULL,Uttarakhand,Nainital,Nainital,29.387196,79.447974,90,0,4,4,10,₹25.99/kWh,Fast
+"UK | Ramnagar | Jim Corbett Marriott Resort & Spa",ChargeZone,"ChargeZone - B2C",Uttarakhand,Nainital,Ramnagar,29.4616996,79.14858729,60,0,2,2,10,₹22/kWh,Fast
+"UK | Ramnagar | INDR EV",ChargeZone,SaaS,Uttarakhand,Nainital,Ramnagar,29.4629985,79.1458763,58,0,2,2,10,₹22/kWh,Fast
+"Hotel Le ROI, Corbett","Tata Power",Numocity,Uttarakhand,Nainital,Nainital,29.458587,79.145012,30,0,1,1,10,₹21/kWh,Medium
+"Dhikuli | Club Mahindra - Nadiya Parao | Corbett","Zeon Charging",Numocity,Uttarakhand,Nainital,Dhikuli,29.457457,79.147974,22,2,0,2,10,NULL,Medium
+"Taj Rishikesh Resort & Spa, Singthali (Private Charger)","Tata Power",Numocity,Uttarakhand,"Tehri Garhwal","Tehri Garhwal",30.0568418,78.4825738,7.4,2,2,2,10,₹21/kWh,Medium
+"Taj Anandkashi Hospitility Llp (Private Charger)","Tata Power",NULL,Uttarakhand,Garhwal,"Tehri Garhwal",30.0818305,78.430357,7.4,1,0,1,10,₹21/kWh,Medium
+"Taj Anandkashi Hospitility Llp","Tata Power",Numocity,Uttarakhand,"Tehri Garhwal","Tehri Garhwal",30.1076717,78.4387333,30,0,1,1,10,₹21/kWh,Medium
+"The tattva hotel, devprayag Charging Station","Tata Power",Numocity,Uttarakhand,"Tehri Garhwal","Tehri Garhwal",30.123751,78.587479,7.4,1,0,1,10,₹22/kWh,Medium
+"Tatvam Resort","Adani Total Energies Limited",Numocity,Uttarakhand,Garhwal,Lansdowne,29.850298,78.6302156,60,0,2,2,10,₹25.99/kWh,Fast
+"The Lily Hotel Charging Station","Tata Power",Numocity,Uttarakhand,"Tehri Garhwal","Tehri Garhwal",30.129608,78.324509,7.4,1,0,1,10,₹18/kWh,Medium
+"Lemon Tree Premier, Shesdhara Rishikesh DC30kW Single Connector Charger","EV Dock","ChargeZone - B2C",Uttarakhand,"Tehri Garhwal","Dehra Dun",30.127156,78.32137586,30,2,1,1,10,₹22/kWh,Medium
+"MVT Resort and Restaurant Charging Station","Tata Power",Numocity,Uttarakhand,"Tehri Garhwal","Tehri Garhwal",30.130105,78.32278,7.4,1,0,1,10,₹20/kWh,Medium
+"Lemon Tree Hotel Rishikesh Type-2","EV Dock","ChargeZone - B2C",Uttarakhand,"Tehri Garhwal","Dehra Dun",30.132592,78.32497492,7.4,2,2,2,10,₹22/kWh,Medium
+"Ganga Kinare-Himalayan Hotels Private Limited","Adani Total Energies Limited",Numocity,Uttarakhand,Dehradun,Rishikesh,30.0926357,78.2887435,60,0,2,2,10,₹25.99/kWh,Fast
+"Cloud End Hotel Charging Station","Tata Power",Numocity,Uttarakhand,Garhwal,"Pauri Garhwal",29.865144,78.681046,30,0,1,1,10,₹21/kWh,Medium
+"UK | Rishikesh | The Westin Resort & Spa, Himalayas",ChargeZone,"ChargeZone - B2C",Uttarakhand,"Tehri Garhwal",Rishikesh,30.1611466,78.29919385,30,0,2,2,10,₹22/kWh,Medium
+"AAI Dehradun","Adani Total Energies Limited",Numocity,Uttarakhand,Dehradun,Dehradun,30.19693,78.19391,60,0,4,4,10,₹25.99/kWh,Fast
+"Jiobp Jio-bp Mobility Station, Jolly Grant","Jio-bp Pulse Charge",NULL,Uttarakhand,Dehradun,"Sangatiya Walakhur",30.184896,78.167695,11,1,0,1,10,₹22.99/kWh,Medium
+"The Peru Resort X HD-MG Charge",Ionage,NULL,Uttarakhand,"Tehri Garhwal",Dehradun,30.345732,78.173667,7.5,1,0,1,10,₹14.41/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Mokampur","Jio-bp Pulse Charge",Numocity,Uttarakhand,Dehradun,"Amwala Manjhala",30.243739,78.09956,60,0,2,2,10,₹22.99/kWh,Fast
+"Dhaba 90'S",Ecoplug,Numocity,Uttarakhand,Dehradun,Doiwala,30.145699,78.151141,3.52,3,3,6,10,₹18-24/kWh,Slow
+"MS balajee petroleum","HPCL eCharge",Numocity,Uttarakhand,Dehradun,Harrawala,30.2543734,78.0930735,30,0,2,2,10,₹14/kWh,Medium
+"LOK PUJYA FILLING CENTRE","eDrive BPCL",Numocity,Uttarakhand,Dehradun,Dehradun,30.260859,78.088359,30,0,2,2,10,₹14/kWh,Medium
+"Pacific Mall Mohkampur (Parking Fee Applicable)","Tata Power",Numocity,Uttarakhand,Dehradun,Dehradun,30.267438,78.082501,7.4,1,0,1,10,₹24/kWh,Medium
+"Jiobp MR Tower, Dehradun","Jio-bp Pulse Charge",Numocity,Uttarakhand,Dehradun,Dehradun,30.3703,78.09656,60,0,2,2,10,₹23.99/kWh,Fast
+"UK | Dehradun | Fairfield By Marriott",ChargeZone,"ChargeZone - B2C",Uttarakhand,Dehradun,Dehradun,30.37718,78.076919,60,0,2,2,10,₹22/kWh,Fast
+"ACS ENERGY Auradoon ACS217",Tecell,NULL,Uttarakhand,Dehradun,Dehradun,30.404001,78.081502,22,1,0,1,10,₹21.77/kWh,Medium
+"Statiq DIT University Station",Statiq,HMIL,Uttarakhand,Dehradun,Dehradun,30.400797,78.078491,60,0,1,1,10,₹23/kWh,Fast
+"Pacific Mall Rajpur Road Dehradun Charging Station (Parking Fee Applicable)","Tata Power",Numocity,Uttarakhand,Dehradun,Dehradun,30.3662595,78.070528,25,0,2,2,10,₹24/kWh,Medium
+"Spree hotel kriday Charging Station","Tata Power",Numocity,Uttarakhand,Dehradun,Dehradun,30.364844,78.068889,7.4,1,0,1,10,₹19/kWh,Medium
+"Statiq Jaypee Residency Manor Charging Station",Statiq,Numocity,Uttarakhand,Dehradun,Mussoorie,30.43903,78.088287,7.4,1,1,1,10,₹23/kWh,Medium
+"Statiq Centrio Mall Station",Statiq,HMIL,Uttarakhand,Dehradun,Dehradun,30.342807,78.048295,3.3,2,2,5,10,₹8-23/kWh,Slow
+"UK | Mussoorie | Sterling Holidays Mussoorie",ChargeZone,"ChargeZone - B2C",Uttarakhand,Dehradun,Mussoorie,30.452027,78.0561303,60,0,2,2,10,₹22/kWh,Fast
+"Ramada Dehradun Ballupur","Tata Power",NULL,Uttarakhand,Dehradun,Dehradun,30.333231,78.022126,60,0,2,2,10,₹24/kWh,Fast
+"Le Roi Hotel",Ecoplug,"ChargeZone - B2C",Uttarakhand,Dehradun,Dehradun,30.314571,78.034302,30,0,2,2,10,₹24/kWh,Medium
+"Oasis mall, dehradun",Ecoplug,"ChargeZone - B2C",Uttarakhand,Dehradun,Dehradun,30.287834,78.06456,30,0,2,2,10,₹24/kWh,Medium
+"DPM Hyundai Charging Station","Tata Power",NULL,Uttarakhand,Dehradun,Dehradun,30.287556,78.032768,60,0,2,2,10,₹21/kWh,Fast
+"Dev Bhoomi Filling station","HPCL eCharge",Numocity,Uttarakhand,Dehradun,Dehradun,30.2881547,78.0216216,30,0,2,2,10,₹14/kWh,Medium
+"Hotel K Blessings","Adani Total Energies Limited",Numocity,Uttarakhand,Dehradun,Dehradun,30.318743,78.012435,30,0,1,1,10,₹25.99/kWh,Medium
+"B S Chauhan EV CHARGING STATION","Tata Power",Numocity,Uttarakhand,Dehradun,Dehradun,30.2719444,78.0372222,3.3,0,2,4,10,₹19-21/kWh,Slow
+"Jiobp R-Smart, Gms Road, Dehradun","Jio-bp Pulse Charge",Numocity,Uttarakhand,Dehradun,Dehradun,30.306733,78.0086208,60,0,2,2,10,₹23.99/kWh,Fast
+"The Solitaire Heights",Ionage,NULL,Uttarakhand,Dehradun,Dehradun,30.30353,78.00731,7.5,1,0,1,10,₹20/kWh,Medium
+"Pearl Heights, Kanwali Road (Private Charger)","Tata Power",Numocity,Uttarakhand,Dehradun,Dehradun,30.3242952,78.007582,7.4,3,0,3,10,₹12/kWh,Medium
+"(Bus) ISBT Dehradun","Jio-bp Pulse Charge",NULL,Uttarakhand,Dehradun,Dehradun,30.2876757,77.9989448,240,0,4,4,10,₹25.99/kWh,Fast
+"TML Oberai Motors ISBT Rd Majra","Tata Power",Numocity,Uttarakhand,Dehradun,Dehradun,30.290728,77.998633,30,0,2,2,10,₹24/kWh,Medium
+"UK | Dehradun | Hotel City Green",ChargeZone,Gentari,Uttarakhand,Dehradun,Dehradun,30.2883375,77.99721363,60,0,2,2,10,₹22/kWh,Fast
+"GLIDA ISBT Dehradun eBus Captive Charging Station",Glida,NULL,Uttarakhand,Dehradun,Dehradun,30.291083,77.997639,360,0,4,4,10,₹18.99/kWh,Fast
+"Jiobp RN Cars Citroen, Dehradun","Jio-bp Pulse Charge",Numocity,Uttarakhand,Dehradun,Dehradun,30.2785962,77.9906015,60,0,2,2,10,₹23.99/kWh,Fast
+"Softel Plaza ( Hotel Regenta)","Adani Total Energies Limited","Mercedes-Benz India Dealership Charging Network",Uttarakhand,Dehradun,Dehradun,30.277207,77.989011,60,0,2,2,10,₹25.99/kWh,Fast
+"Statiq Godwin Haridwar Station",Statiq,HMIL,Uttarakhand,Dehradun,Haridwar,30.003401,78.189003,22,3,0,3,10,₹23/kWh,Medium
+2008139-M.J.FUELS,"eDrive BPCL",Numocity,Uttarakhand,Dehradun,Haridwar,30.00033,78.189865,30,0,1,1,10,₹14/kWh,Medium
+"Jiobp The Fern Residency, Haridwar","Jio-bp Pulse Charge",Numocity,Uttarakhand,Dehradun,Haridwar,29.9989514,78.1899479,60,0,2,2,10,₹22.99/kWh,Fast
+"One Earth Motichur Haridwar Charging Station","Tata Power",Numocity,Uttarakhand,Dehradun,Haridwar,29.9928536,78.1892397,30,0,1,1,10,₹24/kWh,Medium
+"2008189-SAI GANGA SERVICE STATION","eDrive BPCL",Numocity,Uttarakhand,Garhwal,Kotdwara,29.749591,78.522946,30,0,1,1,10,₹14/kWh,Medium
+"Ecoplug kotdwar Ev charging station",Ecoplug,NULL,Uttarakhand,Garhwal,Kotdwar,29.750403,78.491547,3.3,5,0,5,10,₹17/kWh,Slow
+"2008191-KARGIL SHAHEED MADAN SINGH FILLING","eDrive BPCL",Numocity,Uttarakhand,Garhwal,Kotdwara,29.758783,78.450095,30,0,1,1,10,₹14/kWh,Medium
+"Kuldeep filling station","HPCL eCharge",Numocity,Uttarakhand,Hardwar,"Pathari Forest Range",29.7939432,78.24885824,30,0,2,2,10,₹14/kWh,Medium
+"Hamara Pump Capital Petroleum","HPCL eCharge",Numocity,Uttarakhand,Hardwar,Shahpur,29.8014894,78.1366905,30,0,2,2,10,₹14/kWh,Medium
+"Abhi Service Station","HPCL eCharge",Numocity,Uttarakhand,Hardwar,"Nasir Pur Kalan",29.8171022,78.131084,30,0,2,2,10,₹14/kWh,Medium
+"ID (puskjq) Ram Filling station","HPCL eCharge",Numocity,Uttarakhand,Hardwar,Pherupur,29.8519253,78.1137517,30,0,2,2,10,₹14/kWh,Medium
+"2015371-MS FILLING STATION","eDrive BPCL",Numocity,Uttarakhand,Hardwar,Haridwar,29.873018,78.124349,30,0,1,1,10,₹14/kWh,Medium
+"ID (pu274g) Lakshmi filling station","HPCL eCharge",Numocity,Uttarakhand,Hardwar,Balawali,29.7440504,78.0201232,30,0,2,2,10,₹14/kWh,Medium
+"Agarwal Filling Station","HPCL eCharge",Numocity,Uttarakhand,Hardwar,Sarai,29.9067561,78.0988273,30,0,2,2,10,₹14/kWh,Medium
+"Statiq Hotel Pramila Station",Statiq,"ChargeZone - B2C",Uttarakhand,Hardwar,Haridwar,29.9324,78.142303,30,0,1,1,10,₹23/kWh,Medium
+"Hotels Le ROI, Haridwar","Tata Power",NULL,Uttarakhand,Hardwar,Haridwar,29.9475224,78.1556473,7.4,1,1,2,10,₹24/kWh,Medium
+"2013095-NAV DURGA ENTERPRISES","eDrive BPCL",Numocity,Uttarakhand,Hardwar,Laksar,29.716131,78.003537,30,0,1,1,10,₹14/kWh,Medium
+"Jagat Petroleum","HPCL eCharge",Numocity,Uttarakhand,Hardwar,Haridwar,29.9170669,78.09008351,30,0,2,2,10,₹14/kWh,Medium
+"Sri Sai Filling Station","HPCL eCharge",Numocity,Uttarakhand,Hardwar,Aiki,29.65079,78.006198,30,0,2,2,10,₹14/kWh,Medium
+"Hyphen Grand, Near Radisson","Tata Power",NULL,Uttarakhand,Hardwar,Haridwar,29.947749,78.075249,25,0,1,1,10,₹21/kWh,Medium
+"Hotels Gardenia SPA & Resort Sec 11 Charging Station","Tata Power",NULL,Uttarakhand,Hardwar,Haridwar,29.9512388,78.0759131,7.4,1,0,1,10,₹24/kWh,Medium
+"Samay singh filling station","HPCL eCharge",Numocity,Uttarakhand,Hardwar,Haridwar,29.9244637,78.0253035,30,0,2,2,10,₹14/kWh,Medium
+"Gayatri filling station","HPCL eCharge",Numocity,Uttarakhand,Hardwar,"Badheri Rajputan",29.9012829,77.98852825,30,0,2,2,10,₹14/kWh,Medium
+"Statiq x TATA.ev Crystal World Station",Statiq,HMIL,Uttarakhand,Hardwar,Haridwar,29.900118,77.985222,120,0,2,2,10,₹23/kWh,Fast
+"SAROVAR PORTICO Charging Station","Tata Power",NULL,"Uttar Pradesh",Saharanpur,Saharanpur,29.982972,77.489798,120,0,2,2,10,₹21/kWh,Fast
+"KWALITY FUELS","eDrive BPCL",Numocity,"Uttar Pradesh",Saharanpur,Saharanpur,30.002047,77.568883,30,0,2,2,10,₹14/kWh,Medium
+"UP | Mithepur | Manav Punjabi Vaishno Dhaba",ChargeZone,"ChargeZone - B2C","Uttar Pradesh",Saharanpur,Mithepur,30.0429839,77.38714751,60,0,2,2,10,₹22/kWh,Fast
+"HP YAMUNA FILLING STATION","HPCL eCharge",Numocity,Haryana,Yamunanagar,Mandauli,30.0757517,77.3441483,30,0,2,2,10,₹14/kWh,Medium
+"M/S HP GS Enterprises","HPCL eCharge",Numocity,Haryana,Yamunanagar,Mandauli,30.0956233,77.3257183,30,0,2,2,10,₹14/kWh,Medium
+"KARAN PETROLEUM","eDrive BPCL",Numocity,Haryana,Yamunanagar,Yamunanagar,30.14064,77.322342,60,0,2,2,10,₹14/kWh,Fast
+"Hotel Sppahire",Ecoplug,"ChargeZone - B2C",Haryana,Yamunanagar,Yamunanagar,30.148503,77.306105,80,0,2,2,10,₹21.99/kWh,Fast
+"Giriraj filling station","HPCL eCharge",Numocity,Haryana,Yamunanagar,Jagadhri,30.1656745,77.3183522,30,0,2,2,10,₹14/kWh,Medium
+"Dev service station","HPCL eCharge",Numocity,Uttarakhand,Hardwar,Sikandarpur,29.9532061,77.7604842,30,0,2,2,10,₹14/kWh,Medium
+"A One filling center","HPCL eCharge",Numocity,Uttarakhand,Hardwar,Raipur,29.9642669,77.7867512,30,0,2,2,10,₹14/kWh,Medium
+"ANMOL FILLING STATION","HPCL eCharge",Numocity,Haryana,Yamunanagar,Bhilpura,30.2674737,77.4595488,30,0,1,1,10,₹14/kWh,Medium
+"Siddhart filling Station","HPCL eCharge",Numocity,Haryana,Yamunanagar,"Bhoot Majra",30.121581,77.220071,30,0,2,2,10,₹14/kWh,Medium
+"Sarwan Filling Station","HPCL eCharge",Numocity,Haryana,Yamunanagar,Shahpur,30.2080684,77.29558899,30,0,2,2,10,₹14/kWh,Medium
+"Hp jai Durga Filling Station","HPCL eCharge",NULL,Haryana,Yamunanagar,Yamunanagar,30.279531,77.485218,30,0,2,2,10,₹14/kWh,Medium
+"AVTANSH FILLING","eDrive BPCL",Numocity,Uttarakhand,Hardwar,Haridwar,29.828201,77.774412,30,0,1,1,10,₹14/kWh,Medium
+"Narpal singh service station","HPCL eCharge",Numocity,Uttarakhand,Dehradun,Chharba,30.3989322,77.7988405,30,0,2,2,10,₹14/kWh,Medium
+"Jai mata filling station","HPCL eCharge",Numocity,Haryana,Yamunanagar,Raiyanwala,30.3046656,77.5521757,30,0,2,2,10,₹14/kWh,Medium
+"UK | Dehradun | LP Vilas",ChargeZone,Gentari,Uttarakhand,Dehradun,Dehradun,30.3448762,77.94680711,60,0,2,2,10,₹22/kWh,Fast
+"Uttaranchal University, Premnagar Health Care Parking","Tata Power",NULL,Uttarakhand,Dehradun,Dehradun,30.3414213,77.9534254,7.4,1,0,1,10,₹24/kWh,Medium
+"Clarks Collection Epicure Charging Station","Tata Power",NULL,Uttarakhand,Dehradun,Dehradun,30.3430197,77.9539417,30,0,1,1,10,₹21/kWh,Medium
+"M/s. SHREE KRISHNA FILLING STATION","eDrive BPCL",Numocity,Uttarakhand,Dehradun,Dehradun,30.339312,77.956293,30,0,1,1,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Shimla Byepass (Prospect 3)","Jio-bp Pulse Charge",NULL,Uttarakhand,Dehradun,Dehradun,30.313723,77.969244,11,1,0,1,10,₹22.99/kWh,Medium
+"UK |  Dehradun | BMW - Bird Automotive",ChargeZone,"ChargeZone - B2C",Uttarakhand,Dehradun,Dehradun,30.26528,77.983531,24,1,1,1,10,₹21/kWh,Medium
+"HP | Pataliyon | Hotel Grand Riviera",ChargeZone,"ChargeZone - B2C","Himachal Pradesh",Sirmaur,Pataliyon,30.4372896,77.57765339,60,0,2,2,10,₹22/kWh,Fast
+"Rockwood Resort",Yocharge,"ChargeZone - B2C","Himachal Pradesh",Sirmaur,Sirmaur,30.436984,77.575698,60,0,2,2,10,₹22/kWh,Fast
+"Veera Veera the Dhaba","Adani Total Energies Limited",Numocity,Haryana,Yamunanagar,"Yamuna Nagar",30.2051139,77.2086696,60,0,2,2,10,₹25.99/kWh,Fast
+"Bindal Hawai Adda","Adani Total Energies Limited",Numocity,Haryana,Yamunanagar,"Yamuna Nagar",30.2096372,77.1979731,10,3,2,5,10,₹25.99/kWh,Medium
+"Chauhan Filling Station","HPCL eCharge",Numocity,Haryana,Yamunanagar,"Bhil Chappar",30.3075983,77.2848687,30,0,2,2,10,₹14/kWh,Medium
+"Vatika Dhaba",Ecoplug,NULL,Haryana,Ambala,Ambala,30.24067,77.12073,120,0,2,2,10,₹24/kWh,Fast
+"Hotel Royal Plaza (Dhanaura)",Ecoplug,NULL,Haryana,Ambala,Ambala,30.291868,77.122024,60,0,2,2,10,NULL,Fast
+"Patiala Shahi Dhaba",Ecoplug,NULL,Haryana,Ambala,Ambala,30.25082,77.09542,3.3,3,2,5,10,₹18-24/kWh,Slow
+"GURU KRIPA FILLING STATION","eDrive BPCL",NULL,Haryana,Ambala,Ambala,30.271851,77.042122,60,0,2,2,10,₹14/kWh,Fast
+"G LINE FUELS POINT MAGHARPURA  AMBALA","HPCL eCharge",Numocity,Haryana,Ambala,"Ganesh Pur",30.3639371,76.99931707,30,0,2,2,10,₹14/kWh,Medium
+"Highway Star Dhaba",Ecoplug,"ChargeZone - B2C",Haryana,Ambala,Ambala,30.43894,77.021,3.52,3,2,5,10,₹18-24/kWh,Slow
+"The Highway Star Dhaba",Ecoplug,"ChargeZone - B2C",Haryana,Ambala,Ambala,30.34248,76.98694,3.36,3,2,5,10,₹24/kWh,Slow
+"RUJAY HP COMPLEX","HPCL eCharge",Numocity,Haryana,Ambala,Ambala,30.4695185,77.0224014,30,0,1,1,10,₹14/kWh,Medium
+"Moon Dhaba and Restaurant",Ecoplug,NULL,Haryana,Ambala,Ambala,30.28259,77.01546,3.3,3,2,5,10,₹24/kWh,Slow
+"HR | Ambala | The Gillz Hotel & Restaurant",ChargeZone,"ChargeZone - B2C",Haryana,Ambala,Ambala,30.283041,77.01271407,60,0,2,2,10,₹21.5/kWh,Fast
+"JAI SACHIDANAND HP CENTRE  KALPI","HPCL eCharge",Numocity,Haryana,Ambala,Kalpi,30.287356,77.001849,30,0,2,2,10,₹14/kWh,Medium
+"Karan Dhaba & Guest House",Ecoplug,NULL,Haryana,Yamunanagar,"Yamuna Nagar",30.023393,77.137788,80,0,2,2,10,₹24/kWh,Fast
+"Hotel Virasat","Adani Total Energies Limited",Numocity,Haryana,Kurukshetra,Kurushetra,30.0001354,77.0697635,60,0,2,2,10,₹25.99/kWh,Fast
+"2008142-KARGIL SHAHID PARTAP S. PUNDIR F/S","eDrive BPCL",Numocity,Uttarakhand,Hardwar,Roorkee,29.750329,77.851218,30,0,1,1,10,₹14/kWh,Medium
+"SUKHDEV DHABA (Rudki)",Ecoplug,NULL,Uttarakhand,Hardwar,Haridwar,29.72176,77.84997,59.84,0,2,2,10,₹24/kWh,Fast
+"UK | Roorkee | New Golden Dhaba",ChargeZone,Gentari,Uttarakhand,Hardwar,Roorkee,29.8058839,77.87815636,60,0,4,4,10,₹21-22/kWh,Fast
+"Jiobp Jio-bp Mobility Station, Roorkee","Jio-bp Pulse Charge",NULL,Uttarakhand,Hardwar,Haridwar,29.812817,77.878875,3,3,0,3,10,₹22.99/kWh,Slow
+"Jiobp Gange Murthal Dhaba, Muzaffarnagar","Jio-bp Pulse Charge",NULL,"Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.6030362,77.7896381,360,0,8,8,10,₹25.99/kWh,Fast
+"Kake di hatti Charging Station","Tata Power",Numocity,Uttarakhand,Hardwar,Haridwar,29.8181333,77.915556,7.4,1,0,1,10,₹20/kWh,Medium
+"KUMAR SERVICE STATION","HPCL eCharge",Numocity,Uttarakhand,Hardwar,Roorkee,29.8619061,77.88912758,30,0,2,2,10,₹14/kWh,Medium
+"IOCL Nem Chand Karnwal, Chhapaar","Tata Power",Numocity,"Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.569209,77.76478,25,0,2,2,10,₹21/kWh,Medium
+"New Bikaneri Dhaba",Ecoplug,"ChargeZone - B2C","Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.554755,77.752436,3.36,3,2,5,10,₹18-24/kWh,Slow
+"(Bus) Jain Asli Shikanji, Muzaffarnagar","Jio-bp Pulse Charge",Numocity,"Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.5494897,77.7477788,120,0,10,10,10,₹25.99/kWh,Fast
+"SHRI GAYATRI FILLING CENTER","HPCL eCharge",Numocity,"Uttar Pradesh",Muzaffarnagar,Desalpur,29.5524152,77.6909822,30,0,2,2,10,₹14/kWh,Medium
+"SHIRI JAMBHESHWAR AUTO CARE","HPCL eCharge",Numocity,"Uttar Pradesh",Muzaffarnagar,Sisona,29.534608,77.73541906,30,0,2,2,10,₹14/kWh,Medium
+"Old Hotel Highway King",Ecoplug,Numocity,"Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.526331,77.720804,59.84,0,12,12,10,₹24/kWh,Fast
+"Jiobp Sai Karpa Muzaffarnagar","Jio-bp Pulse Charge",Numocity,"Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.524826,77.71968,60,0,2,2,10,₹23.99/kWh,Fast
+"GLIDA Bikano Food Court",Glida,NULL,"Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.5246622,77.7189145,60,0,6,6,10,₹18.99/kWh,Fast
+"Gujarat Restaurant",Ecoplug,"ChargeZone - B2C","Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.498936,77.731205,3.36,3,2,5,10,₹18-24/kWh,Slow
+"M/s. LALITHA FUEL POINT","eDrive BPCL",Numocity,"Uttar Pradesh",Muzaffarnagar,"Ranga Reddy District",29.474261,77.541705,60,0,2,2,10,₹14/kWh,Fast
+"Shiva Tourist Dhaba (Mustafabad)",Ecoplug,"ChargeZone - B2C","Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.491295,77.74202,3.36,3,2,5,10,₹18-24/kWh,Slow
+"Ajay Filling Station","HPCL eCharge",Numocity,Haryana,Karnal,Niawal,29.723427,77.046363,30,0,2,2,10,₹14/kWh,Medium
+"Ekam Farm","Adani Total Energies Limited",Numocity,Haryana,Karnal,Karnal,29.621487,77.094351,60,0,2,2,10,₹25.99/kWh,Fast
+"Statiq AICK Karnal Station",Statiq,"ChargeZone - B2C",Haryana,Karnal,Karnal,29.723366,76.997612,60,0,1,1,10,₹23/kWh,Fast
+"HR | Karnal | Rahul Karnal Hyundai",ChargeZone,"ChargeZone - B2C",Haryana,Karnal,Karnal,29.6726913,76.99861934,60,0,2,2,10,₹21.5/kWh,Fast
+"2007644-NEW UNIVERSAL AUTOMOBILE DEALERS","eDrive BPCL",Numocity,Haryana,Karnal,Karnal,29.689683,76.988417,60,0,2,2,10,₹14/kWh,Fast
+"Savoy Green karnal Charging Station","Tata Power",NULL,Haryana,Karnal,Jind,29.737211,76.975885,240,0,4,4,10,₹21/kWh,Fast
+"Statiq SG Karnal Station",Statiq,"ChargeZone - B2C",Haryana,Karnal,Karnal,29.738705,76.975582,22,2,2,4,10,₹23/kWh,Medium
+"Jiobp Zhilmil Dhaba- TATA.ev Megacharger","Jio-bp Pulse Charge",NULL,Haryana,Karnal,Karnal,29.7382295,76.9740451,90,0,4,4,10,₹25.99/kWh,Fast
+"Statiq Hotel Prem Plaza Karnal Station",Statiq,HMIL,Haryana,Karnal,Karnal,29.691919,76.977997,60,0,2,2,10,₹23/kWh,Fast
+"EXCELLENT FUEL POINT RAZZAQ NAGAR ,JHINJHANA, SHAMLI","HPCL eCharge",Numocity,"Uttar Pradesh",Samli,Jhinjhana,29.506653,77.2281351,30,0,2,2,10,₹14/kWh,Medium
+"HR | Karnal | Karnal Haveli",ChargeZone,"ChargeZone - B2C",Haryana,Karnal,Karnal,29.7563009,76.96842411,240,0,4,4,10,₹21/kWh,Fast
+"HR | Karnal | Samta Hyundai",ChargeZone,"ChargeZone - B2C",Haryana,Karnal,Karnal,29.6550783,76.98758261,60,0,2,2,10,₹21.5/kWh,Fast
+"Neelkanth Star",Xobolt,Numocity,Haryana,Karnal,Karnal,29.6495747,76.9851537,60,1,2,2,10,₹22.95/kWh,Fast
+"IOCL Shamgarh Filling Station NH 44","Tata Power",Numocity,Haryana,Karnal,Karnal,29.777677,76.960413,25,0,1,1,10,₹21/kWh,Medium
+"Statiq Neelkanth Star Station",Statiq,"ChargeZone - B2C",Haryana,Karnal,Karnal,29.601764,76.980731,47,0,5,5,10,₹19.99-23/kWh,Medium
+"2020491-GANESH FUEL POINT","eDrive BPCL",Numocity,Haryana,Karnal,Karnal,29.834183,76.939647,60,0,2,2,10,₹14/kWh,Fast
+"Amrit Dhaba",Ecoplug,"ChargeZone - B2C",Haryana,Karnal,Karnal,29.85447,76.93087,3.3,3,2,5,10,₹18-24/kWh,Slow
+"Tanishq Filling station","HPCL eCharge",Numocity,Haryana,Karnal,Jhinwerheri,29.566093,76.976137,60,0,2,2,10,₹14/kWh,Fast
+"On The Way To Ajay karnal",Glida,NULL,Haryana,Karnal,Karnal,29.566845,76.97532,120,0,8,8,10,₹18.99/kWh,Fast
+"2015508-R. K. PETRO POINT","eDrive BPCL",Numocity,Haryana,Kurukshetra,Pehowa,29.98579,76.58653,30,0,1,1,10,₹14/kWh,Medium
+"Modern Deluxe Dhaba",Ecoplug,NULL,Haryana,Kurukshetra,Kurukshetra,29.995064,76.613775,80,0,2,2,10,₹24/kWh,Fast
+"R K Family Restaurant",Ecoplug,"ChargeZone - B2C",Haryana,Kurukshetra,Kurukshetra,30.02824,76.61821,3.36,3,2,5,10,₹24/kWh,Slow
+"Baba Raj Puri","HPCL eCharge",Numocity,Haryana,Kaithal,Balwanti,29.892183,76.486087,30,0,2,2,10,₹14/kWh,Medium
+"GURU RAMDAS PETROLEUM","eDrive BPCL",Numocity,Haryana,Kurukshetra,Kurukshetra,30.06171,76.65555,30,0,2,2,10,₹14/kWh,Medium
+"Sky Builders RHS Charging Station","Tata Power",NULL,Haryana,Kaithal,Kurukshetra,29.866253,76.641828,30,0,1,1,10,₹21/kWh,Medium
+"Hind Automobiles",Tecell,Bolt.Earth,Haryana,Kaithal,Kaithal,29.819836,76.419164,30,0,1,1,10,₹22.28/kWh,Medium
+"Coco ajrawar","HPCL eCharge",Numocity,Haryana,Kurukshetra,Sounta,30.1568196,76.6870895,30,0,2,2,10,₹14/kWh,Medium
+"Dhillon Resort",Ecoplug,NULL,Haryana,Kurukshetra,Kurukshetra,29.96029,76.77582,80,0,2,2,10,₹24/kWh,Fast
+"The Divine washing 30kW DC Charger",Tecell,Bolt.Earth,Haryana,Kaithal,Kaithal,29.815393,76.686563,30,0,1,1,10,₹21.72/kWh,Medium
+"New Dream Hotel and Restaurant",Ecoplug,NULL,Haryana,Kaithal,Kaithal,29.75564,76.45462,80,0,2,2,10,₹24/kWh,Fast
+"Kaithal Haveli","Adani Total Energies Limited",Numocity,Haryana,Kaithal,Kaithal,29.734668,76.412139,60,0,2,2,10,₹25.99/kWh,Fast
+"Shree Shyam Resort (Kush Dhaba)",Ecoplug,"ChargeZone - B2C",Haryana,Kaithal,Kaithal,29.73461,76.41108,3.3,3,2,5,10,₹18-24/kWh,Slow
+"2020816-BAINS FILLING SERVICE","eDrive BPCL",Numocity,Haryana,Ambala,Ambala,30.247868,76.709826,30,0,1,1,10,₹14/kWh,Medium
+"Hp naggal","HPCL eCharge",Numocity,Haryana,Ambala,Landiali,30.2650175,76.7125299,30,0,2,2,10,₹14/kWh,Medium
+"Mr Singh Haveli","Adani Total Energies Limited",Numocity,Haryana,Ambala,Ambala,30.3012603,76.7207065,60,0,2,2,10,₹25.99/kWh,Fast
+"JIMIDARA FILLING STATION","HPCL eCharge",Numocity,Haryana,Ambala,Mohra,30.2566238,76.8536764,30,0,1,1,10,₹14/kWh,Medium
+"Hotel NRI Restaurant",Ecoplug,"ChargeZone - B2C",Haryana,Ambala,Ambala,30.26536,76.85363,3.36,3,2,5,10,₹18-24/kWh,Slow
+"M/s ABHAY HIGHWAYS HP CENTRE, MOHRA","HPCL eCharge",Numocity,Haryana,Ambala,Mohra,30.263825,76.853963,30,0,1,1,10,₹14/kWh,Medium
+"Jiobp Best Western Country Woods, Ambala","Jio-bp Pulse Charge",Numocity,Haryana,Kurukshetra,Ambala,30.2330284,76.8535575,60,0,2,2,10,₹22.99/kWh,Fast
+"Hotal One Plus",Ecoplug,NULL,Haryana,Ambala,Ambala,30.308055,76.843456,80,0,2,2,10,NULL,Fast
+"Amaanat Dhaba - ChargeJet",Chargejet,"ChargeZone - B2C",Haryana,Kurukshetra,Ambala,30.2081162,76.8572274,160,0,3,2,10,₹24/kWh,Fast
+"Statiq Aman Hotel Shahbad Station",Statiq,"ChargeZone - B2C",Haryana,Kurukshetra,Shahabad,30.205579,76.857331,22,1,4,5,10,₹23/kWh,Medium
+"2007702-I.S.MANMOHAN SINGH AND COMPANY","eDrive BPCL",Numocity,Haryana,Ambala,Ambala,30.359399,76.800376,30,0,1,1,10,₹14/kWh,Medium
+"Jiobp Ramada Encore by Wyndham Hotel","Jio-bp Pulse Charge",Numocity,Haryana,Ambala,Ambala,30.361425,76.799713,60,0,2,2,10,₹23.99/kWh,Fast
+"2007808-JAGGI FILLING STATION","eDrive BPCL",Numocity,Haryana,Ambala,Ambala,30.368049,76.799319,30,0,1,1,10,₹14/kWh,Medium
+"Citi Plaza Mall Charging Station","Tata Power",Numocity,Haryana,Ambala,Ambala,30.377479,76.774927,30,0,1,1,10,₹21/kWh,Medium
+"Shaheed Mukesh Anand Petroleum - HP","HPCL eCharge",Numocity,Punjab,"Sahibzada Ajit Singh Nagar","Sahibzada Ajit Singh Nagar",30.4274123,76.90811082,30,0,1,1,10,₹14/kWh,Medium
+"HR | Ambala | Regenta Central City Vilas Palace",ChargeZone,"ChargeZone - B2C",Haryana,Ambala,Ambala,30.4070868,76.78514497,7.4,1,4,5,10,₹21.5-22/kWh,Medium
+"HR | Ambala | Samrithi Hyundai",ChargeZone,"ChargeZone - B2C",Haryana,Ambala,Ambala,30.3106409,76.94561813,60,0,2,2,10,₹21.5/kWh,Fast
+"Jashan Veg Dhaba",Ecoplug,NULL,Haryana,Ambala,Ambala,30.30664,76.95066,80,0,2,2,10,₹24/kWh,Fast
+"Ashirwad Veg Dhaba",Ecoplug,Numocity,Haryana,Ambala,Ambala,30.305624,76.95181,3.36,3,2,5,10,₹18-24/kWh,Slow
+"Statiq Hotel Paradise Jharmari Station",Statiq,"ChargeZone - B2C",Haryana,Ambala,Mohali,30.425612,76.778804,90,0,2,2,10,₹23/kWh,Fast
+"Jeet Punjabi Dhaba and Restaurant",Ecoplug,NULL,Haryana,Ambala,Ambala,30.39926,76.7553,3.3,3,2,5,10,₹18-24/kWh,Slow
+"Devi oil store","HPCL eCharge",Numocity,Haryana,Ambala,Ambala,30.3979715,76.7535619,30,0,1,1,10,₹14/kWh,Medium
+"Mohinder Filling Station","HPCL eCharge",Numocity,Punjab,"Sahibzada Ajit Singh Nagar",Sitarpur,30.46073,76.78777,30,0,1,1,10,₹14/kWh,Medium
+"Shree Ganesha filling station","HPCL eCharge",Numocity,Haryana,Ambala,Ambala,30.408963,76.754967,30,0,2,2,10,₹14/kWh,Medium
+"2009161-HIGHWAY SERVICES","eDrive BPCL",Numocity,Punjab,Patiala,Patiala,30.4355,76.67993,60,0,2,2,10,₹14/kWh,Fast
+"Simran service station","HPCL eCharge",Numocity,Punjab,Patiala,"Khairpur Sheikhan",30.4452939,76.6657351,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Near Shambhu Border","Jio-bp Pulse Charge",Numocity,Punjab,Patiala,Patiala,30.4252,76.6979,60,0,2,2,10,₹22.99/kWh,Fast
+"Jiobp Jio-bp Mobility Station, Rajpura Ambala Road","Jio-bp Pulse Charge",Numocity,Punjab,Patiala,Rajpura,30.456968,76.646775,60,0,6,6,10,₹25.99/kWh,Fast
+"Jiobp Jio-bp Mobility Station, Patiala Highway","Jio-bp Pulse Charge",Numocity,Punjab,Patiala,Patiala,30.4006276,76.5085527,7,1,1,1,10,₹22.99/kWh,Medium
+"PB | Patiala | DPG Hyundai N6214",ChargeZone,"ChargeZone - B2C",Punjab,Patiala,Patiala,30.3872193,76.49312022,60,0,2,2,10,₹22/kWh,Fast
+"Ecoplug Apna Dhaba",Ecoplug,Numocity,Haryana,Kurukshetra,Kurukshetra,30.119914,76.869821,3.36,3,3,6,10,₹18-24/kWh,Slow
+"Shahbad Fuel Junction","HPCL eCharge",Numocity,Haryana,Kurukshetra,"Rattangarh Part",30.1341688,76.867265,30,0,2,2,10,₹14/kWh,Medium
+"Hotel Shiv Delux Charging Station","Tata Power",NULL,Haryana,Kurukshetra,Kurukshetra,30.141159,76.867733,25,0,2,2,10,₹21/kWh,Medium
+"Venus Punjabi Dhaba",Ecoplug,"ChargeZone - B2C",Haryana,Kurukshetra,Kurukshetra,30.144768,76.867286,3.36,3,2,5,10,₹18-24/kWh,Slow
+"Annapurna Dhaba",Ecoplug,"ChargeZone - B2C",Haryana,Kurukshetra,Kurukshetra,30.099537,76.874438,3.36,3,2,5,10,₹18/kWh,Slow
+"2007658-MANMOHAN SERVICE CENTRE","eDrive BPCL",NULL,Haryana,Kurukshetra,Kurukshetra,30.156334,76.864302,30,0,1,1,10,₹14/kWh,Medium
+"Udaan Dhaba",Ecoplug,"ChargeZone - B2C",Haryana,Kurukshetra,Kurukshetra,30.08163,76.87715,3.36,3,2,5,10,₹18-24/kWh,Slow
+"Dhantori Highway Junction","HPCL eCharge",Numocity,Haryana,Kurukshetra,"Charhuni Jattan",30.0810792,76.8754373,30,0,2,2,10,₹14/kWh,Medium
+2007820-BP-MASANA,"eDrive BPCL",Numocity,Haryana,Kurukshetra,Thanesar,30.062246,76.879805,30,0,1,1,10,₹14/kWh,Medium
+"Mannat Kurukshetra (Charge_iN by Mahindra)","Charge IN by Mahindra","ChargeZone - B2C",Haryana,Kurukshetra,Kurukshetra,30.059313,76.879288,180,0,4,4,10,Paid,Fast
+"Omega Complex",Ecoplug,NULL,Haryana,Ambala,Ambala,30.21337,76.89394,80,0,2,2,10,₹24/kWh,Fast
+"Kacie Charging Station- Sukhan Kurukshetra",goEgo,"ChargeZone - B2C",Haryana,Kurukshetra,Kurukshetra,30.014823,76.887561,60,0,3,2,10,₹20.9/kWh,Fast
+"HR | Kurukshetra | Hotel Swagatam",ChargeZone,"ChargeZone - B2C",Haryana,Kurukshetra,Kurukshetra,30.0144217,76.88615643,120,0,2,2,10,₹21.5/kWh,Fast
+"New Sethi Dhaba",Ecoplug,"ChargeZone - B2C",Haryana,Kurukshetra,Kurukshetra,30.012142,76.886704,3.36,3,2,5,10,₹18-24/kWh,Slow
+"Sethi Dhaba  (Sanwala)",Ecoplug,"ChargeZone - B2C",Haryana,Kurukshetra,Kurukshetra,30.010034,76.887126,3,3,2,5,10,₹18-24/kWh,Slow
+"Statiq Patiala Heritage Havelli Station",Statiq,Numocity,Punjab,Patiala,Patiala,30.28068,76.24146,120,0,2,2,10,₹23/kWh,Fast
+"Jiobp Jio-bp Mobility Station, Bhedpur","Jio-bp Pulse Charge",Numocity,Punjab,Patiala,Patiala,30.295962,76.283559,7,1,0,1,10,₹22.99/kWh,Medium
+"ID (swn3r3) ADOC MAHADEV FUELS","HPCL eCharge",Numocity,Punjab,Patiala,Patiala,30.2995685,76.3005078,30,0,2,2,10,₹14/kWh,Medium
+"Krishna service centre","HPCL eCharge",Numocity,Punjab,Patiala,Rauni,30.347758,76.338743,30,0,1,1,10,₹14/kWh,Medium
+"EV Charge Hub, Municipal Corporation, Patiala, Punjab","Thunder Plus",NULL,Punjab,Patiala,Patiala,30.313491,76.39377,15,0,2,2,10,Free,Medium
+"Raj Kamal Square","Tata Power",NULL,Punjab,Patiala,Patiala,30.34395,76.379286,30,0,1,1,10,₹21/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Bhawanigarh","Jio-bp Pulse Charge",Numocity,Punjab,Sangrur,Bhawanigarh,30.263339,76.079132,60,0,2,2,10,₹22.99/kWh,Fast
+"Jiobp Omaxe Wedding Mall Patiala","Jio-bp Pulse Charge",Numocity,Punjab,Patiala,Patiala,30.33726,76.39484,60,0,2,2,10,₹23.99/kWh,Fast
+"Jassowal HP centre","HPCL eCharge",Numocity,Punjab,Patiala,Patiala,30.371219,76.363425,30,0,2,2,10,₹14/kWh,Medium
+"DS Fuels","HPCL eCharge",Numocity,Punjab,Patiala,Sanaur,30.309302,76.438567,30,0,2,2,10,₹14/kWh,Medium
+"PB | Patiala | Yashoda Hyundai",ChargeZone,"ChargeZone - B2C",Punjab,Patiala,Patiala,30.3780069,76.40181489,60,0,2,2,10,₹22/kWh,Fast
+"ID (r56ojf) ANKUR HP CENTRE","HPCL eCharge",Numocity,Punjab,Patiala,Patiala,30.380532,76.40166734,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Patiala(Sirhind Rd)","Jio-bp Pulse Charge",NULL,Punjab,Patiala,Patiala,30.398694,76.404073,3,3,0,3,10,₹22.99/kWh,Slow
+"Mehta service centre","HPCL eCharge",Numocity,Punjab,Patiala,Patiala,30.3557728,76.454369,30,0,2,2,10,₹14/kWh,Medium
+"Usha Hp Centre","HPCL eCharge",Numocity,Punjab,Patiala,"Dugal Kalan",30.0216643,76.0189231,30,0,2,2,10,₹14/kWh,Medium
+"Nial HP center","HPCL eCharge",Numocity,Punjab,Patiala,Patran,29.9732749,76.06637,30,0,2,2,10,₹14/kWh,Medium
+"RAMA FLLING STATION","HPCL eCharge",Numocity,Haryana,Karnal,Karnal,29.7350522,76.7087993,30,0,2,2,10,₹14/kWh,Medium
+"Ram Shyam  Filling Station","HPCL eCharge",Numocity,Haryana,Karnal,"Sheikhupura Manchuri",29.607751,76.761858,60,0,2,2,10,₹14/kWh,Fast
+"The Kalyaneshwar Dixit Hotels & Resorts","Adani Total Energies Limited",Numocity,Haryana,Karnal,Karnal,29.6548495,76.8866053,60,0,2,2,10,₹25.99/kWh,Fast
+"Divine Star Dhaba,",Ecoplug,"ChargeZone - B2C",Haryana,Karnal,Karnal,29.87842,76.92174,3.36,6,4,10,10,₹18-24/kWh,Slow
+"Cheema Filling station","HPCL eCharge",Numocity,Haryana,Karnal,"Samana Bahu",29.8968766,76.9163013,30,0,1,1,10,₹14/kWh,Medium
+"Mannat Sitara (Charge_IN_by Mahindra)","Charge IN by Mahindra","ChargeZone - B2C",Haryana,Kurukshetra,Karnal,29.9135202,76.91063616,180,0,4,4,10,₹20/kWh,Fast
+"HR | Kurukshetra | Hotel Golden Hut",ChargeZone,HMIL,Haryana,Kurukshetra,Kurukshetra,29.945965,76.898808,30,0,3,3,10,₹18-24/kWh,Medium
+"Pipli Highway Service Station","eDrive BPCL",Numocity,Haryana,Kurukshetra,Kurukshetra,29.968925,76.894341,30,0,2,2,10,₹14/kWh,Medium
+"Hotel H Plus",Ecoplug,NULL,Haryana,Kurukshetra,Kurukshetra,29.97504,76.87744,2,3,2,5,10,₹18-24/kWh,Slow
+"Suryavanshi Vaishno Dhaba (Karnal)",Ecoplug,NULL,Haryana,Karnal,Karnal,29.51618,76.97198,3.3,3,2,5,10,₹18-24/kWh,Slow
+"2007771-KARNAL ENERGY STATION","eDrive BPCL",Numocity,Haryana,Karnal,Kharkhoda,29.512269,76.973018,60,0,2,2,10,₹14/kWh,Fast
+"GLIDA The Urban village",Glida,NULL,Haryana,Karnal,Karnal,29.4877354,76.9721622,60,0,4,4,10,₹18.99/kWh,Fast
+"Dhaba Dharam Vaishno, Kohand-Gharaunda","Tata Power",Numocity,Haryana,Karnal,Karnal,29.484718,76.9723174,25,0,2,2,10,₹21/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Karnal","Jio-bp Pulse Charge",Numocity,Haryana,Karnal,Gharaunda,29.48139,76.97053,60,0,2,2,10,₹22.99/kWh,Fast
+"Sky Builders Bilona Charging Station","Tata Power","ChargeZone - B2C",Haryana,Karnal,Karnal,29.612656,76.551018,30,0,3,3,10,₹21/kWh,Medium
+"Saharan Highway Hotel Charging Station","Tata Power",NULL,Haryana,Kaithal,Kaithal,29.694758,76.289161,25,0,1,1,10,₹21/kWh,Medium
+"White Rose Resorts Charging Station","Tata Power",NULL,Haryana,Kaithal,Kurukshetra,29.712011,76.344941,25,0,2,2,10,₹21/kWh,Medium
+"Batta Jhilmil","Adani Total Energies Limited",Numocity,Haryana,Kaithal,Kaithal,29.715237,76.355526,60,0,2,2,10,₹25.99/kWh,Fast
+"R S Filling station","HPCL eCharge",Numocity,Haryana,Kaithal,Chandana,29.7251252,76.3854381,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Narwana","Jio-bp Pulse Charge",NULL,Haryana,Jind,Narwana,29.593477,76.1223058,3,3,0,3,10,₹22.99/kWh,Slow
+"Hotel Crazy","Adani Total Energies Limited",Numocity,Haryana,Jind,Jind,29.5419851,76.1583017,3.3,2,0,2,10,₹25.99/kWh,Slow
+"Statiq DHBVN Station",Statiq,"ChargeZone - B2C",Haryana,Jind,Uchana,29.484386,76.185316,44,0,2,2,10,₹23/kWh,Medium
+"Pandtan Da Dhaba","Adani Total Energies Limited",Numocity,Haryana,Jind,Jind,29.4606149,76.1942149,60,0,2,2,10,₹25.99/kWh,Fast
+"Shiv Shakti Medical Society","Adani Total Energies Limited",Numocity,Punjab,Mansa,Mansa,30.0750767,75.5704511,60,0,2,2,10,₹25.99/kWh,Fast
+"Jiobp Jio-bp Mobility Station, Mansa Exit","Jio-bp Pulse Charge",Numocity,Punjab,Mansa,Mansa,29.965172,75.378732,60,0,2,2,10,₹22.99/kWh,Fast
+"HAMARA PUMP - DATEWAS","HPCL eCharge",Numocity,Punjab,Mansa,Bappiana,29.9070587,75.61207429,30,0,2,2,10,₹14/kWh,Medium
+"240198-NARSHI RAM AGGARWAL ADHOC","eDrive BPCL",Numocity,Punjab,Bathinda,Bhatinda,30.05914,75.21571,60,0,2,2,10,₹14/kWh,Fast
+"Swagat Restaurant",Ecoplug,"ChargeZone - B2C",Punjab,Barnala,Barnala,30.26662,75.61099,3.36,3,2,5,10,₹18-24/kWh,Slow
+"S.S PETROLEUMS","eDrive BPCL",Numocity,Punjab,Barnala,Barnala,30.269996,75.604266,30,0,2,2,10,₹14/kWh,Medium
+"Deepak Dhaba","Adani Total Energies Limited",Numocity,Punjab,Barnala,Sangrur,30.2779831,75.5893942,3.3,1,2,3,10,₹17.9-25.99/kWh,Slow
+"Jiobp Jio-bp Mobility Station,Sunam(Sangrur)","Jio-bp Pulse Charge",NULL,Punjab,Sangrur,Sunam,30.1158754,75.8180919,3,3,0,3,10,₹22.99/kWh,Slow
+"PB 19 Dhaba",Ecoplug,"ChargeZone - B2C",Punjab,Bathinda,Barnala,30.286894,75.354325,3.36,3,2,5,10,₹18-24/kWh,Slow
+"Adhoc Agro Service Cantre","HPCL eCharge",Numocity,Punjab,Barnala,Ghunas,30.3076491,75.4286559,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Barnala Exit","Jio-bp Pulse Charge",NULL,Punjab,Barnala,Sangrur,30.310499,75.566728,180,0,2,2,10,₹25.99/kWh,Fast
+"BABA BHOLE NATH FILLING STATION","HPCL eCharge",Numocity,Punjab,Bathinda,Jethuke,30.2821655,75.32573916,30,0,1,1,10,₹14/kWh,Medium
+"Hamara Pump Rampura","HPCL eCharge",Numocity,Punjab,Bathinda,"Rampura Phul",30.2480036,75.237207,30,0,2,2,10,₹14/kWh,Medium
+"IOCL Badrukhan NH 7 Sangrur Charging Station","Tata Power",Numocity,Punjab,Sangrur,Sangrur,30.25736,75.7879733,30,0,1,1,10,₹21/kWh,Medium
+"Jiobp Jio-bp Mobility Station, SANGRUR II","Jio-bp Pulse Charge",Numocity,Punjab,Sangrur,Sangrur,30.24922,75.806178,60,0,2,2,10,₹22.99/kWh,Fast
+"Red Apple Hotel","Adani Total Energies Limited",Numocity,Punjab,Sangrur,Sangrur,30.2437447,75.8558277,60,0,2,2,10,₹25.99/kWh,Fast
+"PB | Sangrur | Park Hyundai N6221",ChargeZone,"ChargeZone - B2C",Punjab,Sangrur,Sangrur,30.2062048,75.86824525,60,0,2,2,10,₹22/kWh,Fast
+"2009345-HIGHWAY FUELS","eDrive BPCL",Numocity,Punjab,Bathinda,Bhuch,30.247624,75.150383,60,0,2,2,10,₹14/kWh,Fast
+"ADHOC GURMUKH MAL SHIBA MAL","HPCL eCharge",Numocity,Punjab,Bathinda,Bathinda,30.21,75.03,30,0,1,1,10,₹14/kWh,Medium
+"Sarwan Hp","HPCL eCharge",Numocity,Punjab,Bathinda,"Kot Fatta",30.103226,75.089571,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Jassi Chowk Bhatinda","Jio-bp Pulse Charge",Numocity,Punjab,Bathinda,Bathinda,30.1585771,74.9800883,7,1,0,1,10,₹22.99/kWh,Medium
+"Jiobp RR Mall, Bhatinda","Jio-bp Pulse Charge",Numocity,Punjab,Bathinda,Bathinda,30.2274569,74.9549294,60,0,2,2,10,₹23.99/kWh,Fast
+"Mahadev fs bhagiwander-30kw","HPCL eCharge",Numocity,Punjab,Bathinda,"Bhagi Bandar",30.0343003,75.0602524,30,0,1,1,10,₹14/kWh,Medium
+"PB | Bhatinda | Raja Hyundai",ChargeZone,"ChargeZone - B2C",Punjab,Bathinda,Bhatinda,30.2647417,74.93596219,60,0,2,2,10,₹22/kWh,Fast
+"Krishna Fuels - Hissar","HPCL eCharge",Numocity,Haryana,Hisar,Surewala,29.492313,75.927095,30,0,1,1,10,₹14/kWh,Medium
+"JAIN HP Petro Station Sardulgarh","HPCL eCharge",Numocity,Punjab,Mansa,Sardulgarh,29.703787,75.239131,30,0,2,2,10,₹14/kWh,Medium
+"Statiq Mehak Garden Station",Statiq,HMIL,Haryana,Sirsa,Sirsa,29.527678,75.132639,180,0,2,2,10,₹23/kWh,Fast
+"Tata Power x Tata.ev Â NH-9 Factory Outlet (BSG Mart) Charging Station","Tata Power",NULL,Haryana,Sirsa,Sirsa,29.526617,75.128729,30,0,3,3,10,₹21/kWh,Medium
+"Ceara Petro Station, Sikandarpur","HPCL eCharge",Numocity,Haryana,Sirsa,Sirsa,29.5285339,75.10631398,30,0,1,1,10,₹14/kWh,Medium
+"RP JHUNTHRA AUTOWHEELS","Tata Power",Numocity,Haryana,Sirsa,Sirsa,29.529405,75.095283,25,0,2,2,10,₹21/kWh,Medium
+"Ram chander pansari filing station","HPCL eCharge",Numocity,Haryana,Sirsa,Sirsa,29.5305217,75.0875745,30,1,2,3,10,₹14-16.52/kWh,Medium
+"Govt. Employees Co-op House Building Society Limited","Adani Total Energies Limited",Numocity,Haryana,Fatehabad,Gurgaon,29.5039339,75.4667062,7.4,1,2,1,10,₹17.9/kWh,Medium
+"Mata tara devi petrol pump","HPCL eCharge",Numocity,Haryana,Sirsa,Sirsa,29.4942878,75.0434404,30,0,2,2,10,₹14/kWh,Medium
+"Oasis HP Oil Junction","HPCL eCharge",Numocity,Punjab,Muktsar,Lambi,30.061392,74.6034214,30,0,2,2,10,₹14/kWh,Medium
+"Balaji hp petrocity","HPCL eCharge",Numocity,Rajasthan,Hanumangarh,Sangaria,29.7928841,74.4762257,30,1,2,3,10,₹14-16.52/kWh,Medium
+"Emly Cafe And Restaurant Emly Cafe And Restaurant Dabwali Sangaria Road Chautala",Yocharge,"ChargeZone - B2C",Haryana,Sirsa,Chautala,29.7924347,74.5351976,11,1,1,2,10,₹18-21/kWh,Medium
+"RAJORA HP FUEL JUNCTION","HPCL eCharge",Numocity,Punjab,Muktsar,Sarawan,30.1847353,74.3771716,30,0,2,2,10,₹14/kWh,Medium
+"SAHARAN HP Petro","HPCL eCharge",Numocity,Haryana,Sirsa,Chautala,29.785867,74.5146967,60,0,2,2,10,₹14/kWh,Fast
+"Pingkash Petro","HPCL eCharge",Numocity,Punjab,Bathinda,"Chak Kharak Singhwala Urf Doomwali",29.9893707,74.74804183,30,0,1,1,10,₹14/kWh,Medium
+"Ch. Rai Singh Saharan Petro Station","HPCL eCharge",Numocity,Haryana,NULL,Sangaria,29.7672095,74.47679365,30,0,1,1,10,₹14/kWh,Medium
+"SANPREET PETRO JUNCTION","HPCL eCharge",Numocity,Punjab,Bathinda,Bathinda,30.0441574,74.8151949,30,0,1,1,10,₹14/kWh,Medium
+"2017655-BP-KHUIYAN MALKANA","eDrive BPCL",Numocity,Haryana,Sirsa,Sirsa,29.866167,74.80648,30,0,1,1,10,₹14/kWh,Medium
+"KAMAL FILLING STATION","HPCL eCharge",Numocity,Punjab,Bathinda,"Jodhpur Bagga Singh Alias Phalran",30.0135635,74.8570115,30,0,2,2,10,₹14/kWh,Medium
+"Harfarmann Petro Station","HPCL eCharge",Numocity,Haryana,Sirsa,"Chormar Khera",29.8153176,74.8449128,30,0,2,2,10,₹14/kWh,Medium
+"HAMARA PUMP - BHALAIANA","HPCL eCharge",Numocity,Punjab,Muktsar,Bhalaiana,30.3180447,74.7231675,30,0,2,2,10,₹14/kWh,Medium
+"Highway Petro Care Centre","HPCL eCharge",Numocity,Punjab,Bathinda,Ramsara,29.949419,74.9318511,30,0,2,2,10,₹14/kWh,Medium
+"DHALIWAL FILLING STATION RUPANA","HPCL eCharge",Numocity,Punjab,Muktsar,Phulewala,30.3878184,74.5224256,30,0,2,2,10,₹14/kWh,Medium
+"Green City Square","Adani Total Energies Limited",Numocity,Punjab,Bathinda,Bathinda,30.1648996,74.9232866,60,0,2,2,10,₹25.99/kWh,Fast
+"Bathinda HP fuel","HPCL eCharge",Numocity,Punjab,Bathinda,Bathinda,30.2355078,74.8846077,30,0,2,2,10,₹14/kWh,Medium
+"Gurveer Vaishnu Dhaba","Adani Total Energies Limited",Numocity,Punjab,Bathinda,Bathinda,30.3262648,74.9295603,7.4,1,0,1,10,₹25.99/kWh,Medium
+"Pragma Hospital","Adani Total Energies Limited",Numocity,Punjab,Bathinda,Bathinda,30.1715565,74.9292142,60,0,2,2,10,₹25.99/kWh,Fast
+"Bidani sons","HPCL eCharge",Numocity,Punjab,Fazilka,Fazilka,30.386554,74.0374883,30,0,2,2,10,₹14/kWh,Medium
+"MR Tower, Fazilka Punjab (EVRE-PB0002) Private _ Residential Charging",EVRE,NULL,Punjab,Fazilka,Fazilka,30.414735,74.019759,3.3,6,0,3,10,₹0-12.71/kWh,Slow
+"Sara Hotel and Restaurant Charging Station","Tata Power",NULL,Rajasthan,Hanumangarh,Hanumangarh,29.620847,74.285541,60,0,2,2,10,₹21/kWh,Fast
+"G M Resorts NH 7 Charging Station","Tata Power",NULL,Rajasthan,Hanumangarh,Hanumangarh,29.596886,74.321654,60,0,2,2,10,₹21/kWh,Fast
+"KR Resorts Charging Station","Tata Power",Numocity,Rajasthan,Ganganagar,"Sri Ganganagar",29.887331,73.928156,30,0,1,1,10,₹21/kWh,Medium
+"ShreeJeeEv-Max Mototech (Cars24 Network)",Yocharge,Bolt.Earth,Rajasthan,Ganganagar,"Sri Ganganagar",29.9136355,73.9219875,40,0,1,1,10,₹21/kWh,Medium
+"NAGPAL OIL CO.","eDrive BPCL",Numocity,Rajasthan,Ganganagar,Sriganganagar,29.840701,73.459159,30,0,2,2,10,₹14/kWh,Medium
+"ShreeJeeEv-Golyan Bhavan",Yocharge,"ChargeZone - B2C",Rajasthan,Ganganagar,"Sri Ganganagar",29.9266117,73.874057,7,1,1,2,10,₹15-21/kWh,Medium
+"NH62 Infra Developers","Tata Power",Numocity,Rajasthan,Ganganagar,"Sri Ganganagar",29.8691775,73.875921,25,0,1,1,10,₹21/kWh,Medium
+"ADHOC HAMARA PUMP UBHA","HPCL eCharge",Numocity,Punjab,Fazilka,Fazilka,30.006369,73.906679,30,0,2,2,10,₹14/kWh,Medium
+"TML Dunac Auto Sri Ganganagar","Tata Power",Numocity,Rajasthan,Ganganagar,"Sri Ganganagar",29.8863361,73.8953174,25,0,2,2,10,₹21/kWh,Medium
+"Gurunanak filling station","HPCL eCharge",Numocity,Uttarakhand,"Udham Singh Nagar",Fulaiya,28.939395,79.889744,30,0,2,2,10,₹14/kWh,Medium
+"Samrath Filling Station","HPCL eCharge",Numocity,"Uttar Pradesh",Pilibhit,"Chant Firojpur",28.5093386,80.13260532,30,0,2,2,10,₹14/kWh,Medium
+"Neoria Filling Station","HPCL eCharge",Numocity,"Uttar Pradesh",Pilibhit,"Tanda Bijaisi Sahrai",28.75063,79.8909683,30,0,2,2,10,₹14/kWh,Medium
+"K.bindra Filling station","HPCL eCharge",Numocity,Uttarakhand,"Udham Singh Nagar",Khurpia,28.9314056,79.5119243,30,0,2,2,10,₹14/kWh,Medium
+"Vijay filling station","HPCL eCharge",Numocity,Uttarakhand,"Udham Singh Nagar",Lalpur,28.934122,79.468799,30,0,2,2,10,₹14/kWh,Medium
+"2007367-KESAR SINGH & SONS","eDrive BPCL",Numocity,Uttarakhand,"Udham Singh Nagar",Rudrapur,28.949977,79.439919,30,0,1,1,10,₹14/kWh,Medium
+"Ginger Hotel Pantnagar","Tata Power",NULL,Uttarakhand,"Udham Singh Nagar",Nainital,29.006961,79.401351,7.4,1,1,2,10,₹21-24/kWh,Medium
+"Radisson Blu Hotel Rudrapur",Ecoplug,"ChargeZone - B2C",Uttarakhand,"Udham Singh Nagar",Rudrapur,29.000266,79.39986,59.84,0,2,2,10,₹24/kWh,Fast
+"2007323-PREM SINGH & SONS.","eDrive BPCL",Numocity,Uttarakhand,"Udham Singh Nagar",Rudrapur,28.978554,79.400359,30,0,1,1,10,₹14/kWh,Medium
+"UK | Rudrapur | Hotel Rudra Continental",ChargeZone,"ChargeZone - B2C","Uttar Pradesh",Rampur,Rudrapur,28.9758381,79.38954103,60,0,2,2,10,₹22/kWh,Fast
+"Jiobp Hotel The Venus","Jio-bp Pulse Charge",NULL,"Uttar Pradesh",Rampur,Rudrapur,28.96243,79.391369,60,0,2,2,10,₹23.99/kWh,Fast
+"2012531-PRAKASH PETROLEUM","eDrive BPCL",Numocity,Uttarakhand,"Udham Singh Nagar",Kichha,28.892435,79.50968,30,0,1,1,10,₹14/kWh,Medium
+"Shaheed chandan filling station","HPCL eCharge",NULL,Uttarakhand,Nainital,"Jangi Bangar",29.11605,79.5190833,30,0,2,2,10,₹14/kWh,Medium
+"SPT FILLING STATION","HPCL eCharge",Numocity,"Uttar Pradesh",Rampur,"Udham Singh Nagar",28.9830817,79.3599767,30,0,2,2,10,₹14/kWh,Medium
+"Bajwa filling station","HPCL eCharge",Numocity,"Uttar Pradesh",Rampur,Temra,28.9369991,79.3467358,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Haldwani Exit Rudrapu","Jio-bp Pulse Charge",NULL,Uttarakhand,Nainital,Haldwani-Cum-Kathgodam,29.1513847,79.4768476,3,3,0,3,10,₹22.99/kWh,Slow
+"Chawla agro centre","HPCL eCharge",Numocity,Uttarakhand,"Udham Singh Nagar",Jafarpur,28.997934,79.3205759,30,0,2,2,10,₹14/kWh,Medium
+"TML Gola Ganpati Motors Haldwani  Charging Station","Tata Power",Numocity,Uttarakhand,Nainital,Nainital,29.163457,79.522278,25,0,2,2,10,₹21/kWh,Medium
+"UK | Haldwani | Fortune Walkway Mall",ChargeZone,"ChargeZone - B2C",Uttarakhand,Nainital,Haldwani,29.2453476,79.53585097,60,0,2,2,10,₹22/kWh,Fast
+"HP National fuels","HPCL eCharge",Numocity,Uttarakhand,Nainital,Haldwani,29.2089593,79.5229179,30,0,2,2,10,₹14-16.52/kWh,Medium
+"2007307-JANTA SERVICE STATION","eDrive BPCL",Numocity,Uttarakhand,Nainital,Haldwani,29.185207,79.520727,30,0,1,1,10,₹14/kWh,Medium
+"2011276-ROYAL FUEL STATION","eDrive BPCL",Numocity,Uttarakhand,Nainital,Haldwani,29.22416,79.50105,30,0,1,1,10,₹14/kWh,Medium
+"2007405-SHREE BIHARIJI FILLING STATION","eDrive BPCL",Numocity,Uttarakhand,Nainital,Haldwani,29.176358,79.496374,30,0,1,1,10,₹14/kWh,Medium
+"2007403-AMBA FILLING STATION","eDrive BPCL",Numocity,Uttarakhand,"Udham Singh Nagar",Sitarganj,29.021027,79.690458,30,0,1,1,10,₹14/kWh,Medium
+"Statiq Apni Rasoi Station",Statiq,Numocity,Uttarakhand,Nainital,Nainital,29.365217,79.448414,60,0,2,2,10,₹23/kWh,Fast
+"Vanashraya Corbett","Adani Total Energies Limited",Numocity,Uttarakhand,Nainital,Nainital,29.2892097,79.1928309,7.4,2,0,2,10,₹17.9/kWh,Medium
+"2014349-NAVDURGA SERVICE STATION","eDrive BPCL",Numocity,Uttarakhand,Nainital,Haldwani,29.28835,79.344252,30,0,1,1,10,₹14/kWh,Medium
+"2014396-INDER HIGHWAY FUELS","eDrive BPCL",Numocity,Uttarakhand,"Udham Singh Nagar",Bazpur,29.158534,79.146387,30,0,1,1,10,₹14/kWh,Medium
+"Statiq Countryard Resort Station",Statiq,Numocity,Uttarakhand,Nainital,Ramnagar,29.335133,79.138479,22,2,0,2,10,₹23/kWh,Medium
+"Chandrashekhar Service Station, kotabagh","HPCL eCharge",Numocity,Uttarakhand,Nainital,Dohniya,29.3910284,79.2877595,30,0,2,2,10,₹14/kWh,Medium
+"Hotel 7th Heaven Charging Station","Tata Power",NULL,Uttarakhand,NULL,Nainital,29.119727,79.152937,60,0,2,2,10,₹24/kWh,Fast
+"Shaheed Bishan singh fules","HPCL eCharge",Numocity,"Uttar Pradesh",Rampur,Tali,29.1302457,79.133562,30,0,2,2,10,₹14/kWh,Medium
+"UP | Rampur | Dhillon Dhaba & Restaurant",ChargeZone,"ChargeZone - B2C","Uttar Pradesh",Rampur,Rampur,29.1496804,79.06679834,120,0,2,2,10,₹21/kWh,Fast
+"Jiobp The tattwaa Corbett Spa & Resort","Jio-bp Pulse Charge",Numocity,Uttarakhand,Nainital,Ramnagar,29.39791,79.08104,60,0,2,2,10,₹22.99/kWh,Fast
+"2014397-RIDDHI SIDDHI FILLING STATION","eDrive BPCL",Numocity,Uttarakhand,"Udham Singh Nagar",Gadarpur,29.04,79.24,30,0,1,1,10,₹14/kWh,Medium
+"UK | Rudrapur | Kartar Bevarages",ChargeZone,SaaS,Uttarakhand,"Udham Singh Nagar",Rudrapur,29.004306,79.305667,60,0,2,2,10,₹22/kWh,Fast
+"Balli Da Dhaba","Adani Total Energies Limited",Numocity,Uttarakhand,"Udham Singh Nagar",Kashipur,29.1605674,79.007089,3.3,1,2,3,10,₹25.99/kWh,Slow
+"2007253-KAPOOR TRANSPORT CO.","eDrive BPCL",Numocity,Uttarakhand,"Udham Singh Nagar",Kashipur,29.204988,78.956034,30,0,1,1,10,₹14/kWh,Medium
+"SHREE BANKEY BIHARI FUELS","eDrive BPCL",Numocity,Uttarakhand,"Udham Singh Nagar",Ramnagar,29.234395,78.977634,30,0,1,1,10,₹14/kWh,Medium
+"Vartika Filling station","HPCL eCharge",Numocity,"Uttar Pradesh",Pilibhit,Nisra,28.6730857,79.72040127,30,0,2,2,10,₹14/kWh,Medium
+"Hotel Silver Leaf Charging station","Tata Power",NULL,"Uttar Pradesh",Pilibhit,Pilibhit,28.619303,79.803633,60,0,2,2,10,₹21/kWh,Fast
+"Tirupati Balaji Filling Station Hasanpur","HPCL eCharge",Numocity,"Uttar Pradesh",Bareilly,Hasanpur,28.7255978,79.4899321,30,0,2,2,10,₹14/kWh,Medium
+"UP | Bilaspur | Punjabi Potli",ChargeZone,"ChargeZone - B2C","Uttar Pradesh",Rampur,Rampur,28.8638349,79.19296681,60,0,2,2,10,₹22/kWh,Fast
+"-Madhuri HP","HPCL eCharge",Numocity,"Uttar Pradesh",Rampur,Bhot,28.8433952,79.1451658,30,0,2,2,10,₹14/kWh,Medium
+"Moga Dhaba Family Hall Rampur Charging Station","Tata Power",NULL,"Uttar Pradesh",Rampur,Rampur,28.657605,79.136379,30,0,2,2,10,₹21/kWh,Medium
+"Jiobp Hiway 9 Fuel N Facilities","Jio-bp Pulse Charge",Numocity,"Uttar Pradesh",Rampur,Bilaspur,28.8895498,79.2493008,60,0,2,2,10,₹22.99/kWh,Fast
+"Jiobp Jio-bp Mobility Station, Milak","Jio-bp Pulse Charge",NULL,"Uttar Pradesh",Rampur,"Janak Jagir",28.6287998,79.1583672,180,0,2,2,10,₹25.99/kWh,Fast
+"Jiobp Opal Premier","Jio-bp Pulse Charge",Numocity,"Uttar Pradesh",Rampur,Rampur,28.7174298,79.0831094,60,0,2,2,10,₹22.99/kWh,Fast
+"Kakey Da Dhaba(Ek Onkar Ventures)","Adani Total Energies Limited",Numocity,"Uttar Pradesh",Rampur,Rampur,28.623436,79.155368,3.3,1,2,3,10,₹17.9-25.99/kWh,Slow
+"AAOJI Restaurant Charging Station","Tata Power",NULL,"Uttar Pradesh",Rampur,Rampur,28.908066,79.300259,30,0,1,1,10,₹24/kWh,Medium
+"2021108-RADHA KISHAN FILLING STATION","eDrive BPCL",Numocity,"Uttar Pradesh",Rampur,Rampur,28.596956,79.179288,30,0,1,1,10,₹14/kWh,Medium
+"Shiv satya service station","HPCL eCharge",Numocity,"Uttar Pradesh",Bareilly,Paraura,28.5282649,79.2405083,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Sitarganj","Jio-bp Pulse Charge",NULL,"Uttar Pradesh",Bareilly,Sitarganj,28.55443,79.42409,3,3,0,3,10,₹22.99/kWh,Slow
+"UP | Rampur | Haryana Punjab Dhaba",ChargeZone,Gentari,"Uttar Pradesh",Moradabad,Moradabad,28.7942548,78.96629084,60,0,4,4,10,₹21-22/kWh,Fast
+"SHUBHAM  HP","HPCL eCharge",Numocity,"Uttar Pradesh",Bareilly,"Bhoji Pura",28.5165073,79.4523272,30,0,2,2,10,₹14/kWh,Medium
+"Pandit Ji Ka Shiva Dhaba (Jiwai)",Ecoplug,NULL,"Uttar Pradesh","Jyotiba Phule Nagar",Amroha,28.81715,78.59483,240,0,2,2,10,₹24/kWh,Fast
+"TEOTIA FILLING STATION","HPCL eCharge",Numocity,"Uttar Pradesh","Jyotiba Phule Nagar","Sakarpur Samaspur",28.8373173,78.3596996,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Gajraula Chandpur Rd","Jio-bp Pulse Charge",Numocity,"Uttar Pradesh","Jyotiba Phule Nagar",Amroha,28.837684,78.3175705,60,0,2,2,10,₹22.99/kWh,Fast
+"Shiva Dhaba (Dhanaura)",Ecoplug,"ChargeZone - B2C","Uttar Pradesh","Jyotiba Phule Nagar",Amroha,28.83798,78.30225,3.36,3,2,5,10,₹18-24/kWh,Slow
+"UP | Moradabad | Hotel Holiday Regency",ChargeZone,Gentari,"Uttar Pradesh",Moradabad,Moradabad,28.8235442,78.68519119,60,0,2,2,10,₹22/kWh,Fast
+"Statiq Bhajan Dhaba Station",Statiq,HMIL,"Uttar Pradesh","Jyotiba Phule Nagar",Amroha,28.837441,78.277612,240,0,2,2,10,₹23/kWh,Fast
+2008173-BP-GAJRULA,"eDrive BPCL",Numocity,"Uttar Pradesh","Jyotiba Phule Nagar",Gajraula,28.838235,78.275385,30,0,1,1,10,₹14/kWh,Medium
+"Jiobp The Food Street, Gajraula","Jio-bp Pulse Charge",Numocity,"Uttar Pradesh","Jyotiba Phule Nagar",Gajraula,28.8375674,78.2752713,60,0,2,2,10,₹22.99/kWh,Fast
+"Gajraula Haveli Resort","Adani Total Energies Limited",Numocity,"Uttar Pradesh","Jyotiba Phule Nagar",Moradabad,28.8376813,78.272771,60,0,2,2,10,₹25.99/kWh,Fast
+"Kundans Restaurant Dariyapur Bujurg","Tata Power",Numocity,"Uttar Pradesh","Jyotiba Phule Nagar",Amroha,28.838493,78.271065,60,0,4,4,10,₹21/kWh,Fast
+"Global KIA","Tata Power",Numocity,"Uttar Pradesh",Moradabad,Moradabad,28.827808,78.726778,90,0,2,2,10,₹21/kWh,Fast
+"UP | Moradabad | Vasu Arjun Hyundai",ChargeZone,"ChargeZone - B2C","Uttar Pradesh",Moradabad,Moradabad,28.828182,78.72967745,60,0,2,2,10,₹22/kWh,Fast
+"Tata Motors (Shree Balaji Autowheels)","Tata Power",Numocity,"Uttar Pradesh",Moradabad,Moradabad,28.828917,78.7328429,25,0,2,2,10,₹21/kWh,Medium
+"Hotel Sandhu & Restaurant","Adani Total Energies Limited",Numocity,Uttarakhand,"Udham Singh Nagar","Udham Singh Nagar",29.2611742,78.858676,60,0,2,2,10,₹25.99/kWh,Fast
+"UK | Jashpur | Sidhu The Corbett Restaurant",ChargeZone,Gentari,Uttarakhand,"Udham Singh Nagar",Jaspur,29.2824161,78.86325706,60,0,2,2,10,₹22/kWh,Fast
+"JAMBHO JI HIGHWAY FUEL STATION","eDrive BPCL",Numocity,Uttarakhand,"Udham Singh Nagar","Udham Singh Nagar",29.244559,78.883983,30,0,2,2,10,₹14/kWh,Medium
+"UK | Jashpur | Sandhu Restaurant",ChargeZone,Gentari,Uttarakhand,"Udham Singh Nagar",Jaspur,29.241729,78.89013938,60,0,2,2,10,₹22/kWh,Fast
+"SN filling station","HPCL eCharge",Numocity,Uttarakhand,"Udham Singh Nagar",Kunda,29.2362183,78.9106515,30,0,2,2,10,₹14/kWh,Medium
+"UTTARANCHAL FILLING STATION","eDrive BPCL",Numocity,Uttarakhand,"Udham Singh Nagar","Udham Singh Nagar",29.212361,78.938813,30,0,1,1,10,₹14/kWh,Medium
+"Divyraj Filling Station","HPCL eCharge",Numocity,Uttarakhand,"Udham Singh Nagar",Kashipur,29.2264614,78.9647953,30,0,2,2,10,₹14/kWh,Medium
+"Statiq Rajputana Resort Station",Statiq,Numocity,"Uttar Pradesh",Bijnor,Bijnor,29.316086,78.53914,240,0,2,2,10,₹23/kWh,Fast
+"2020252-MEGHNATH FILLING STATION","eDrive BPCL",Numocity,Uttarakhand,"Udham Singh Nagar",Kashipur,29.127278,78.924364,30,0,1,1,10,₹14/kWh,Medium
+"2008180-DURGA PRASAD KANTA PRASAD","eDrive BPCL",Numocity,"Uttar Pradesh",Bijnor,Bahua,29.311651,78.52448,30,0,1,1,10,₹14/kWh,Medium
+"Mangalam Autoworld Charging Station","Tata Power",Numocity,"Uttar Pradesh",Bijnor,Bijnor,29.3947869,78.1510271,25,0,2,2,10,₹21/kWh,Medium
+"King highway filling station","HPCL eCharge",Numocity,"Uttar Pradesh",Moradabad,Isapur,28.6557322,78.7934352,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Moondha Pandey- Moradabad -2","Jio-bp Pulse Charge",Numocity,"Uttar Pradesh",Moradabad,Moradabad,28.80666,78.924791,60,0,2,2,10,₹23.99/kWh,Fast
+"ESSAY EV INFRA Private Limited",goEgo,NULL,"Uttar Pradesh",Moradabad,Gurugram,28.7987524,78.9508374,60,0,2,2,10,₹20/kWh,Fast
+"UP | Gajraula | Moga Tourist Dhaba",ChargeZone,Gentari,"Uttar Pradesh","Jyotiba Phule Nagar",Amroha,28.8019118,78.21161646,60,0,2,2,10,₹22/kWh,Fast
+"Hotel Paradise & Restaurant,",Ecoplug,"ChargeZone - B2C","Uttar Pradesh","Jyotiba Phule Nagar",Amroha,28.812773,78.227624,3.36,3,2,5,10,NULL,Slow
+"HINDUSTAN SERVICE STATION","HPCL eCharge",Numocity,"Uttar Pradesh","Jyotiba Phule Nagar",Kudenachak,28.7801705,78.179795,30,0,2,2,10,₹14/kWh,Medium
+"IOCL Vibhor Charging Station","Tata Power",Numocity,"Uttar Pradesh",Hapur,Hapur,28.771075,78.097583,30,0,1,1,10,₹24/kWh,Medium
+"Statiq x TATA.ev Old Rao Garhmukteshwar Station",Statiq,"ChargeZone - B2C","Uttar Pradesh",Hapur,Garhmukteshwar,28.779646,78.075252,180,0,2,2,10,₹23/kWh,Fast
+"Shiva Dhaba (Jitendra Chaudhary)",Ecoplug,NULL,"Uttar Pradesh",Hapur,Hapur,28.78011,78.0736,120,0,2,2,10,₹24/kWh,Fast
+"Hotel Lee Grand",Ecoplug,NULL,"Uttar Pradesh",Hapur,Hapur,28.78215,78.06958,80,0,2,2,10,₹24/kWh,Fast
+"Jiobp Shiva Tourist Dhaba, Hapur","Jio-bp Pulse Charge",Numocity,"Uttar Pradesh",Hapur,Hapur,28.77445,78.02969,60,0,2,2,10,₹22.99/kWh,Fast
+"BNK SHAKUNT FILLING STATION","HPCL eCharge",Numocity,"Uttar Pradesh",Baghpat,"Mozzampur Urf Ladpur",28.9586423,77.4296649,30,0,2,2,10,₹14/kWh,Medium
+"Statiq Godwin Meerut Station",Statiq,Numocity,"Uttar Pradesh",Meerut,Meerut,28.967021,77.6392,30,0,1,1,10,₹23/kWh,Medium
+"UP | Meerut | Vista58",ChargeZone,"ChargeZone - B2C","Uttar Pradesh",Meerut,Meerut,28.985025,77.64375782,30,0,2,2,10,₹15/kWh,Medium
+"GLIDA Meera Bistro 2.0",Glida,NULL,"Uttar Pradesh",Meerut,Meerut,28.990412,77.64498,7.4,6,4,10,10,₹18.99/kWh,Medium
+"YASHVER SINGH FILLING STATION","HPCL eCharge",Numocity,"Uttar Pradesh",Meerut,Meerut,28.991205,77.6455539,30,0,2,2,10,₹14/kWh,Medium
+"2021889-ARVIND PETROLEUM","eDrive BPCL",Numocity,"Uttar Pradesh",Meerut,Meerut,29.072151,77.62736,30,0,1,1,10,₹14/kWh,Medium
+"Statiq x TATA.ev Mashoor Chotiwala Station",Statiq,HMIL,"Uttar Pradesh",Meerut,Meerut,29.009701,77.652901,60,0,4,4,10,₹23/kWh,Fast
+"Jiobp Doab Vilas, Meerut","Jio-bp Pulse Charge",Numocity,"Uttar Pradesh",Meerut,Meerut,28.939675,77.640523,60,0,2,2,10,₹23.99/kWh,Fast
+"Jiobp Metro Cash & Carry- Meerut","Jio-bp Pulse Charge",Numocity,"Uttar Pradesh",Meerut,Meerut,28.97047,77.65609,60,0,2,2,10,₹22.99/kWh,Fast
+"Satguru Dhaba",Ecoplug,"ChargeZone - B2C","Uttar Pradesh",Meerut,Meerut,28.921772,77.640859,3.36,3,2,5,10,₹18-24/kWh,Slow
+"Jiobp Meerut South Station RRTS","Jio-bp Pulse Charge",NULL,"Uttar Pradesh",Meerut,Meerut,28.904544,77.6320919,60,0,2,2,10,₹22.99/kWh,Fast
+"RAJ SERVICE STATION BHUDBRAL MEERUT","HPCL eCharge",Numocity,"Uttar Pradesh",Meerut,"Aminagar Urf Bhurbaral",28.8992997,77.62806675,30,0,2,2,10,₹14/kWh,Medium
+"SHIV KAILASH FUEL POINT","HPCL eCharge",Numocity,"Uttar Pradesh",Meerut,Sardhana,29.1418016,77.5593437,30,0,2,2,10,₹14/kWh,Medium
+Coforge Ltd,Ionage,NULL,"Uttar Pradesh",Meerut,"Gautam Buddha Nagar",29.142859,77.57211,7.36,3,0,3,10,₹20/kWh,Medium
+"Hyphen Premier Hotel, Major Dhyanchand Nagar","Tata Power",NULL,"Uttar Pradesh",Meerut,Meerut,28.9482803,77.6754855,25,0,1,1,10,₹21/kWh,Medium
+"AADARSH ENERGY STATION","HPCL eCharge",Numocity,"Uttar Pradesh",Meerut,Dadri,29.2163983,77.7201179,30,0,2,2,10,₹14/kWh,Medium
+"Jhilmil Food Court","Adani Total Energies Limited",Numocity,"Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.3083081,77.7216541,60,0,2,2,10,₹25.99/kWh,Fast
+"Statiq Fun and Food Carnival Station",Statiq,Numocity,"Uttar Pradesh",Muzaffarnagar,Khatauli,29.309559,77.721992,50,0,4,4,10,₹19.99-23/kWh,Fast
+"GLIDA Fun & Food Carnival",Glida,NULL,"Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.309785,77.720031,60,0,2,2,10,₹18.99/kWh,Fast
+"Gulshan Dhaba Khatauli",Ecoplug,"ChargeZone - B2C","Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.319835,77.724085,3.36,3,2,5,10,₹24/kWh,Slow
+"DEVRANA Delhi Dehradun Highway","Tata Power",HMIL,"Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.3313177,77.721274,7.4,1,3,4,10,₹21-28/kWh,Medium
+"Highway patrol care","HPCL eCharge",Numocity,"Uttar Pradesh",Meerut,Kanora,29.1681448,77.7166309,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Rudr Shiva by Mama Yadav, Meerut","Jio-bp Pulse Charge",Numocity,"Uttar Pradesh",Meerut,Daurala,29.15254,77.71467,60,0,2,2,10,₹22.99/kWh,Fast
+"Shiva Dhaba","Adani Total Energies Limited",Numocity,"Uttar Pradesh",Meerut,Meerut,29.148807,77.714108,7.4,1,2,3,10,₹17.9-25.99/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Muzaffarnagar","Jio-bp Pulse Charge",Numocity,"Uttar Pradesh",Muzaffarnagar,Jansath,29.373616,77.7058199,60,0,2,2,10,₹22.99/kWh,Fast
+"ASHOK AUTO STORE","eDrive BPCL",Numocity,"Uttar Pradesh",Meerut,Meerut,29.120095,77.712812,30,0,1,1,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Daurala(Meerut)","Jio-bp Pulse Charge",Numocity,"Uttar Pradesh",Meerut,Daurala,29.115628,77.712749,60,0,2,2,10,₹22.99/kWh,Fast
+"QUALITY FUELS SHER NAGAR , MUZAFFARNAGAR","HPCL eCharge",Numocity,"Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.4295172,77.7525396,30,0,2,2,10,₹14/kWh,Medium
+"BABU JI FILLING STATION","HPCL eCharge",Numocity,"Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.4339611,77.7348898,30,0,2,2,10,₹14/kWh,Medium
+"TML MIDAS Muzzafarnagar Charging Station","Tata Power",Numocity,"Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.4585464,77.7397628,25,0,1,1,10,₹24/kWh,Medium
+"R K FUELS CENTRE","eDrive BPCL",Numocity,"Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.426924,77.718079,30,0,2,2,10,₹14/kWh,Medium
+"Tourist Service Center","HPCL eCharge",Numocity,"Uttar Pradesh",Muzaffarnagar,Bahadarpur,29.4050408,77.701007,30,0,2,2,10,₹14/kWh,Medium
+"IOCL Agarwal Service Charging Station","Tata Power",Numocity,"Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.4138283,77.6993877,30,0,1,1,10,₹21/kWh,Medium
+"Kishore Panda",goEgo,NULL,"Uttar Pradesh",Muzaffarnagar,Muzaffarnagar,29.41849,77.699943,3.3,5,0,5,10,₹30/kWh,Slow
+"IOCL - MADHULIKA SERVICE CENTRE, Meerut Road Charging Station","Tata Power",Numocity,"Uttar Pradesh",Meerut,Meerut,29.106149,77.711222,30,0,1,1,10,₹24/kWh,Medium
+"Anjeer Dhaba","Adani Total Energies Limited",Numocity,"Uttar Pradesh",Meerut,Meerut,29.102222,77.710278,3.3,1,2,3,10,₹25.99/kWh,Slow
+"Maharaja House of Taste",Ecoplug,"ChargeZone - B2C","Uttar Pradesh",Meerut,Meerut,29.039327,77.681675,59.84,0,2,2,10,₹24/kWh,Fast
+"HARSH FUEL STATION","eDrive BPCL",Numocity,"Uttar Pradesh",Baghpat,Baghpat,29.177318,77.281368,30,0,2,2,10,₹14/kWh,Medium
+"Mukhiya Filling Centere","HPCL eCharge",Numocity,"Uttar Pradesh",Baghpat,Mirapur,29.1182302,77.2993078,30,0,2,2,10,₹14/kWh,Medium
+"M/s Royal Trading Company","Adani Total Energies Limited",Numocity,"Uttar Pradesh",Samli,Kairana,29.381807,77.1780203,7.4,1,1,2,10,₹25.99/kWh,Medium
+"Hotel Centrum Charging Station","Tata Power",NULL,"Uttar Pradesh",Baghpat,Hathras,29.081957,77.253215,60,0,2,2,10,₹21/kWh,Fast
+"Midway point Family Dhaba",Ecoplug,Numocity,"Uttar Pradesh",Samli,Muzaffarnagar,29.413264,77.346357,3.36,3,2,5,10,₹18-24/kWh,Slow
+"MK Energy Station (Barla jat ,shamli)","HPCL eCharge",Numocity,"Uttar Pradesh",Samli,Shamli,29.4202004,77.3383526,30,0,2,2,10,₹14/kWh,Medium
+"Diamond Hotel",Ecoplug,"ChargeZone - B2C",Haryana,Panipat,Panipat,29.225561,77.015621,3.36,3,2,5,10,₹18-24/kWh,Slow
+"Om Sai Filling Station","HPCL eCharge",Numocity,Haryana,Sonipat,"Garhi Kalan",29.163349,77.032842,30,0,1,1,10,₹14/kWh,Medium
+"Punjab King Dhaba Ganaur Highway Charging Station","Tata Power",Numocity,Haryana,Sonipat,Sonipat,29.157569,77.035833,25,0,2,2,10,₹21/kWh,Medium
+"2015178-JAI BHARAT FILLING STATION","eDrive BPCL",Numocity,Haryana,Sonipat,Gannaur,29.161432,77.033558,60,0,2,2,10,₹14/kWh,Fast
+"HR | Ganuar | Dolphin Fun & Food",ChargeZone,"ChargeZone - B2C",Haryana,Sonipat,Ganuar,29.1607704,77.03373023,60,0,4,4,10,₹21.5/kWh,Fast
+"PITAM FILLING STATION","HPCL eCharge",Numocity,"Uttar Pradesh",Baghpat,"Saroorpur Kalan",29.0405162,77.2374163,30,0,2,2,10,₹14/kWh,Medium
+"Kanak Dhaba",Ecoplug,"ChargeZone - B2C",Haryana,Sonipat,Sonipat,29.15034,77.03691,3.3,5,5,10,10,₹18-24/kWh,Slow
+"Statiq Gautam Garden Station",Statiq,Numocity,Haryana,Panipat,Panipat,29.2652,77.005402,60,0,1,1,10,₹21.99/kWh,Fast
+"D V FUELS MSK ROAD SAHARANPUR TIRAHA SHAMLI","HPCL eCharge",Numocity,"Uttar Pradesh",Samli,Shamli,29.4553968,77.3274234,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Panipat","Jio-bp Pulse Charge",Numocity,Haryana,Panipat,Panipat,29.328198,76.987393,60,0,2,2,10,₹25.99/kWh,Fast
+"Sardana filling station","HPCL eCharge",Numocity,Haryana,Panipat,Panipat,29.3201131,76.9895684,30,0,2,2,10,₹14/kWh,Medium
+"HR | Panipat | Sawan Hyundai",ChargeZone,"ChargeZone - B2C",Haryana,Panipat,Panipat,29.4323915,76.97108102,60,0,2,2,10,₹21.5/kWh,Fast
+"Paras filling station","HPCL eCharge",Numocity,Haryana,Panipat,Panipat,29.3690395,76.9570195,30,0,2,2,10,₹14/kWh,Medium
+"SITA RAM KHUSHAL CHAND","HPCL eCharge",Numocity,Haryana,Panipat,Panipat,29.438283,76.969777,60,0,2,2,10,₹14/kWh,Fast
+"Yamuna Filling Station","HPCL eCharge",Numocity,Haryana,Panipat,"Panipat Taraf Ansar",29.4003215,76.95476073,30,0,2,2,10,₹14/kWh,Medium
+"Mohan filling station","HPCL eCharge",Numocity,Haryana,Panipat,Karhans,29.2654565,77.0041782,30,0,2,2,10,₹14/kWh,Medium
+"Haveli 70 Milestone","Adani Total Energies Limited",Numocity,Haryana,Panipat,Panipat,29.454384,76.9719267,60,0,2,2,10,₹25.99/kWh,Fast
+"M/S HLRDC PETROL PUMP","HPCL eCharge",Numocity,Haryana,Panipat,Panipat,29.392915,76.941763,30,0,2,2,10,₹14/kWh,Medium
+"Raunak Garden","Adani Total Energies Limited",Numocity,Haryana,Panipat,Panipat,29.4566988,76.9622323,30,0,1,1,10,₹25.99/kWh,Medium
+"Krishna Haveli (Dahar)",Ecoplug,"ChargeZone - B2C",Haryana,Panipat,Panipat,29.33176,76.936657,3.36,3,2,5,10,NULL,Slow
+"SK fuel plaza","HPCL eCharge",Numocity,Haryana,Sonipat,Barhi,29.1058839,77.0501286,30,0,2,2,10,₹14/kWh,Medium
+"Cozzet Sonipat - A Cygnett Hotel","Adani Total Energies Limited",Numocity,Haryana,Sonipat,Sonipat,29.093355,77.053145,30,0,1,1,10,₹25.99/kWh,Medium
+Mojoland,"Adani Total Energies Limited",Numocity,Haryana,Sonipat,Sonipat,29.0759868,77.0609372,60,0,2,2,10,₹25.99/kWh,Fast
+"Bikanerwala Murthal Charging Station","Tata Power","ChargeZone - B2C",Haryana,Sonipat,Sonipat,29.067834,77.061266,120,0,4,4,10,₹21/kWh,Fast
+"Mannat Haveli Murthal (Charge_IN by Mahindra)","Charge IN by Mahindra","ChargeZone - B2C",Haryana,Sonipat,Sonipat,29.065828,77.062814,180,0,4,4,10,₹16/kWh,Fast
+"Resham Dhaba",Ecoplug,NULL,Haryana,Sonipat,Sonipat,29.066471,77.061165,120,0,2,2,10,₹21.99/kWh,Fast
+"2007709-FRIENDS FILLING STATION","eDrive BPCL",Numocity,Haryana,Sonipat,Sonipat,29.060858,77.063484,60,0,2,2,10,₹14/kWh,Fast
+"Mohan Kamboj  Dhaba & Hotel",Ecoplug,Numocity,Haryana,Sonipat,Sonipat,29.053211,77.06568,30,0,2,2,10,NULL,Medium
+"Neelkanth Star (Charge_iN by Mahindra)","Charge IN by Mahindra","ChargeZone - B2C",Haryana,Sonipat,Sonipat,29.0494925,77.0668807,180,0,4,4,10,₹20/kWh,Fast
+"Haldirams Murthal - ChargeJet",Chargejet,"ChargeZone - B2C",Haryana,Sonipat,Sonipat,29.048586,77.066927,160,0,2,2,10,₹24/kWh,Fast
+"Shree Shyam Arpit Parking",Ecoplug,"ChargeZone - B2C",Haryana,Panipat,Panipat,29.20679,76.99094,3.36,3,2,5,10,₹18-24/kWh,Slow
+"SHRI RAM FUEL POINT NEAR GHUFA MANDIR","HPCL eCharge",Numocity,"Uttar Pradesh",Baghpat,Niwara,28.9965129,77.2241691,30,0,2,2,10,₹14/kWh,Medium
+"2015289-NIRMAL FUELS new","eDrive BPCL",Numocity,Haryana,Sonipat,"Bawani Khera",28.986,77.174,30,0,1,1,10,₹14/kWh,Medium
+"Hawai Adda","Adani Total Energies Limited",Numocity,Haryana,Sonipat,Sonipat,29.0477992,77.0665811,60,0,2,2,10,₹25.99/kWh,Fast
+"Chargeparks - Chai Lila Suchitam, Murthal (CP-052)",goEgo,"ChargeZone - B2C",Haryana,Sonipat,Murthal,29.0461565,77.0688,60,0,2,2,10,₹15.99/kWh,Fast
+"Aravat Dhaba - Murthal",Ecoplug,"ChargeZone - B2C",Haryana,Sonipat,Sonipat,29.036407,77.07041,3.36,3,2,5,10,NULL,Slow
+"Statiq Jhilmil Dhabha Station",Statiq,HMIL,Haryana,Sonipat,Sonipat,29.035276,77.070831,30,0,1,1,10,₹23/kWh,Medium
+"Hotel ERA",Ecoplug,"ChargeZone - B2C",Haryana,Sonipat,Sonipat,29.03537,77.07172,3.36,3,2,5,10,₹18-24/kWh,Slow
+"No 1 Ahuja Dhaba",Ecoplug,"ChargeZone - B2C",Haryana,Sonipat,Sonipat,29.034209,77.070889,3.36,3,2,5,10,₹18-24/kWh,Slow
+"Hari Dhaba (Brown Stone)",Ecoplug,"ChargeZone - B2C",Haryana,Sonipat,Sonipat,29.031097,77.072836,3.36,3,2,5,10,₹18-24/kWh,Slow
+"Nav Gramin Murthal",Ecoplug,"ChargeZone - B2C",Haryana,Sonipat,Sonipat,29.032902,77.072298,3.36,3,2,5,10,₹18-24/kWh,Slow
+"M/S Ganga Filling Station","HPCL eCharge",Numocity,Haryana,Sonipat,Murthal,29.0191865,77.0764035,30,0,2,2,10,₹14/kWh,Medium
+"chargeMOD | 120kW | chargeMOD EVCS | Murthal",ChargeMOD,NULL,Haryana,Sonipat,Sonīpat,29.012849,77.078353,7.4,2,2,4,10,₹20/kWh,Medium
+"Jurasik Park",Tecell,NULL,Haryana,Sonipat,Sonipat,29.00823,77.079805,60,0,2,2,10,₹21.44/kWh,Fast
+"Kammy Filling station","HPCL eCharge",Numocity,Haryana,Sonipat,"Nangal Khurd",29.0054917,77.080355,30,0,2,2,10,₹14/kWh,Medium
+"chargeMOD | BHARAT EV Charging Station | Kumashpur",ChargeMOD,NULL,Haryana,Sonipat,Sonīpat,28.99925,77.082002,3.3,5,5,10,10,₹20-20.88/kWh,Slow
+"Jiobp Haldiram Diners, Sonipat","Jio-bp Pulse Charge",Numocity,Haryana,Sonipat,Sonipat,28.996798,77.08342,60,0,2,2,10,₹25.99/kWh,Fast
+"Jiobp Jio-bp Mobility Station, Sonipat","Jio-bp Pulse Charge",NULL,Haryana,Sonipat,Sonipat,28.99143,77.084531,90,0,2,2,10,₹25.99/kWh,Fast
+"Maxx Cinema, Harry Plaza Model","Tata Power",NULL,Haryana,Sonipat,Sonipat,29.004184,77.032661,25,1,1,1,10,₹21/kWh,Medium
+"EXCEL HP OIL CO.HAPUR","HPCL eCharge",Numocity,"Uttar Pradesh",Hapur,Hapur,28.7213569,77.726509,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Mr. Chotiwala Restaurants","Jio-bp Pulse Charge",Numocity,"Uttar Pradesh",Hapur,Hapur,28.706721,77.755515,60,0,2,2,10,₹23.99/kWh,Fast
+"Jiobp Shiva Mangla Dhaba","Jio-bp Pulse Charge","ChargeZone - B2C","Uttar Pradesh",Hapur,Hapur,28.718055,77.706203,60,0,2,2,10,₹25.99/kWh,Fast
+"IOCL Shree Ji Tatarpur Hapur Charging Station","Tata Power",Numocity,"Uttar Pradesh",Hapur,Hapur,28.72209,77.8170867,30,0,1,1,10,₹21/kWh,Medium
+"CHAUDHARY VED PAL HP CENTER","HPCL eCharge",Numocity,"Uttar Pradesh",Ghaziabad,Bhojpur,28.8015626,77.618314,30,0,2,2,10,₹14/kWh,Medium
+"Shiva Dhaba (Fatehpur)",Ecoplug,"ChargeZone - B2C","Uttar Pradesh",Hapur,Hapur,28.73965,77.92861,3.36,3,2,5,10,₹18-24/kWh,Slow
+"Hotel Highway King Hapur - ChargeJet",Chargejet,"ChargeZone - B2C","Uttar Pradesh",Hapur,Meerut,28.7407824,77.9297979,240,0,8,8,10,₹25-26/kWh,Fast
+"UP | Moradabad | Rajaji Haveli",ChargeZone,Gentari,"Uttar Pradesh",Hapur,Moradabad,28.7407893,77.93188037,60,0,8,8,10,₹22/kWh,Fast
+"GLIDA On The Way To Ajay "Meerut Highway"",Glida,NULL,"Uttar Pradesh",Ghaziabad,Ghaziabad,28.734547,77.557365,60,0,6,6,10,₹18.99/kWh,Fast
+"Jiobp Modinagar North Station RRTS","Jio-bp Pulse Charge",NULL,"Uttar Pradesh",Ghaziabad,Modinagar,28.8441871,77.5830921,60,0,2,2,10,₹22.99/kWh,Fast
+"SIDHBALI PETROLEUM SISOLI GARH ROAD","HPCL eCharge",Numocity,"Uttar Pradesh",Meerut,Meerut,28.9220042,77.8066721,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Modinagar South Station RRTS","Jio-bp Pulse Charge",NULL,"Uttar Pradesh",Ghaziabad,Modinagar,28.8164743,77.5556854,60,0,2,2,10,₹22.99/kWh,Fast
+"SADBHAAV FUELS","HPCL eCharge",NULL,"Uttar Pradesh",Meerut,Meerut,28.9309948,77.7174642,30,0,2,2,10,₹14/kWh,Medium
+"SAHARA FUELS","HPCL eCharge",Numocity,"Uttar Pradesh",Meerut,Meerut,28.9428347,77.7243709,30,0,2,2,10,₹14/kWh,Medium
+"KISHAN FILLING CENTER","HPCL eCharge",Numocity,"Uttar Pradesh",Meerut,Meerut,28.9538868,77.6797515,30,0,2,2,10,₹14/kWh,Medium
+"KISAN Filling STATION SIKRI KALAN","HPCL eCharge",Numocity,"Uttar Pradesh",Ghaziabad,"Sadabad Jakhaiva",28.7999151,77.5390762,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Muradnagar Station RRTS","Jio-bp Pulse Charge",NULL,"Uttar Pradesh",Ghaziabad,Muradnagar,28.7690959,77.5100107,60,0,2,2,10,₹22.99/kWh,Fast
+"SHUBH HP FILlING STATION CHITHERA DADRI","HPCL eCharge",Numocity,"Uttar Pradesh","Gautam Buddha Nagar","Bairangpur Urf Naibasti",28.5279484,77.5842738,30,0,2,2,10,₹14/kWh,Medium
+"IOCL Tyagi Brothers Filling Charging Station","Tata Power",Numocity,"Uttar Pradesh",Ghaziabad,"Gautam Buddha Nagar",28.6195483,77.4838183,25,0,3,3,10,₹24/kWh,Medium
+"Jiobp TNG Hotel & Banquets","Jio-bp Pulse Charge",Numocity,"Uttar Pradesh",Ghaziabad,Mehrauli,28.656316,77.474934,60,0,2,2,10,₹25.99/kWh,Fast
+"DINESH FILLING STATION","eDrive BPCL",Numocity,"Uttar Pradesh",Ghaziabad,Ghaziabad,28.655464,77.469887,60,0,2,2,10,₹14/kWh,Fast
+"Hp auto care center sector 12","HPCL eCharge",Numocity,"Uttar Pradesh","Gautam Buddha Nagar","Greater Noida",28.5603015,77.4811887,30,0,1,1,10,₹14/kWh,Medium
+"Sagar Motors Greater Noida Charging Station","Tata Power",Numocity,"Uttar Pradesh","Gautam Buddha Nagar","Gautam Buddha Nagar",28.59565,77.458931,30,0,1,1,10,₹21/kWh,Medium
+"Supertech Ecovillage 2 (Private Residentail Charging)",EVRE,NULL,"Uttar Pradesh","Gautam Buddha Nagar","Greater Noida",28.610419,77.443154,3.3,4,0,2,10,₹8.41/kWh,Slow
+"HSD Bajaj motors","HPCL eCharge",NULL,"Uttar Pradesh",Ghaziabad,Ghaziabad,28.685103,77.4526914,30,0,2,2,10,₹14/kWh,Medium
+"ACE City Apartment OA Sector 1 (Private Charger)","Tata Power",Numocity,"Uttar Pradesh","Gautam Buddha Nagar","Gautam Buddha Nagar",28.562305,77.452479,3.3,4,0,5,10,₹12-16/kWh,Slow
+"Nalin Motors","HPCL eCharge",Numocity,"Uttar Pradesh",Bulandshahr,Sikandrabad,28.466288,77.672722,30,0,2,2,10,₹14/kWh,Medium
+"Supertech Livingston, Ghaziabad Private Residential Charging",EVRE,NULL,"Uttar Pradesh",Ghaziabad,Noida,28.629469,77.437396,3.3,2,0,1,10,₹8.42/kWh,Slow
+"Jiobp Omaxe Connaught Place Mall, Beta II","Jio-bp Pulse Charge",Numocity,"Uttar Pradesh","Gautam Buddha Nagar",Noida,28.4903148,77.5143505,7,1,2,3,10,₹23.99/kWh,Medium
+"2000784-SAI FILLING STATION","eDrive BPCL",Numocity,"NCT of Delhi",North,Delhi,28.733523,77.198281,30,0,1,1,10,₹14/kWh,Medium
+"IOCL Risal Petro Delhi Charging Station","Tata Power",Numocity,"NCT of Delhi",North,"North East Delhi",28.7324265,77.1986248,25,0,1,1,10,₹24/kWh,Medium
+"KUNDAN LAL FILLING STATION","HPCL eCharge",Numocity,"NCT of Delhi",NULL,Delhi,28.7051242,77.2919542,30,0,2,2,10,₹14/kWh,Medium
+"Kapoor Service Station","HPCL eCharge",Numocity,"NCT of Delhi","North East",Delhi,28.70172,77.2880133,30,0,2,2,10,₹14/kWh,Medium
+"2000726-MUKUL DIESELS","eDrive BPCL","ChargeZone - B2C","NCT of Delhi","North East",Delhi,28.701651,77.289619,30,1,1,1,10,₹14/kWh,Medium
+"MVID MCD Hospital, Mukherjee Nagar (Parking Fee Applicable)","Tata Power",NULL,"NCT of Delhi",North,"North Delhi",28.704449,77.204105,30,0,1,1,10,₹24/kWh,Medium
+"Kamla Nehru Ridge",Ecoplug,NULL,"NCT of Delhi",Central,"Civil Line",28.693479,77.218745,80,0,4,4,10,₹24/kWh,Fast
+"IOCL Kingsway Timarpur Charging Station","Tata Power",NULL,"NCT of Delhi",Central,"Central Delhi",28.69664,77.21168,15,1,0,1,10,₹16/kWh,Medium
+Jahangirpuri,Ecoplug,"ChargeZone - B2C","NCT of Delhi",North,"New Delhi",28.726696,77.182638,80,0,2,2,10,₹22/kWh,Fast
+"Jiobp DMRC-GTB Nagar Metro station(AC)","Jio-bp Pulse Charge",NULL,"NCT of Delhi",North,"North Delhi",28.699372,77.203848,3,3,4,3,10,₹3.05/kWh,Slow
+"Jiobp DMRC-Majlis Park (AC)","Jio-bp Pulse Charge",NULL,"NCT of Delhi",North,"New Delhi",28.7236,77.18227,3,7,2,7,10,₹3.05/kWh,Slow
+"Mahendru Enclave, Gujranwala Town",Ecoplug,NULL,"NCT of Delhi",North,"Gujranwala Town,",28.704746,77.188832,80,0,2,2,10,₹24/kWh,Fast
+"Lake View Golf Course- DDA- CESL","Adani Total Energies Limited",Numocity,"NCT of Delhi",North,Delhi,28.738693,77.16967,10,3,2,5,10,₹17.9-25.99/kWh,Medium
+"Hari har service station Agrawal Mandi tatiri","HPCL eCharge",Numocity,"Uttar Pradesh",Baghpat,Tatiri,28.9512764,77.2763683,30,0,2,2,10,₹14/kWh,Medium
+"Jiobp Delhi 99 - City of Gardens","Jio-bp Pulse Charge",Numocity,"Uttar Pradesh",Ghaziabad,Ghaziabad,28.7158492,77.3300763,60,0,2,2,10,₹22.99/kWh,Fast
+"HR | Sonipat | Malwa Hyundai",ChargeZone,"ChargeZone - B2C",Haryana,Sonipat,"Rai Sonipat",28.8753297,77.12244082,60,0,2,2,10,₹21.5-22/kWh,Fast
+"Bharat Petroleum","eDrive BPCL",Numocity,Haryana,Sonipat,"New Delhi",28.87007,77.12294,30,0,2,2,10,₹14/kWh,Medium
+"IOCL Kargil Shaheed Shri Krishan Lal Filling Station, Sonipat","Tata Power",NULL,Haryana,Sonipat,Sonipat,28.890385,77.116128,15,0,1,1,10,₹16/kWh,Medium
+MOOLCHAND,"eDrive BPCL",Numocity,"NCT of Delhi",NULL,Delhi,28.85625,77.12447,60,0,2,2,10,₹14/kWh,Fast
+"HPCL Batra Oil Singhu Border Charging Station","Tata Power",Numocity,"NCT of Delhi",NULL,"North Delhi",28.8544185,77.1248178,30,0,1,1,10,₹24/kWh,Medium
+"Jiobp DSIIDC Narela (DC)","Jio-bp Pulse Charge",NULL,"NCT of Delhi",North,"New Delhi",28.835118,77.095713,60,0,2,2,10,₹22.99/kWh,Fast
+"2000780-AJANTA FILL N FLY","eDrive BPCL",Numocity,"NCT of Delhi",North,Delhi,28.820279,77.134353,30,0,1,1,10,₹14/kWh,Medium
+"Jiobp Jio-bp Mobility Station, Rai industrial Area","Jio-bp Pulse Charge",Numocity,Haryana,Sonipat,Sonipat,28.929296,77.100812,60,0,2,2,10,₹22.99/kWh,Fast
+"OCPI Station",EFill,Numocity,Haryana,Sonipat,Sonipat,28.9328884,77.0900394,30,0,1,1,10,₹25/kWh,Medium
+"Shree Ram Oil Fields","HPCL eCharge",Numocity,Haryana,Sonipat,Sonipat,28.922068,77.0619,30,0,2,2,10,₹14/kWh,Medium
+"HR | Rai- Sonipat | Golden Hut",ChargeZone,"ChargeZone - B2C",Haryana,Sonipat,"Rai Sonipat",28.9456998,77.09603163,30,0,2,2,10,₹15/kWh,Medium
+"chargeMOD | Bharat EVCS | Malha Majra",ChargeMOD,NULL,Haryana,Sonipat,Sonīpat,28.893446,77.038741,60,0,4,4,10,₹21/kWh,Fast
+"JAI SHREE GANESH","eDrive BPCL",Numocity,"NCT of Delhi",North,Delhi,28.798309,77.144279,30,0,2,2,10,₹14/kWh,Medium
+"ITC Sonipat",Moeving,NULL,Haryana,Sonipat,Sonipat,28.941693,77.176448,7.4,1,0,1,10,₹0-18/kWh,Medium
+"HR | Jat Joshi | Malwa Hyundai",ChargeZone,"ChargeZone - B2C",Haryana,Sonipat,"Jat Joshi",28.970528,77.077333,60,0,2,2,10,₹21/kWh,Fast
+"2007672-SHIV SHANKAR FILLING STATION","eDrive BPCL",Numocity,Haryana,Sonipat,Sonipat,28.976479,77.054436,60,0,2,2,10,₹14/kWh,Fast
+"GANPATI DHABA",Ecoplug,Numocity,Haryana,Sonipat,Sonipat,28.990508,77.084777,3.36,6,7,12,10,₹17.95-24/kWh,Slow
+"Jiobp DMRC-Rohini Sec 18 &19 (DC)","Jio-bp Pulse Charge",NULL,"NCT of Delhi",North,"New Delhi",28.739163,77.139567,60,3,4,4,10,₹23.99/kWh,Fast
+"Jiobp TPDDL-Narela Sub City (DC)","Jio-bp Pulse Charge",NULL,"NCT of Delhi",North,Alipur,28.804954,77.061791,60,7,2,2,10,₹25.99/kWh,Fast
+"JAI MATA SS","eDrive BPCL",Numocity,"NCT of Delhi",North,Delhi,28.78339,77.042183,30,0,2,2,10,₹14/kWh,Medium
+"DAWAR SS","eDrive BPCL",Numocity,Haryana,Sonipat,"New Delhi",28.82967,76.98664,30,0,2,2,10,₹14/kWh,Medium
+"Ginger Hotel, Sector- 63","Tata Power",Numocity,"Uttar Pradesh",Ghaziabad,"Gautam Buddha Nagar",28.6257406,77.3753188,30,0,2,2,10,₹24/kWh,Medium
+"ASAPM School",Tecell,Bolt.Earth,"Uttar Pradesh","Gautam Buddha Nagar",Noida,28.624263,77.372465,120,0,2,2,10,₹23.58/kWh,Fast
+"Jiobp (Restricted) Embassy Galaxy Business Park","Jio-bp Pulse Charge",NULL,"Uttar Pradesh","Gautam Buddha Nagar",Noida,28.6246318,77.3706334,7,2,2,4,10,₹25.99/kWh,Medium
+"Fujitsu Consulting, Sec 63 (Private Charger)","Tata Power",Numocity,"Uttar Pradesh","Gautam Buddha Nagar","Gautam Buddha Nagar",28.6215749,77.380751,3.3,1,1,4,10,Free,Slow
+"EarthtronEV Expo Center","Earthtron EV",NULL,"Uttar Pradesh",Ghaziabad,Noida,28.63116,77.372951,30,0,2,1,10,₹20/kWh,Medium
+"Earthtron Okaya center sector 62","Earthtron EV","ChargeZone - B2C","Uttar Pradesh","Gautam Buddha Nagar","New Delhi",28.622893,77.361336,30,0,4,4,10,₹20/kWh,Medium
+"The Leprosy Mission India","Tata Power",Numocity,"Uttar Pradesh","Gautam Buddha Nagar","Gautam Buddha Nagar",28.621339,77.3612355,7.4,2,2,4,10,₹21-24/kWh,Medium
+"Shipra Suncity Ghaziabad Charging Station","Tata Power",Numocity,"Uttar Pradesh",Ghaziabad,Ghaziabad,28.638,77.376083,60,0,2,2,10,₹21/kWh,Fast
+"Joy Tower - Assotech Noida","Tata Power",NULL,"Uttar Pradesh","Gautam Buddha Nagar","Gautam Buddha Nagar",28.613916,77.355525,25,0,5,5,10,₹24/kWh,Medium
+"IOCL Shree Shyam Energies Charging Station","Tata Power",Numocity,"Uttar Pradesh","Gautam Buddha Nagar","Gautam Buddha Nagar",28.612079,77.395279,15,0,3,3,10,₹21-24/kWh,Medium
+"MAGENTA EV SOLUTIONS Noida Sector 63 Charging Station (Private Charger)","Tata Power",NULL,"Uttar Pradesh","Gautam Buddha Nagar","Gautam Buddha Nagar",28.611535,77.399487,15,0,1,1,10,Free,Medium
+"HPCL Badarpur Service Gazipur Charging Station","Tata Power",NULL,"Uttar Pradesh","Gautam Buddha Nagar","East Delhi",28.6197025,77.3411839,30,0,1,1,10,₹24/kWh,Medium
